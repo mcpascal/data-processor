@@ -1,0 +1,96 @@
+P812
+
+· 学生常见病及影响因素专栏 ·
+文章编号：1001 - 7062（2025）11 - 0812 - 05    DOI：10.20161/j.cnki.32-1199/R.20250186
+
+扬州市中小学生血压偏高现状
+及其与肥胖类型的关联
+
+杨帆，姚庆兵，朱维维，陆盛华
+
+扬州市疾病预防控制中心，江苏 扬州  225000
+
+[摘要]　目的　探讨中小学生血压偏高流行现状及其与不同肥胖类型的关联，为开展有效干预措施提供科学依据。方法　采用分层随机整群抽样方法，2024年10—11月在扬州市6个县（市、区）36所学校抽取9 001名中小学生作为调查对象，分别进行体格检查和问卷调查。运用χ2 检验分析血压偏高在不同特征学生间的差异，采用logistic回归分析不同肥胖类型与血压的关联。结果　扬州市中小学生血压偏高检出率为11.09%，收缩压偏高检出率为7.38%，舒张压偏高检出率为6.19%，其中男生血压偏高、收缩压偏高检出率（分别为11.99%、8.84%）均高于女生（分别为10.08%、5.76%）；复合型肥胖中小学生血压偏高、收缩压偏高和舒张压偏高检出率分别为17.71%、13.64%、8.54%，一般性肥胖中小学生其检出率分别为11.55%、7.81%、6.56%，单纯腹型肥胖中小学生其检出率分别为8%、3.43%、4.57%。多因素logistic回归分析结果显示：复合型肥胖、一般性肥胖中小学生发生血压偏高、收缩压偏高以及舒张压偏高的风险分别是非肥胖者的2.65和1.55倍、3.51和1.91倍、1.81和1.30倍。结论　复合型和一般性肥胖均会影响血压水平，且复合型肥胖的风险更高。
+[关键词]　肥胖类型；血压偏高；中小学生
+[中图分类号]　R 723.14；R 544.1          [文献标志码]　A
+
+Current status of elevated blood pressure and its association with obesity types among primary and secondary school students in Yangzhou 　YANG Fan, YAO Qingbing, ZHU Weiwei, LU Shenghua. Yangzhou Center for Disease Control and Prevention, Yangzhou 225000, Jiangsu, China
+［Abstract］　 Objective　To explore the current status of elevated blood pressure and its association with obesity types among primary and secondary school students, and to provide a scientific basis for effective interventions. Methods　With a stratified random sampling method, a total of 9 001 primary and secondary school students were selected from 36 schools in 6 counties of Yangzhou from October to November 2024. Physical examination and questionnaire survey were conducted, respectively. The chi-square test was used to analyze the differences of elevated blood pressure among students with different characteristics. Multivariate logistic regression model was used to analyze the associations between different obesity types and blood pressure. Results　The detection rate of elevated blood pressure among primary and secondary school students in Yangzhou was 11.09% (7.38% systolic, 6.19% diastolic). Males exhibited higher rates than females (elevated blood pressure: 11.99% vs. 10.08%; systolic: 8.84% vs. 5.76%). The detection rates of elevated blood pressure, elevated systolic blood pressure, and elevated diastolic blood pressure among primary and secondary school students with compound obesity were 17.71%, 13.64%, and 8.54%, respectively, followed by general obesity (11.55%, 7.81%, 6.56%) and isolated abdominal obesity (8%, 3.43%, 4.57%). Multivariate logistic regression analysis showed that the risks of elevated blood pressure, elevated systolic blood pressure, and elevated diastolic blood pressure among primary and secondary school students with compound obesity and general obesity were 2.65 and 1.55 times, 3.51 and 1.91 times, and 1.81 and 1.30 times that of non-obese individuals, respectively. Conclusion　Both compound obesity and general obesity can affect blood pressure, with compound obesity posing the highest risk.
+［Keywords］　 Obesity types; Elevated blood pressure; Primary and secondary school students
+
+
+
+［基金项目］　扬州市基础研究计划（联合专项）卫生健康类项目
+（2024-4-26）
+［作者简介］　杨帆（1994—），女，安徽安庆人，主管医师，硕士研究生学历，主要从事儿童青少年健康研究。
+［通信作者］　陆盛华，E-mail：lsh_wsj@yangzhou.gov.cn
+［收稿日期］　2025-06-23
+
+近年来，由于社会经济的发展和生活方式的改变，我国儿童青少年高血压患病率持续升高［1-2］，其标准化患病率从2011年的8.08%提高到了2015年的11.46%［3］，2020年我国6～18岁儿童青少年高血压患病人群约为680万［4］，已成为日益严峻的公共卫生问题之一。儿童青少年时期的高血压不仅会对生长发育产生不利影响［5-6］，还会导致成年期患高血压的风险增加1/3以上［7］。已有研究结果证实，超重肥胖可显著增加血压偏高的风险［8］，而不同肥胖类型对高血压检出情况存在一定的差异［9-10］，且研究结果尚不一致。本研究基于横断面研究数据，同时探究血压、收缩压以及舒张压偏高与不同肥胖类型的关联，为预防儿童青少年血压偏高提供科学参考依据，对早期识别高危人群、降低未来慢性病负担具有重要意义。
+
+1　对象与方法
+1.1　研究对象　本研究基于国家学生常见病和健康影响因素监测与干预项目，运用分层随机整群抽样的方法，于2024年10—11月，在扬州市3个城区、3个县（市、涉农区）内，随机选取有代表性的2所小学、2所初中、1所高中，城区另抽取1所高中和1所职高。在被选取学校中各年级随机整班抽样，每年级抽取若干班级，保证各年级至少有80名学生。最终纳入9 001名7～18岁有血压测量值和问卷填写信息的中小学生。本研究在开展前已获得调查对象的知情同意。
+1.2　内容与方法 
+1.2.1　问卷调查　采用“学生健康状况及影响因素调查表”收集研究对象基本信息，包括性别、年龄、学段、地区、父母文化程度、是否住校、吸烟饮酒行为、户外活动及睡眠情况、行为习惯等。该调查表源自全国学生常见病和健康影响因素监测与干预工作方案，已经过多轮专家和现场调查论证，具有较高的内容效度。
+1.2.2　体格检查 
+1.2.2.1　身高、体重、腰围 依据《学生健康检查技术规范》（GB/T 26343—2010），统一使用自动上传式身高体重测量仪，由专业人员进行测量，身高精确到0.1 cm，误差≤0.5 cm；体重精确到0.1 kg，误
+差≤0.1 kg。腰围测量使用尼龙带尺，由专业人员进行测量，精确到0.1 cm，误差≤1 cm。
+1.2.2.2　血压　统一采用电子血压计（欧姆龙HBP-1300），在学生平静状态下，由专业人员对学生右臂进行测量。每人测量2次，每次间隔1～2 min，取2次的平均值。若收缩压或舒张压2次读数相差＞5 mmHg
+（1 mmHg=0.133 kPa），需再测量1次，取3次的平均值。
+1.3　指标定义　血压偏高：按照《7岁～18岁儿童青少年血压偏高筛查界值》（WS/T 610—2018），收缩压和（或）舒张压≥同性别、同年龄、同身高百分位血压P95者为血压偏高。肥胖类型：依据性别和年龄的标准《7～18岁儿童青少年高腰围筛查界值》
+（WS/T 611—2018）、《学龄儿童青少年超重与肥胖筛
+查》（WS/T 586—2018）来判定，超重肥胖且腰围< P90
+为一般性肥胖，非超重肥胖且腰围≥P90为单纯腹型肥胖，超重肥胖且腰围≥P90为复合型肥胖。其他指标定义：根据《中小学生一日学习时间卫生要求》［11］，将小学生睡眠时间< 10 h/d、初中生睡眠时间< 9 h/d、高中生睡眠时间< 8 h/d定义为睡眠不足。使用条目“在过去一周，你每天在室内静坐的时间是多少小时多少分钟”来评估静坐时长，按照四分位数分为较短（< P25）、一般（P25～P75）和较长（> P75）［12］。中高强度运动用“过去7 d里，你有几天能做到每天60 min及以上中高强度运动（可累计）（中高强度运动是指让你气喘吁吁或者心跳加快的运动。如跑步、篮球、足球、游泳、健身房内跳健身操、搬重物等）”评价，分别将0～1 d、2～4 d、5～7 d分为低频率、中频率和高频率3类。用条目“到目前为止，你是否曾尝试过吸烟，即使只吸过一两口？”和“你是否喝过一整杯酒？（相当于一听啤酒，一小盅白酒，一杯葡萄酒或黄酒）”分别来评价吸烟和饮酒情况。
+1.4　质量控制　使用精准和校正过的仪器和设备进行测量，且按照统一规程进行操作。本项目工作人员均经过专业培训且通过考核。每天按5%的比例进行随机抽样复测，若错误发生率> 10%，则当天所有数据重新测量。数据录入时采用双录入，并进行逻辑纠错，确保数据质量。
+1.5　统计分析　应用“江苏省学生常见病和健康影响因素监测平台”进行数据录入，使用SPSS 26.0进行统计分析。计量资料用（x±s）表示，采用χ2检验比较血压偏高、收缩压偏高以及舒张压偏高检出率差异；采用logistic回归模型分析不同肥胖类型与血压偏高、收缩压偏高以及舒张压偏高的关联。检验水准取α=0.05。
+
+2　研究结果
+2.1　研究对象基本情况　本研究共纳入9 001人，其中男生4 728人（52.53%）、女生4 273人（47.47%）；年龄7～18岁，平均年龄为（13.59±2.60）岁；
+小学生3 021人（33.56%），初中生3 029人（33.65%），高中生2 951人（32.79%）；城区学生5 272人（58.57%），郊县学生3 729人（41.43%）。非肥
+胖5 038人，肥胖3 963人，其中肥胖学生中一般性肥胖1 281人、单纯腹型肥胖175人、复合型肥胖2 507人。
+2.2　不同人口学特征学生血压偏高检出率比较
+中小学生总体血压偏高检出率为11.09%（998人），收缩压和舒张压偏高检出率分别为7.38%（664人）和6.19%（557人），男生血压偏高、收缩压偏高检出率均高于女生，舒张压偏高检出率女生高于男生，复合型肥胖、一般性肥胖和单纯腹型肥胖中小学生的血压偏高检出率不同，差异均具有统计学意义。不同地区、父母文化程度、是否住校、睡眠是否充足中小学生的血压偏高检出率差异均具有统计学意义（P均< 0.05）。不同性别、学段、地区、父母文化程度、静坐时长、肥胖类型、睡眠是否充足中小学生的收缩压偏高检出率差异均具有统计学意义（P均< 0.05）。不同地区、父母文化程度、肥胖类型中小学生的舒张压偏高检出率差异均具有统计学意义（P均< 0.05）。见表1。
+2.3　中小学生肥胖类型与血压偏高的logistic回归
+分析　分别以中小学生是否血压偏高（1=是，0=否）、
+收缩压偏高（1=是，0=否）、舒张压偏高（1=是，0=否）
+为因变量，以肥胖类型为自变量（1=非肥胖，2=一般性肥胖，3=单纯腹型肥胖，4=复合型肥胖）进行logistic回归分析。单因素和多因素logistic回归分析结果均显示：与非肥胖中小学生相比，一般性肥胖、复合型肥胖中小学生发生血压偏高、收缩压偏高以及舒张压偏高的风险均增加。复合型肥胖发生血压偏高、收缩压偏高以及舒张压偏高的风险分别是非肥胖者的2.65、3.51和1.81倍，一般性肥胖发生血压偏高、收缩压偏高以及舒张压偏高的风险分别是非肥胖者的1.55、1.91、1.30倍（P均< 0.05）。见表2。
+3　讨论
+本次研究发现：扬州市中小学生血压偏高检出率为11.09%，低于四川省（16.44%）［13］、安徽
+省（22.3%）［14］和吉林省（34.67%）［15］中小学生血压偏高率，但高于新疆（8.18%）［16］、拉萨市藏族（8.76%）［17］以及南京市（10.9%）［18］的调查结果，不同地区血压偏高检出率的差异，可能与气候环境及饮食习惯有关。本研究显示：收缩压和舒张压偏高检出率分别为7.38%和6.19%，静坐时长、睡眠情况均是中小学生收缩压的影响因素，但在舒张压检测中未发现此现象，提示在血压偏高的中小学生中更应关注收缩压水平，并积极改善学生久坐行为和睡眠不足的问题。
+男生血压偏高检出率高于女生，与刘冰等［15］和杨梦利等［19］研究结果相同，但与邓希希等［16］的研究结果相反，表明性别对血压偏高的影响仍需进一步研究。郊县中小学生血压偏高检出率高于城区，与烟台市调查结果一致［20］，其原因可能与城、乡儿童青少年的饮食习惯、生活方式、父母受教育水平以及对疾病的认知等有关。血压偏高检出率在初中生中最高，与相关研究结果一致［15，21］，初中阶段的儿童青少年步入青春期，体内生长激素、性激素出现动态变化，再加上学业负担加重，从而导致血压偏高检出率大幅攀升［22-23］。
+儿童青少年肥胖与血压偏高关系密切。本次研究发现：不同肥胖类型中小学生血压偏高检出率不同，且复合型肥胖对血压的影响大于一般性肥胖，收缩压和舒张压呈现相同结果。一项针对中国七省市的研究结果显示［9］：在不同肥胖类型中，复合型肥胖是导致血压偏高最危险的因素，与本研究结果一致。王菲菲等［10］研究也发现：儿童青少年高血压的发生受不同肥胖类型影响，其中复合型肥胖的影响最为显著，可能由于这类群体的心脏承受负荷更大，促使血液对血管的压力增强，进而引发高血压症状［24］。
+同时，复合型肥胖的儿童青少年发生胰岛素抵抗的概率相对较高，水钠无法正常排出，最终致使血压出现异常升高［25］。既往研究结果表明［26］，除了复合型肥胖外，单纯腹型肥胖也会对血压产生较大影响，但本研究未观察到单纯腹型肥胖与血压之间的关联，可能与人群分布有关，还有待进一步研究。一般性肥胖致使血压偏高的风险大于单纯腹型肥胖，可能由于儿童青少年的心血管系统尚未发育成熟，单纯的腹部脂肪堆积对血压的影响较为局限。
+本研究存在一定的局限性：（1）本研究为横断面研究，无法验证因果关联；（2）血压数据仅采集于单一时间点，可能无法全面、准确地体现个体血压偏高的实际状况；（3）本研究获得的行为习惯等信息依赖于研究对象的自我报告，可能导致信息准确性受限，从而产生信息偏倚。未来可开展前瞻性研究，进一步验证本研究发现的关联。
+综上所述，不同肥胖类型的儿童青少年血压偏高检出率存在差异，因此在预防血压偏高的同时应关注体重质量指数和腰围，并将两者结合评估儿童青少年肥胖类型，并针对不同肥胖类型开展早期有效防控措施，改善儿童青少年肥胖状态，同时通过对重点人群进行健康知识的普及与定期监测，提高儿童青少年健康素养，从而降低肥胖和血压偏高的发生率。
+
+利益冲突声明　作者均声明无任何利益冲突
+作者贡献声明　杨帆负责论文撰写；杨帆和姚庆兵负责数据收集；杨帆和朱维维负责整理和分析；陆盛华负责论文审阅修订
+
+4　参考文献
+［1］	Song P, Zhang Y, Yu J, et al. Global prevalence of hypertension in children: A systematic review and Meta-analysis ［J］. JAMA Pediatr, 2019, 173(12): 1154-1163.
+［2］	Ye X, Yi Q, Shao J, et al. Trends in prevalence of hypertension and hypertension phenotypes among Chinese children and adolescents over two decades （1991-2015）［J］. Front Cardiovasc Med, 2021(8): 627741.
+［3］	Yang YJ, Dai J, Min JQ, et al. Prevalence trends of hypertension and influence factors among children and adolescents aged 7-17 years in China, 2011-2015: A serial cross-sectional study ［J］. Front Public Health, 2022(10): 887285.
+［4］	Zhou J, Wu J, Jiang D, et al. National, regional and provincial prevalence of childhood hypertension in China in 2020: A systematic review and modelling study ［J］. Lancet Child Adolesc Health, 2024,  8(12): 872-881.
+［5］	王聪, 张桂霞. 儿童青少年高血压国内外研究新进展 ［J］. 黑龙江医学, 2023, 47(16): 2041-2045.
+［6］	Pradeep BS, Arelingaiah M, Ramamurthy SV, et al. Health and lifestyle issues among youth: A record analysis of contributing factors among beneficiaries attending youth mental health promotion clinics (Yuva Spandana Kendras) in Karnataka, India ［J］. Indian J Community Med, 2023, 48(6): 852-860.
+［7］	阳益德, 袁姝倩, 曾媛, 等. 出生结局与儿童血压水平及血压偏高的关联 ［J］. 卫生研究, 2022, 51(1): 68-73, 79.
+［8］	周苗, 唐蕊, 朱霞, 等. 2017—2019年深圳市龙华区6～18岁学生超重和肥胖与高血压的关系 ［J］. 中华疾病控制杂志, 2023, 27(9): 1096-1100.
+［9］	陈曼曼, 霍家康, 马莹, 等. 中国七省市儿童青少年不同肥胖类型对血压偏高的影响研究 ［J］. 中国儿童保健杂志, 2021, 29(10): 1053-1057.
+［10］	王菲菲, 胡家, 倪林, 等. 儿童青少年不同肥胖类型对心血管代谢异常的影响 ［J］. 中国妇幼保健, 2024, 39(13): 2383-2387.
+［11］	卫生部, 国家标准化管理委员会. 中小学生一日学习时间卫生要求: GB/T 17223—2012 ［S］.北京: 中国标准出版社, 2013.
+［12］	Li S, Lear SA, Rangarajan S, et al. Association of sitting time with mortality and cardiovascular events in high-income, middle-income, and low-income countries ［J］. JAMA  Cardiol, 2022, 7(8): 796-807.
+［13］	刘敏, 兰莹, 马梦婷, 等. 四川省7～17岁中小学在校学生血压偏高与超重肥胖的关系分析 ［J］. 职业卫生与病伤, 2022, 37(6): 358-363. 
+［14］	张昱堃, 王志强, 陈国平, 等. 安徽省中小学生血压偏高流行现状及影响因素 ［J］. 中国学校卫生, 2023, 44(11): 1733-1737.
+［15］	刘冰, 杨硕, 吴晓刚, 等. 吉林省中小学生血压偏高流行现状及影响因素 ［J］. 中国卫生工程学, 2024, 23(1): 32-37.
+［16］	邓希希, 林勤, 潘凯, 等. 新疆2023年中小学生血压偏高现状及相关因素分析中国学校卫生 ［J］. 2024, 45(11): 1619-1628.
+［17］	李宁, 谭力铭, 张强. 2020年拉萨市藏族中小学生体质指数与血压的关系 ［J］. 卫生研究, 2024, 53(5): 740-745.
+［18］	刘黎, 刘辉, 叶盛, 等. 生活方式对南京市儿童青少年血压偏高的影响研究 ［J］. 中国健康教育, 2023, 39(2): 106-110.
+［19］	杨梦利, 徐学琴, 赵倩倩, 等. 河南省7～18岁学生血压现状及影响因素分析 ［J］. 现代预防医学, 2023, 50(7): 1240-1244.
+［20］	孙月琳, 张晓瑜, 程晓松, 等. 2018—2022年烟台市儿童体质量指数和血压偏高动态变化关系的队列研究 ［J］. 现代预防医学, 2024, 51(13): 2364-2380.
+［21］	姚丽娟, 曲静, 姜伟伟. 儿童青少年不同体质量指数与血压水平关联的队列研究 ［J］. 中国学校卫生, 2023, 44(5): 773-777.
+［22］	Wood CL, Lane L C, Cheetham T. Puberty: Normal physiology (brief overview) ［J］. Best Pract Res Clin Endocrinol Metab, 2019, 33(3): 101265.
+［23］	Nokoff N, Thurston J, Hilkin A, et al. Sex differences in effects of obesity on reproductive hormones and glucose metabolism in early puberty ［J］. J Clin Endocrinol Metab, 2019, 104(10): 4390-4397.
+［24］	吴桂平, 刘兆奕, 林瑶瑶. 儿童期肥胖与其成人高血压和左心室肥厚的相关性研究 ［J］. 河北医学, 2022, 28(1): 127-131.
+［25］	沈益妹, 章奇, 俞梅华, 等. 肥胖和中心性肥胖高血压控制不良患者合并血脂异常、糖尿病和高尿酸血症的分析 ［J］. 中国卫生检验杂志, 2023, 33(3): 327-331.
+［26］	孙丽姣, 刘尚红, 李静, 等. 宁夏儿童青少年不同肥胖类型与血压水平的关联 ［J］. 中国学校卫生, 2018, 39(4): 495-497. 
+［编辑］　宋歌

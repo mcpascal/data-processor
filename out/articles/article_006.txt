@@ -1,0 +1,99 @@
+P827
+
+学生常见病及影响因素专栏
+
+文章编号：1001 - 7062（2025）11 - 0827 - 06    DOI：10.20161/j.cnki.32-1199/R.20250189
+
+
+江苏省中小学生腹型肥胖和血压偏高共患
+影响因素分析
+
+杨若寒1，王欣2，张锡彦2，杜伟1，信义亮2，李佩璇2，杨婕2
+
+1.东南大学公共卫生学院，江苏  南京  210009；
+2.江苏省疾病预防控制中心，江苏  南京  210009
+
+[摘要]　目的　探究江苏省中小学生腹型肥胖和血压偏高共患影响因素，为儿童青少年常见病防控提供依据。方法　于2023年9—11月，采用分层随机整群抽样的方法,在江苏省选取139 386名中小学生作为研究对象,进行体格检查和问卷调查，内容涵盖学生基本信息、饮食运动行为以及心理因素等指标。采用多元logistic回归模型分析仅腹型肥胖、仅血压偏高以及腹型肥胖和血压偏高共患的影响因素。结果　腹型肥胖和血压偏高共患检出率为7.02%。地区为苏中（OR=1.16）、母亲学历为初中/中专/高中（OR=1.05）和大学及以上（OR=1.08）、有时或每天喝含糖饮料（OR=1.08）、有时或每天吃新鲜蔬菜（OR=1.16）、压力为轻中度（OR=1.08）和重度及以上（OR=1.12）、每天屏幕时长≥ 2 h（OR=1.07）、每天户外活动时长≥ 2 h（OR=1.04）与仅腹型肥胖呈正相关。学段为初中和高中（OR=1.27、1.43）、城乡为郊县（OR=1.07）、地区为苏中（OR=1.22）与仅血压偏高呈正相关。学段为初中和高中（OR=1.36、1.99）、地区为苏中（OR=1.45）、父亲学历为初中/中专/高中（OR=1.12）、有时或每天喝含糖饮料（OR=1.12）、有时或每天吃新鲜蔬菜（OR=1.37）、压力重度及以上（OR=1.11）、每天屏幕时长≥ 2 h（OR=1.08）与腹型肥胖和血压偏高共患呈负相关。性别为女（OR=0.56）、城乡为郊县（OR=0.93）、地区为苏北（OR=0.79）、有时或每天吃早餐（OR=0.76）、睡眠充足（OR=0.93）、中高强度体力活动达标（OR=0.76）与共患呈负相关。结论　不健康饮食、睡眠不足、体力活动不足、压力大是腹型肥胖和血压偏高共患可能的影响因素。应倡导中小学生每天吃早餐和不喝含糖饮料，保证充足睡眠和运动，保持良好的心态，减少儿童腹型肥胖和血压偏高共患的发生。
+[关键词]　腹型肥胖；血压偏高；共病；儿童青少年；影响因素
+[中图分类号]　R 179          [文献标志码]　A
+
+Analysis of influencing factors for the co-occurrence of abdominal obesity and elevated blood pressure among primary and secondary school students in Jiangsu 　YANG Ruohan1, WANG Xin2, ZHANG Xiyan2, DU Wei1, XIN Yiliang2, LI Peixuan2, YANG Jie2.
+1. School of Public Health, Southeast University, Nanjing 210009, Jiangsu, China; 2. Jiangsu Center for Disease Control and Prevention, Nanjing 210009, Jiangsu, China
+［Abstract］　 Objective　To explore the influencing factors for the co-occurrence of abdominal obesity and elevated blood pressure among primary and secondary school students in Jiangsu, and to provide evidence for the prevention and control of common health issues in children and adolescents. Methods　From September to November 2023, a stratified random cluster sampling method was used to select 139 386 primary and secondary school students in Jiangsu. Physical examinations and questionnaire surveys were conducted, covering indicators such as basic student information, dietary and exercise behaviors, and psychological factors. A multinomial logistic regression model was performed to analyze the influencing factors for abdominal obesity only, elevated blood pressure only, and the co-occurrence of abdominal obesity and elevated blood pressure. Results　The detection rate of the co-occurrence of abdominal obesity and elevated blood pressure was 7.02%. Abdominal obesity only was positively correlated with being in the central-Jiangsu region (OR=1.16), mother’s education level of junior high school/secondary specialized school/high school (OR=1.05) or college and above (OR=1.08), sometimes or daily consumption of sugar-sweetened beverages (OR=1.08), sometimes or daily consumption of fresh vegetables (OR=1.16), mild-to-moderate stress (OR=1.08) or severe and above stress (OR=1.12), daily screen time of ≥ 2 h (OR=1.07), and daily outdoor activity time of ≥ 2 h (OR=1.04). Elevated blood pressure only was positively correlated with being in junior high school and senior high school (OR=1.27 and 1.43), living in suburban counties (OR=1.07), and being in the central-Jiangsu region (OR=1.22). The co-occurrence of abdominal obesity and elevated blood pressure was positively correlated with  being in junior high school and senior high school (OR=1.36 and 1.99), being in the central-Jiangsu region (OR=1.45), father’s education level of junior high school/secondary specialized school/high school (OR=1.12), sometimes or daily consumption of sugar-sweetened beverages (OR=1.12), sometimes or daily consumption of fresh vegetables (OR=1.37), severe and above stress (OR=1.11), daily screen time of ≥ 2 h (OR=1.08). The co-occurrence was negatively correlated with being female (OR=0.56), living in suburban counties (OR=0.93), being in northern Jiangsu (OR=0.79), sometimes or daily breakfast consumption (OR=0.76), adequate sleep (OR=0.93), and meeting the criteria for moderate-to-high-intensity physical activity (OR=0.76). Conclusions　Unhealthy diet, insufficient sleep, inadequate physical activity, and high stress are potential influencing factors for the comorbidity of abdominal obesity and elevated blood pressure. Primary and secondary school students should be encouraged to eat breakfast daily, avoid sugar-sweetened beverages, ensure adequate sleep and physical activity, and maintain a positive mindset to reduce the comorbidity of abdominal obesity and elevated blood pressure in children.
+［Keywords］　 Abdominal obesity; Elevated blood pressure; Comorbidity; Children and adolescents; Influencing factors
+
+［基金项目］　2024年度江苏省青年科技人才托举工程（001004330HT）
+［作者简介］　杨若寒（2001—），女，江苏南通人，硕士研究生在读，研究方向为儿童肥胖。
+［通信作者］　杨婕，E-mail：july-summer@jscdc.cn
+［收稿日期］　2025-06-19
+
+当前，儿童青少年健康面临的一个突出问题是，学生常见病中多病共存的情况日益凸显，对其身心健康构成显著威胁［1］。据相关报道，随着生活质量的提高，儿童超重肥胖率呈现上升趋势。2017年我国男生和女生的腹型肥胖检出率分别为15%和13.8%［2］。2023年上海市普陀区儿童青少年男生和女生腹型肥胖检出率分别为24.6%和15.5%［3］。腹型肥胖以内脏脂肪过度堆积为特征，相较于全身性肥胖，其与高血压、糖尿病等疾病的关系更为密切。与此同时，儿童血压偏高的检出率在全球范围内呈显著上升趋势，2021年我国儿童青少年血压偏高检出率为15.2%［4］。目前，多项研究结果表明腹型肥胖和血压偏高之间存在一定关联，且肥胖合并血压偏高对健康的影响更大［5］。
+目前，关于腹型肥胖或血压偏高各自的影响因素已有较多探讨。研究表明，不健康的饮食行为、身体活动不足、屏幕时间过长等是二者共同面临的常见风险因素［6-8］。然而，现有研究多侧重于对腹型肥胖或血压偏高进行单独的影响因素分析，对于二者共患情况的研究相对有限。基于以上背景，本研究分析了江苏省儿童青少年腹型肥胖和血压偏高共患的影响因素，旨在从群体层面识别高效且重要的复合指标，为制订针对性的公共卫生干预策略提供科学依据。
+
+1　对象和方法
+1.1　对象　于2023年9—11月，采用分层随机整群抽样的方法，在江苏省13个设区市开展抽样工作。从各设区市每个城区随机抽取7所学校（2所小学、2所初中、2 所普通高中、1 所职高），每个涉农县（市、区）随机抽取5 所学校（2 所小学、2 所初中、1 所普通高中）开展监测工作。在被选取学校各年级随机抽取 2 个及以上班级，被抽取班级全体学生参加监测，确保每个年级至少 80 人。考虑到一至三年级学生理解能力不足以支撑完成问卷，本调查对象为小学四年级至职高三年级学生。剔除未参加行为影响因素调查的学生，排除具有先天性疾病（肥胖、血压偏高等）和问卷信息缺失学生，保留年龄在6～17岁的学生后，本次研究共纳入有效样本139 386名，其中男生72 495名、女生66 891名；小学、初中、高中学生分别为47 568、47 396、44 422名。本研究已通过东南大学附属中大医院伦理委员会批准（2023ZDSYLL456-P01），所有研究对象均由本人或家长签署了知情同意书。
+1.2　方法
+1.2.1　问卷调查　本研究采用《2023年全国学生常见病及健康影响因素监测与干预》中的学生健康状况及影响因素调查表进行数据采集，学生问卷通过问卷系统在电脑上进行填写，并设置逻辑跳转。内容涵盖性别、年级等基本信息以及饮食运动行为（如含糖饮料、油炸食品、新鲜水果摄入、中高强度体力活动）、心理因素（如压力）、电子屏幕使用情况、户外活动及睡眠情况等指标。
+1.2.2　体格测量　由检测队专业人员进行腰围测量。被检者自然站立，双臂适当张开下垂，两足分开30～40 cm，露出腹部。测量时平缓呼吸，带尺经两侧十二肋骨下缘与髂嵴上缘之间的中点，水平环绕一周测量。测量时应使尼龙带尺贴近皮肤但避免紧压而陷入皮肤。
+1.2.3　血压测量　血压测量由专业的检测队人员完成，使用OMRON J710上臂式医用电子血压计，受检者取坐位，右臂自然前伸，与心脏保持同一水平。测量前受检者需静坐10～15 min，应相隔1～2 min重复测量，取2次读数的平均值记录，如果收缩压或舒张压的2次读数相差5 mmHg以上，应测量第3次，取3次读数的平均值记录。
+1.2.4　指标定义　腹型肥胖：根据《学龄儿童青少年超重与肥胖筛查》（WS/T 586—2018）［9］，将腰围超过同性别、同年龄人群的P90定义为腹型肥胖。
+血压偏高：依据《7岁～18岁儿童青少年血压偏高筛查界值》（WS/T 610—2018）［10］，儿童青少年血压偏高的判定标准为，收缩压和/或舒张压超过同性别、同年龄及同身高百分位人群的P95血压。
+学生常见病共患：根据《学生常见病多病共防技术指南》［11］，多病指同一个体同时存在2种或以上的健康问题，这些问题之间可能并无直接关联，也可能彼此产生影响。压力：采用的情绪自评量表精简版（DASS-21）进行评估。压力量表≤14分为正常，15～25 分为轻中度，≥26分为重度及以上。睡眠时间：参照国家《中小学生一日学习时间卫生要求》［12］，将小学生每天睡眠时间≥10 h、初中生每天睡眠时间≥9 h、高中生每天睡眠时间≥8 h定义为睡眠充足。中高强度体力活动：根据《中国儿童青少年身体活动指南》［13］的标准，将每日进行至少60 min的中高强度身体活动定义为达标。户外活动和屏幕时间：每天户外活动时间应不少于2 h，屏幕时间应保持在2 h之内［14］。
+1.3　质量控制　各地区规范数据采集、管理、应用，适时进行评估；使用符合要求的检测仪器和设备，严格按照方案开展活动。确保参加检测人员100%培训且考核后上岗，加强现场质量控制，选取5%的学生进行现场复核。江苏省统一采用“江苏省学生常见病和健康影响因素监测系统”的电子问卷进行现场问卷填写及监测数据录入，问卷为选项题目，且问卷系统中设置逻辑检验和逻辑跳转，在数据处理中已删除缺失问卷。
+1.4　统计学分析　采用Epidata 3.1软件建立数据库，使用R 4.4.3软件进行统计分析。计量资料采用（x±s）的形式表示，分类变量采用构成比/率表示，采用t/χ2检验比较不同特征中小学生的腹型肥胖和血压偏高共患以及非共患的差异。以腹型肥胖和血压偏高共患情况作为因变量（分为正常、仅腹型肥胖、仅血压偏高和共患4类），以学段、性别、城乡、地区、父母学历、含糖饮料摄入、油炸食品摄入、新鲜水果摄入、新鲜蔬菜摄入、乳制品摄入、早餐摄入、压力水平、每日睡眠时长、每日静坐时长、中高强度身体活动、每日屏幕时间、每日户外活动时长为自变量，使用多元logistic回归对共患的影响因素进行分析。运用双侧检验，检验水准α=0.05。
+
+2　结 果
+2.1　江苏省中小学生腹型肥胖和血压偏高共患
+情况　腹型肥胖和血压偏高共患检出率为7.02%
+（9 780名），男生共患检出率8.30% （6 015名）高于女生5.63%（3 765名），高中生共患检出率最高，
+为9.61%（4 267名），初中生次之，为6.88%（3 261名），小学生最低，为4.73% （2 252名），差异均具有统计学意义（P均< 0.001）。不同学段、性别、城乡、地区、父母学历、含糖饮料摄入、油炸食品摄入、新鲜蔬菜摄入、早餐摄入、睡眠时长、静坐时长、中高强度体力活动水平、屏幕时长、户外活动时长学生的腹型肥胖和血压偏高共患检出率差异均具有统计学意义（P均< 0.001）。见表1。
+2.2　江苏省中小学生腹型肥胖和血压偏高共患相关因素logistic回归分析　以腹型肥胖和血压偏高共患情况为因变量（正常=0，仅患腹型肥胖=1，仅患血压偏高=2，共患=3），以不同学段（小学=0，初中=1，高中=2）、性别（男=0，女=1）、城乡（城区=0，郊县=1）、地区（苏南=0，苏中=1，苏北=2）、父母学历（小学及以下=0，初中/中专/高中=1，大学及以
+上=2）、含糖饮料摄入（从来不喝=0，有时或每天
+喝 =1）、油炸食品摄入（从来不吃=0，有时或每天
+吃=1）、新鲜水果摄入（从来不吃=0，有时或每天
+吃=1）、新鲜蔬菜摄入（从来不吃=0，有时或每天
+吃=1）、乳制品摄入（从来不吃=0，有时或每天
+吃=1）、早餐摄入（从来不吃=0，有时或每天吃=1）、压力（正常=0，轻中度=1，重度及以上=2）、睡眠时
+长（不足=0，充足=1）、静坐时长（< 8 h=0，≥8 h=1）、
+中高强度体力活动（不达标=0，达标=1）、屏幕时
+长（< 2 h=0，≥2 h=1）、户外活动时长（< 2 h=0，≥2 h=1）为自变量纳入logistic回归。结果表明，地区为苏中（OR=1.16）、母亲学历为初中/中专/高中（OR=1.05）和大学及以上（OR=1.08）、有时或每天喝含糖饮料（OR=1.08）、有时或每天吃新鲜蔬菜（OR=1.16）、压力为轻中度（OR=1.08）和重度及以上（OR=1.12）、屏幕时长超过2 h（OR=1.07）、户外活动时长超过2 h（OR=1.04）与仅腹型肥胖呈正相关。学段为初中和高中（OR=1.27、1.43）、城乡为郊县（OR=1.07）、地区为
+苏中（OR=1.22）与仅血压偏高呈正相关。学段为初中和高中（OR=1.36、1.99）、地区为苏中（OR=1.45）、父亲学历为初中/中专/高中（OR=1.12）、有时或每天喝含糖饮料（OR=1.12）、有时或每天吃新鲜蔬菜（OR=1.37）、压力重度及以上（OR=1.11）、屏幕时长超过2 h（OR=1.08）与腹型肥胖和血压偏高共患呈正相关。性别为女（OR=0.56）、城乡为郊县（OR=0.93）、地区为苏北（OR=0.79）、有时或每天吃早餐（OR=0.76）、睡眠充足（OR=0.93）、中高强度体力活动达标（OR=0.76）与共患呈正相关。见表2。
+3　讨论
+本次研究发现：2023年江苏省中小学生腹型肥胖共患血压偏高检出率为7.02%。学段为初中和高中、地区为苏中、父亲学历为初中/中专/高中、有时或每天喝含糖饮料、有时或每天吃新鲜蔬菜、压力重度及以上、屏幕时长≥2 h与腹型肥胖和血压偏高共患呈正相关。性别为女、城乡为郊县、地区为苏北、有时或每天吃早餐、睡眠充足、中高强度体力活动达标与共患呈负相关。其中，父亲学历为初中/中专/高中只与共患呈正相关，睡眠充足只与共患呈负相关，与仅腹型肥胖和仅血压偏高无关。
+学段为初中和高中与腹型肥胖和血压偏高共患呈正相关，这可能与高学段学生课业负担加重，导致体力活动减少、久坐时间增加及睡眠不足有关。在性别方面，女生腹型肥胖和血压偏高共患的风险更低［15］。这可能与女生在生活中更倾向于控制饮食有关，也可能与青春期前后女生体内较高的雌激素水平对血压的保护性调节有关［16］。城乡为郊县、地区为苏北的儿童青少年腹型肥胖和血压偏高共患呈负相关，这可能与更多的户外活动机会和更简单健康的饮食有关［17］。
+在饮食摄入方面，结果表明，摄入较多的含糖饮料和不吃早饭与腹型肥胖和血压偏高共患呈正相关。含糖饮料含有较高的糖分，过量摄入容易导致肥胖和血压升高，而不规律的早餐摄入可能导致全天膳食结构失衡和能量分布异常，从而导致儿童青少年腹型肥胖与血压偏高共患［18-19］。本研究发现：摄入过多的蔬菜可增加腹型肥胖和高血压共患的风险，这与常识相悖，考虑可能由如下因素所致：一是信息的收集由学生自填，可能存在一定的信息偏移；二是本研究的人群以高年级学生居多，此群体可能存在一天2次在外就餐的情形。为追求口感，商家在处理菜品时普遍会选择高油高盐的烹饪方式，学生在摄入青菜时也摄入过量油盐，从而掩盖了青菜的正向作用［20］，该结果需要在今后的前瞻性研究和更加精细化的饮食评估中进一步验证。
+较高的身体活动水平、屏幕时间少于2 h和睡眠充足与腹型肥胖和血压偏高呈负相关，这在既往的研究中也得到过证实［21-22］。这一发现提示，良好的生活方式能有效预防腹型肥胖共患血压偏高。既往研究亦证实，规律的身体活动能够改善能量代谢和心血管功能，减少腹部脂肪堆积的同时减少因脂肪堆积而导致的血压升高风险［23］。此外，控制屏幕时间有助于减少儿童久坐不动行为，并减少长时间面对屏幕可能引起的额外的热量摄入［24］。充足的睡眠可以调节能量平衡，稳定血压水平［25］。因此，促进运动、减少屏幕时长和保证睡眠充足，对预防和控制儿童腹型肥胖和血压偏高共患具有重要意义。
+压力在重度及以上与腹型肥胖和血压偏高共患呈正相关，这一结果提示，压力可能在中心性肥胖和高血压的病理生理过程中扮演了比我们以往认识更为核心和普遍的角色，其影响不仅限于单一疾病，还可能驱动多种心血管代谢风险因素的聚集。
+本研究存在一定的局限性。第一，本研究为横断面的影响因素分析，无法验证相关因素与共病之间的因果关联。第二，问卷答案的收集采用学生自填的方式，可能会存在一定的信息偏倚。第三，受限于研究规模和问卷长度，一些可能重要的因素如盐、学生个体口味偏好等未纳入调查，这可能会遗漏部分潜在的影响路径。未来研究可以进一步细化调查和分析。
+综上所述，江苏省儿童青少年饮食情况、运动行为与生活习惯与腹型肥胖和血压偏高共患密切相关。学校应确保学生每日有足够的体育锻炼时间，科学安排体育课程与课间活动，减少学生连续久坐行为。家长应积极引导孩子形成健康的膳食结构，控制高糖食物的摄入，控制儿童屏幕时长，保障充足的睡眠，共同预防腹型肥胖和血压偏高共患问题的发生。
+
+利益冲突声明　作者均声明无任何利益冲突
+作者贡献声明　杨若寒负责研究构思、数据处理和分析和论文撰写；王欣、张锡彦、信义亮、李佩璇负责数据收集和初步处理；杜伟、杨婕负责论文审阅修订
+
+4 　参考文献
+［1］	宋逸, 张秀红, 马军. 儿童青少年主要健康问题“共病—共因—共防”机制建立与探索 ［J］. 中国学校卫生, 2023, 44(9): 1281-1285.
+［2］	南晶, 蔡姝雅, 朴玮, 等. 2016—2017年中国7～17岁儿童青少年中心型肥胖现况及特征 ［J］. 卫生研究, 2025, 54(3): 390-396. 
+［3］	张瑜, 于硕, 王冰清, 等. 2018—2023 年上海市普陀区 7~18 岁儿童青少年中心性肥胖变化趋势分析 ［J］. 中国全科医学, 2024, 27(33): 4168. 
+［4］	由文烁, 郭齐雅, 曹薇, 等. 中国7～17岁儿童青少年血压偏高及其与膳食模式的关联［J］. 中国学校卫生, 2025, 46(6): 863-867. 
+［5］	李成. 儿童期腹型肥胖及其4年纵向变化与血压偏高发生风险的关联研究 ［D］. 济南: 山东大学, 2023. 
+［6］	Khoury N,  Martinez MÁ, Garciduenas-Fimbres TE, et al. Ultraprocessed food consumption and cardiometabolic risk factors in children ［J］. JAMA Network Open, 2024, 7(5): e2411852.
+［7］	Obita G, Alkhatib A. Effectiveness of lifestyle nutrition and physical activity interventions for childhood obesity and associated comorbidities among children from minority ethnic groups: A systematic review and meta-analysis ［J］. Nutrients, 2023, 15(11): 2524. 
+［8］	宋怡雯. 长春市中小学生超重肥胖、中心性健康状况及影响因素研究 ［D］. 长春: 吉林大学, 2024.
+［9］	国家卫生和计划生育委员会. 学龄儿童青少年超重与肥胖筛查: WS/T 586—2018 ［S］. 北京: 中国标准出版社, 2018.
+［10］	国家卫生健康委员会. 7岁～18岁儿童青少年血压偏高筛查界值: WS/T 610—2018 ［S］. 北京: 中国标准出版社, 2018.
+［11］	陶舒曼, 伍晓艳, 陶芳标. 《学生常见病多病共防技术指南》专题解读 ［J］. 中国学校卫生, 2024, 45(10): 1372-1377.
+［12］	卫生部. 中小学生一日学习时间卫生要求: GB/T 17223—2012 ［S］. 北京: 中国标准出版社, 2012.
+［13］	中国儿童青少年身体活动指南制作工作组. 中国儿童青少年身体活动指南 ［J］. 中国循证儿科杂志, 2017, 12(6): 401-409.
+［14］	国家卫生健康委员会. 中国公民健康素养——基本知识与技能释义（2024版） ［Z］. 北京, 2024.
+［15］	张奕, 蒋家诺, 陈力, 等. 厦门市儿童肥胖和高血压共病现状及其多维度影响因素 ［J］. 中国学校卫生, 2023, 44(10): 1464-1467, 1472.
+［16］	Wojcik M, Starzyk JB, Drozdz M, et al. Effects of puberty on blood pressure trajectories-underlying processes ［J］. Current Hypertension Reports, 2023, 25(7): 117-125.
+［17］	Tian Y, Liu L, Wang X, et al. Urban-rural differences in physical fitness and out-of-school physical activity for primary school students: A county-level comparison in Western China ［J］. International Journal of Environmental Research and Public Health, 2021, 18(20): 10813.
+［18］	刘伟, 邹瑜玲, 罗江洪. 儿童青少年早餐频次与肥胖关系的Meta分析 ［J］. 赣南医科大学学报, 2024, 44(9): 928-932, 972.
+［19］	Aparicio-Cercos C, Alacreu M, Salar L, et al. Waist-to-height ratio and skipping breakfast are predictive factors for high blood pressure in adolescents ［J］. Scientific Reports, 2020, 10(1): 16704. 
+［20］	陈勇, 吕筠, 李立明, 等. 中国9省居民膳食、体力活动与血压水平关系的纵向分析研究 ［J］. 中华高血压杂志, 2010, 18(10): 1000. 
+［21］	杨帆, 姚庆兵, 朱维维, 等. 睡眠饮食行为和中小学生超重肥胖与血压偏高共存的关联 ［J］. 中国学校卫生, 2025, 46(7): 1037-1041. 
+［22］	黄婷, 周州, 韦琳, 等. 柳州市城区7～17岁儿童少年睡眠时间及其与高血压的关系 ［J］. 中国儿童保健杂志, 2020, 28(9): 1044-1046, 1068. 
+［23］	De Simone G, Mancusi C, Hanssen H, et al. Hypertension in children and adolescents ［J］. European Heart Journal, 2022, 43(35): 3290-3301. 
+［24］	Jensen ML, Carpentier FRD, Corvalán C, et al. Television viewing and using screens while eating: Associations with dietary intake in children and adolescents ［J］. Appetite, 2022(168): 105670. 
+［25］	De Moraes ACF, Ma MY, Nascimento-Ferreira MV, et al. Impact of environmental noise and sleep health on pediatric hypertension incidence: ABCD study ［J］. Journal of the American Heart Association, 2024, 13(22): e037503. 
+［编辑］　刘荣

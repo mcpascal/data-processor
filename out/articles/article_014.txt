@@ -1,0 +1,102 @@
+P871
+
+· 学校医学保健与实践 ·
+
+
+文章编号：1001 - 7062（2025）11 - 0871 - 04    DOI：10.20161/j.cnki.32-1199/R.20250197
+
+
+硬膜外分娩镇痛转行硬膜外
+麻醉剖宫产术成败的影响因素分析
+
+郝婷，石祥奎，沐宇
+
+
+徐州市妇幼保健院，江苏 徐州 221000
+
+
+［摘要］ 目的 分析分娩镇痛转行硬膜外麻醉剖宫产术成败的影响因素。方法 采用随机数字表法抽取在徐州市妇幼保健院2023年1月—2024年6月进行硬膜外分娩镇痛转行硬膜外麻醉剖宫产术的产妇198例，按照硬膜外麻醉是否成功，分为成功组、失败组。对比分析2组一般资料、分娩镇痛与剖宫产指标以及新生儿指标，影响因素分析采用logistic回归。结果 成功组179例，失败组19例。成功组使用缩宫素催产93例（51.96%）、分娩镇痛时间为（373.94±58.48）min、患者自控镇痛给药次数［M（P25，P75）］为0 （0，1）次，失败组分别为15例（78.95%）、（495.37±43.33）min、2（1，2）次，差异均有统计学意义（χ2=5.048，P =0.025；t =-8.790，P＜0.001；Z =-5.681，P＜0.001）。成功组产妇术前平均动脉压为（113.47±6.72）mmHg、宫口扩张（4.16±0.57）cm，失败组分别为（117.11±5.08）mmHg、（4.76±0.76）cm，差异均有统计学意义（t =-2.287、-4.175，P＜0.05）。经logistic回归分析结果显示，使用缩宫素催产、患者自控镇痛次数较多、镇痛时间较长、术前宫口较大、平均动脉压高增加了硬膜外分娩镇痛转行硬膜外麻醉剖宫产术的失败风险。结论 硬膜外分娩镇痛转行硬膜外麻醉的成败受分娩镇痛时是否需要缩宫素催产、患者自控镇痛给药次数等因素影响。对于这类产妇，需及时更改剖宫产麻醉方式，减少不良母婴结局。
+ 　［关键词］  分娩镇痛；硬膜外麻醉；剖宫产；影响因素
+ 　［中图分类号］   R 719  ［文献标志码］    A
+
+
+Analysis of influencing factors on the success or failure of cesarean section under epidural anesthesia after epidural labor analgesia HAO Ting, SHI Xiangkui, MU Yu. Xuzhou Maternal and Child Health Hospital, Xuzhou 221000, Jiangsu, China
+  ［Abstract］ Objective To analyze the influencing factors of the success of epidural analgesia for cesarean section
+after epidural labor analgesia. Methods A total of 198 parturients who underwent epidural analgesia during delivery followed by epidural labor anesthesia for cesarean section at Xuzhou Maternal and Child Health Hospital between January 2023 and June 2024 were randomly selected using a random number table method. They were divided into a success group and a failure group based on epidural anesthesia outcomes. General data, epidural analgesia status, cesarean section indicators, and neonatal indicators of the two groups were compared and analyzed respectively. Logistic regression was applied to analyse the influencing factors. Results A total of 179 successful cases and 19 failed cases were collected. In the success group, 93 cases
+(51.96%) required oxytocin induction, median labour analgesia duration was (373.94 ± 58.48) min, and median patient-controlled analgesia frequency [M (P25, P75) of 0 (0, 1) time. The above data in the failure group were 15 cases (78.95%), (495.37 ±43.33) min, and 2 (1,2) times, respectively, showing statistically significant differences (χ2=5.048, P=0.025;
+t=-8.790, P<0.001；Z=-5.681, P<0.001). Preoperative mean arterial pressure and dilation of the cervix in the success group were (113.47 ± 6.72) mmHg and (4.16 ± 0.57) cm, respectively, while those in the failure group were (117.11 ± 5.08) mmHg and (4.76 ± 0.76) cm, with statistically significant differences (t=-2.287, -4.175, P<0.05). Logistic regression analysis showed that oxytocin induction, higher patient⁃controlled analgesia frequency, prolonged duration of analgesia, larger preoperative cervix, and high mean arterial pressure increased the risk of failure in transitioning from epidural labor analgesia to epidural anesthesia for cesarean section. Conclusions The success or failure of switching from epidural labor analgesia to epidural anesthesia is influenced by factors such as the need for oxytocin induction during labor analgesia, and patient⁃controlled analgesia frequency, etc. Timely adjustment of anesthesia methods is critical to reduce adverse maternal and neonatal outcomes.
+  ［Keywords］ Labor analgesia; Epidural anesthesia; Cesarean section; Influencing factors
+
+
+［基金项目］ 徐州市卫生健康委2021年度青年医学科技创新立项
+                         项目（XWKYHT20210546）
+［作者简介］ 郝婷（1990 —），女，江苏徐州人，主治医师，硕士研究
+                         生学历，从事妇产科手术麻醉工作。
+［通信作者］ 沐宇，E-mail：15162240142@163.com
+［收稿日期］ 2024-09-24
+
+
+产妇分娩疼痛程度通常在5级以上，通常持续数小时甚至数天。分娩疼痛不仅消耗产妇体力，导致宫缩乏力，影响产程进展，而且可引起焦虑，导致难产，影响母婴安全［1］。分娩镇痛是通过镇痛药物来降低产妇分娩时疼痛程度、提高产妇分娩舒适度的一种方法，可以增强产妇顺产信心，降低因惧怕疼痛而选择剖宫产的比例，有效提高分娩质量［2］。当前，硬膜外分娩镇痛使用最为广泛，也是国内外公认最有效的分娩镇痛方法［3］。对于分娩失败转行剖宫产术的孕妇，选择合适的麻醉方式，保证确切的麻醉效果对产妇手术顺利进行至关重要。产妇转行剖宫产术时可通过预先留置的硬膜外导管迅速实施硬膜外麻醉，从而为胎儿的娩出争取时间，且产妇术中循环稳定，麻醉效果满意［4］。但也有研究结果显示硬膜外剖宫产麻醉的麻醉失败率较高，甚至达30%以上［5-7］。为了保证手术的顺利进行，虽然更改麻醉方式可行，但对产妇和胎儿来说仍存在某些风险，比如分娩镇痛后腰麻穿刺难度的增加和全身麻醉时可能发生的困难插管、呕吐误吸，以及静脉麻醉药物对胎儿呼吸循环的影响。本研究对硬膜外分娩镇痛转行硬膜外剖宫产术麻醉效果不佳的原因进行分析，以便为制订相应的预处理对策提供依据。
+
+1 对象和方法
+1.1 研究对象 采用随机数字表法回顾性抽取2023年1月—2024年6月在徐州市妇幼保健院实施硬膜外分娩镇痛无法顺利分娩转行剖宫产术的198例单胎妊娠产妇作为研究对象。其中，179例采用硬膜外麻醉顺利完成剖宫产术的产妇设为成功组，19例因硬膜外麻醉效果不佳而采用辅助性静脉麻醉或改为全身麻醉的产妇设为失败组。硬膜外麻醉效果不佳定义为：硬膜外注射入麻醉药物约10 min之后，测试麻醉阻滞的范围过于狭窄或者偏向一侧，阻滞不完全，产妇痛感明显，肌肉紧张，甚至无麻醉效果［8］。本研究抽取病历资料获得了医务科的授权，本研究经徐州市妇幼保健院伦理委员会审查通过［〔2022〕伦审第（07）号］。
+1.2 分娩镇痛方法 产妇取右侧卧位，选择L2-3或者L3-4间隙进行穿刺，硬膜外置管的深度在3～5 cm，经硬膜外导管注入试验剂量（含1 ∶ 20万肾上腺素的1.5%利多卡因3 mL），观察3 min。若无异常，镇痛配方采用0.125%罗哌卡因复合0.4 μg/mL舒芬太尼，首剂负荷量为10～12 mL，维持剂量为5～8 mL/h，患者自控镇痛剂量为5～8 mL，控制时间为20 min。观察并处理分娩镇痛过程中的异常情况，并填写分娩镇痛记录单。分娩结束后观察2 h，产妇无异常情况离开产房前拔出硬膜外导管。
+1.3 剖宫产麻醉方法 观察组患者分娩镇痛后，带硬膜外导管入室。常规给予氧流量2 L/min吸氧，心电监护。患者侧卧，观察无痛分娩穿刺点，确认硬膜外导管未脱出，回收无血液或脑脊液，注入试验剂量（含1 ∶ 20万肾上腺素的1.5%利多卡因3 mL），观察3 min。若无异常，注入0.75%罗派卡因12 mL，从硬膜外注射药物至手术切皮不少于10 min。失败组为硬膜外麻醉效果不佳的患者，在硬膜外麻醉的基础上，单次静脉给予艾司氯胺酮0.2～0.5 mg/kg，必要时可重复给药。
+1.4 分析指标 包括产妇一般资料（年龄、身高、体重、孕周、产次、受孕方式等）、分娩镇痛指标［如置管的深度、穿刺的间隙、导管在皮肤的刻度、镇痛前后疼痛视觉模拟评分（VAS）、患者自控镇痛（Patient-Controlled Analgesia，PCA）次数等］和剖宫产指标（如术前宫口大小、手术时间、胎儿娩出时间、硬膜外分娩镇痛转行硬膜外剖宫产时平均动脉压等）及新生儿指标（胎儿窘迫例数、Apgar评分）。
+1.5 统计学方法 采用SPSS 25.0软件对数据进行统计分析。若符合正态分布的计量资料以（　　　±s）表示，2组比较使用t检验；非正态分布的计量资料采用中位数（M）和四分位数（P25，P75）表示，2组比较采用Mann-Whitney U检验。计数资料采用n（%）表示，组间比较采用χ2检验或者Fisher确切概率法。多因素分析采用logistic回归方法，检验水准α =0.05。
+
+2 结果
+2.1 2组产妇硬膜外镇痛前一般资料对比 2组产妇年龄、体质量指数、孕周、产次、妊娠方式、妊娠并发症等比较，差异均无统计学意义（P ＞0.05）。但成功组使用缩宫素催产率低于失败组，差异有统计学意义（P＜0.05）。见表1。
+2.2 2组产妇硬膜外分娩镇痛指标对比 2组产妇在硬膜外导管深度、导管在皮肤的刻度、镇痛前VAS评分、镇痛30 min后VAS评分等方面比较，差异均无统计学意义（P＞0.05）。成功组PCA次数少于失败组，镇痛时间短于失败组，差异均有统计学意义（P＜0.05）。见表2。
+
+
+2.3 2组产妇剖宫产指标对比 2组产妇手术时间、胎儿娩出时间、产后VAS评分比较，差异均无统计学意义（P ＞0.05）。2组产妇产后出血发生率比较，差异无统计学意义（P ＞0.05）。而失败组术前宫口大于成功组，硬膜外分娩镇痛转行硬膜外剖宫产术时平均动脉压高于成功组，差异均有统计学意义（P＜0.05）。见表3。
+
+2.4 2组新生儿指标对比 2组胎儿窘迫发生率和新生儿Apgar评分比较，差异均无统计学意义（P ＞0.05）。见表4。
+
+
+2.5 硬膜外分娩镇痛转行硬膜外麻醉剖宫产术成败的影响因素分析 以硬膜外分娩镇痛转行硬膜外麻醉剖宫产术成败（0=成功；1=失败）为因变量，以是否使用缩宫素催产（0=未使用；1=使用）、PCA次数、镇痛时间、术前宫口尺寸、平均动脉压为自变量，进行logistic 回归分析。结果显示，使用缩宫素催产、PCA次数较多、镇痛时间较长、术前宫口较大、平均动脉压高增加了硬膜外分娩镇痛转行硬膜外麻醉剖宫产术的失败风险。见表 5。
+
+
+3 讨论
+  产科麻醉技术和麻醉药物的使用对分娩结局至关重要，相较其他科室麻醉风险更大，需更加谨慎。研究表明：连续硬膜外阻滞麻醉因其效果可靠，母体和胎儿体内药物浓度低，对产妇及胎儿呼吸循环影响较小等优点，成为硬膜外分娩镇痛失败转行剖宫产术产妇的首选麻醉方法［9］。然而产妇顺转剖时硬膜外麻醉失败常发生，主要的影响因素包括产妇的年龄、体重、身高、孕周、分娩镇痛时PCA的次数、剖宫产前VAS评分等［10-12］。硬膜外分娩镇痛期间PCA的次数增加以及分娩镇痛持续时间延长是转行硬膜外剖宫产麻醉失败的危险因素［10］。
+  本研究发现：与硬膜外麻醉成功的产妇相比，硬膜外麻醉失败的产妇缩宫素的使用率高，硬膜外分娩镇痛时PCA次数显著增加，镇痛时间长，术前宫口较大，术时平均动脉压较高，这些可能是导致顺转剖时硬膜外麻醉失败的主要因素。产妇使用缩宫素后，宫缩强度的增加会导致疼痛加剧，进而增加分娩镇痛所需的药量，当硬膜外腔积聚的药液容量过多时，便会影响后续硬膜外麻醉药物的弥散及吸收，从而导致麻醉效果不佳。PCA次数增加及镇痛时间过久也会因为硬膜外腔药液过多而导致后续麻醉效果不佳。对于此种情况需要严格把控缩宫素的使用指征，使用缩宫素静滴催产时，应逐步增加浓度和滴速，避免因宫缩过强引起剧烈疼痛。为避免出现镇痛不足，还可及时调整药液的浓度或PCA的设置，增加单次负荷量或缩短锁定时间等。相关研究［7］显示：PCA次数的增加以及镇痛持续时间的增加是硬膜外分娩镇痛转行硬膜外剖宫产术失败的2个主要危险因素，对于镇痛时间超过9.5 h的孕妇也应放弃硬膜外麻醉。平均动脉压高的产妇更容易出现硬膜外麻醉失败，考虑和局部组织的血流量增加有关，进而影响局部麻醉药的吸收速率，增加麻醉失败的风险。鉴于本研究纳入的样本有限，从降低硬膜外分娩镇痛转行剖宫产术硬膜外麻醉失败风险的角度，仍需更多临床数据支持。
+  综上，众多因素影响硬膜外分娩镇痛转行剖宫产术硬膜外麻醉的成败，因此，在处理此类患者时首先要加强术前评估，识别有无导致麻醉失败的危险因素，适当给予预处理，更要做好更改麻醉方式的准备，保障手术顺利进行，保证母婴安全。
+
+利益冲突声明 作者均声明无任何利益冲突
+作者贡献声明 郝婷负责论文撰写；石祥奎负责论文审核；沐宇负责数据收集与统计、论文修订
+
+4 参考文献
+［1］ 刘晓燕. 硬膜外阻滞用于无痛分娩的临床效果分析［J］.中国药
+          物与临床，2020，20（9）：1511-1513.
+［2］ 王露，吴琪林，喻丹丹，等.我国孕产妇分娩镇痛选择意愿及影
+          响因素研究［J］.中国医院管理，2022，42（6）：33-37.
+［3］ 赵亚琴，孟超.右美托咪定复合罗哌卡因用于硬膜外分娩镇痛
+          对母婴的影响［J］.南通大学学报（医学版），2017，37（2）：142-
+          144.
+［4］ American College of Obstetricians and Gynecologists’ Committeeon 
+          Practice Bulletins⁃Obstetrics. ACOG practice bulletin No.209：Obs⁃
+          tetricanalgesia and anesthesia［J］. Obstet Gynecol，2019，133（3）： 
+          e208-e225.
+［5］ 李波，吕改华，程艳.分娩镇痛中转剖宫产麻醉方式的选择与效
+          果观察［J］.中国药物与临床，2021，21（12）：2079-2080. 
+［6］ 呼延美，李宏利.不同浓度罗哌卡因复合芬太尼在初产妇分娩
+          镇痛中的临床效果观察［J］.贵州医药，2024，48（2）：289-291.
+［7］ 朱思颖，魏大源，张丹，等.硬膜外分娩镇痛时间对分娩镇痛中
+          转剖宫产麻醉方式的影响［J］.南方医科大学学报，2022，42（8）： 
+          1244-1249.
+［8］ 张禾，涂英兵，袁娟，等.硬膜外麻醉， 腰硬联合麻醉用于剖宫产
+          术中麻醉及术后镇痛效果对比［J］.中国计划生育学杂志，
+          2024，32（9）：2085-2089.
+［9］ Anim⁃Somuah M，Smyth RM，Cyna AM，et al. Epidural versus non⁃
+          epidural or no analgesia for pain management in labour［J］.Cochrane
+          Database Syst Rev，2018，5（5）：CD000331.
+［10］ 玛荷芭·玉素甫江，林丽.硬膜外分娩镇痛的实施时长对中转
+            剖宫产时硬膜外麻醉效果影响的研究［J］.现代医药卫生， 
+            2024，40（7）：1122-1125.
+［11］ 胡进前，罗爱林，万里，等. 58例腰硬联合阻滞分娩镇痛试产失
+            败中转剖宫产病例的麻醉处理［J］.中华围产医学杂志，2019，
+            22（2）：123-126.
+［12］ 李晓英.硬膜外分娩镇痛转行硬膜外剖宫产麻醉的危险因素
+            分析［J］.医药前沿，2018，8（25）：159.
+　　　　　　　　　　　　　　　　　　　　　　　　　     ［编辑］　林敬德
