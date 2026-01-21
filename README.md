@@ -1,380 +1,336 @@
-# Journal Article Splitter
+# 期刊文章数据处理工具
 
-This project stores journal issue metadata in `src/test.fbd`. Each article inside that file is separated by a line that contains only hyphens. Use the provided Python script to split the combined file into individual article files.
+这是一个用于处理期刊文章数据的 Python 工具集，支持文章拆分、元数据提取、Excel 导出和 PDF 拆分等功能。
 
-## Files
-- `src/test.fbd`: Source file with multiple articles concatenated, separated by lines of only hyphens.
-- `src/split_articles.py`: Utility script that splits the source file into individual article text files.
-- `src/extract_numbers.py`: Utility script that reads split article files and extracts the article numbers (content between `文章编号：` and `DOI：`, with extra spaces removed).
-- `src/extract_titles.py`: Utility script that reads split article files and extracts article titles (content after the number line and before the author line or `[摘要]` marker).
-- `src/extract_english_title.py`: Utility script that reads split article files and extracts article English titles (content after the `[关键词]` or `[中图分类号]` marker and before the `[Abstract]` or `［Abstract］` marker).
-- `src/extract_authors.py`: Utility script that reads split article files and extracts article authors (content after the title and before the institution line or `[摘要]` marker).
-- `src/extract_english_authors.py`: Utility script that reads split article files and extracts article English authors (content after the English title and before the `[Abstract]` or `［Abstract］` marker, author names only, excluding affiliation information).
-- `src/extract_english_affiliations.py`: Utility script that reads split article files and extracts article English author affiliations (content after the English author names and before the `[Abstract]` or `［Abstract］` marker).
-- `src/extract_doi.py`: Utility script that reads split article files and extracts article DOI (content after `DOI：` marker in the article number line).
-- `src/extract_affiliations.py`: Utility script that reads split article files and extracts author affiliations (content after the author line and before the `[摘要]` marker).
-- `src/extract_categories.py`: Utility script that reads split article files and extracts article categories (content between `·` markers, typically at the beginning of articles).
-- `src/extract_start_page.py`: Utility script that reads split article files and extracts article start page numbers (formatted as "P" followed by digits, e.g., "P803", or special markers like "封二").
-- `src/extract_end_page.py`: Utility script that calculates article end page numbers from start pages and page counts found in article numbers (end page = start page + page count - 1).
-- `src/extract_abstract.py`: Utility script that reads split article files and extracts article abstracts (content after the `[摘要]` or `［摘要］` marker and before the `[关键词]` or `［关键词］` marker).
-- `src/extract_english_abstract.py`: Utility script that reads split article files and extracts article English abstracts (content after the `[Abstract]` or `［Abstract］` marker and before the `[Keywords]` or `［Keywords］` marker).
-- `src/extract_keywords.py`: Utility script that reads split article files and extracts article keywords (content after the `[关键词]` or `［关键词］` marker and before the `[中图分类号]` or `［中图分类号］` marker).
-- `src/extract_english_keywords.py`: Utility script that reads split article files and extracts article English keywords (content after the `[Keywords]` or `［Keywords］` marker and before the next section marker such as `[基金项目]` or `[作者简介]`, or empty line followed by Chinese text).
-- `src/extract_classification.py`: Utility script that reads split article files and extracts article classification numbers (content after the `[中图分类号]` or `［中图分类号］` marker and before the `[文献标志码]` or `［文献标志码］` marker).
-- `src/extract_literature_code.py`: Utility script that reads split article files and extracts article literature codes (content after the `[文献标志码]` or `［文献标志码］` marker).
-- `src/extract_references.py`: Utility script that reads split article files and extracts article references (content after the `参考文献` section header and before the `[编辑]` or `［编辑］` marker or end of file).
-- `src/extract_editor.py`: Utility script that reads split article files and extracts article editor information (content after the `[编辑]` or `［编辑］` marker, typically at the end of the article).
-- `src/extract_funding.py`: Utility script that reads split article files and extracts article funding information (content after the `[基金项目]` or `［基金项目］` marker and before the next section marker such as `[作者简介]`, `[通信作者]`, or `[收稿日期]`).
-- `src/extract_author_bio.py`: Utility script that reads split article files and extracts article author biography (content after the `[作者简介]` or `［作者简介］` marker and before the next section marker such as `[通信作者]`, `[通讯作者]`, or `[收稿日期]`).
-- `src/extract_corresponding_author.py`: Utility script that reads split article files and extracts article corresponding author information (content after the `[通信作者]`, `［通信作者］`, `[通讯作者]`, or `［通讯作者］` marker and before the next section marker such as `[收稿日期]`).
-- `src/extract_received_date.py`: Utility script that reads split article files and extracts article received dates (content after the `[收稿日期]` or `［收稿日期］` marker, typically in YYYY-MM-DD format).
-- `src/split_pdf.py`: Utility script that splits the source PDF file (`src/test.pdf`) into individual article PDFs based on start and end page information extracted from article text files.
-- `src/export_to_excel.py`: Utility script that extracts all article metadata fields and exports them to a single Excel file with one row per article.
+## 项目简介
 
-## Dependencies
+本工具用于处理期刊文章数据，主要功能包括：
 
-Before using the scripts, you may need to install some Python packages. Run the diagnostic script to check:
+1. **拆分文章**：从 FBD 格式文件中拆分出单篇文章
+2. **提取元数据**：提取文章的标题、作者、摘要、关键词等各种元数据字段
+3. **导出 Excel**：将所有提取的字段导出到 Excel 文件
+4. **拆分 PDF**：根据文章页码信息将 PDF 文件拆分为单篇文章
+
+## 架构特点
+
+- **面向对象设计**：采用清晰的类层次结构，易于扩展和维护
+- **Journal 类统一接口**：提供 `Journal` 类统一管理所有操作（拆分、提取、导出、PDF拆分）
+- **JSON 配置驱动**：所有提取规则通过 JSON 配置文件定义，无需修改代码
+- **统一命令行接口**：通过 `src/main.py` 提供统一的命令入口
+- **灵活的策略模式**：支持多种提取策略（正则、标记、基于行、基于位置等）
+- **可配置的后处理**：支持链式、条件、并行等多种后处理组合方式
+
+## 使用方式
+
+### 方式一：使用 Journal 类（推荐用于编程）
+
+`Journal` 类提供了统一的接口来处理期刊文章，适合在 Python 代码中使用：
+
+```python
+from pathlib import Path
+from journal import Journal
+
+# 创建 Journal 实例
+journal = Journal()
+
+# 1. 拆分文章
+articles = journal.split_articles(
+    input_path=Path("src/test.fbd"),
+    output_dir=Path("out/articles")
+)
+
+# 2. 提取单个字段
+titles = journal.extract_field("title", Path("out/articles"))
+
+# 3. 提取所有字段
+all_data = journal.extract_all_fields(Path("out/articles"))
+
+# 4. 导出到 Excel
+journal.export_to_excel(
+    output_path=Path("out/metadata.xlsx"),
+    articles_dir=Path("out/articles")
+)
+
+# 5. 拆分 PDF
+journal.split_pdf(
+    pdf_path=Path("src/test.pdf"),
+    output_dir=Path("out/pdfs"),
+    articles_dir=Path("out/articles")
+)
+
+# 或者使用完整工作流程（一次性完成所有步骤）
+journal.process_complete_workflow(
+    input_fbd=Path("src/test.fbd"),
+    articles_output_dir=Path("out/articles"),
+    excel_output_path=Path("out/metadata.xlsx"),
+    pdf_path=Path("src/test.pdf"),
+    pdf_output_dir=Path("out/pdfs")
+)
+```
+
+### 方式二：使用命令行接口（推荐用于脚本）
+
+通过 `src/main.py` 提供统一的命令行接口，适合在终端或脚本中使用。
+
+## 快速开始
+
+### 1. 拆分文章
+
+将合并的 FBD 文件拆分为单篇文章文件。
+
+**使用统一命令行接口（推荐）**：
+```bash
+python src/main.py split-articles --input src/test.fbd --output out/articles
+```
+
+**或使用独立脚本**：
+```bash
+python src/split_articles.py --input src/test.fbd --output out/articles
+```
+
+**参数说明**：
+- `--input`: 输入的 FBD 文件路径（默认：`src/test.fbd`）
+- `--output`: 输出目录，用于保存拆分后的文章文件（默认：`out/articles`）
+- `--config`: 拆分规则配置文件路径（可选，默认使用 `src/split_config.json`）
+
+**输出**：
+- 每个文章保存为 `article_001.txt`、`article_002.txt` 等格式的文件
+- 文件编号从 001 开始递增
+- 输出目录会自动创建（如果不存在）
+
+**配置文件**：
+拆分规则通过 `src/split_config.json` 配置文件定义，支持：
+- **分隔符规则**：定义如何识别文章之间的分隔线（支持正则表达式、精确匹配、包含匹配等）
+- **预处理**：规范化行结束符、移除空白行等
+- **后处理**：去除首尾空白行、最小行数限制等
+- **输出配置**：文件名模式、编码格式等
+
+**示例配置** (`src/split_config.json`)：
+```json
+{
+  "separator_rule": {
+    "type": "regex",
+    "pattern": "^[-─━]+\\s*$",
+    "flags": ["MULTILINE"],
+    "description": "匹配仅包含连字符的行（忽略空格）"
+  },
+  "pre_process": {
+    "normalize_line_endings": true,
+    "remove_blank_lines": false
+  },
+  "post_process": {
+    "trim_blank_edges": true,
+    "min_lines": 1
+  },
+  "output": {
+    "filename_pattern": "article_{:03d}.txt",
+    "encoding": "utf-8"
+  }
+}
+```
+
+### 2. 提取字段
+
+提取单篇文章的某个字段。
+
+**使用统一命令行接口**：
+```bash
+python src/main.py extract <字段名> --articles out/articles [--output 输出文件路径]
+```
+
+**可用字段**：
+- `number`: 文章编号
+- `title`: 标题
+- `english-title`: 英文标题
+- `author`: 作者
+- `english-author`: 英文作者
+- `affiliation`: 作者单位
+- `english-affiliation`: 英文作者单位
+- `doi`: DOI
+- `category`: 分类
+- `start-page`: 起始页
+- `end-page`: 结束页
+- `abstract`: 摘要
+- `english-abstract`: 英文摘要
+- `keywords`: 关键词
+- `english-keywords`: 英文关键词
+- `classification`: 中图分类号
+- `literature-code`: 文献标志码
+- `funding`: 基金项目
+- `author-bio`: 作者简介
+- `corresponding-author`: 通信作者
+- `received-date`: 收稿日期
+- `references`: 参考文献
+- `editor`: 编辑
+
+**示例**：
+```bash
+# 提取标题，输出到控制台
+python src/main.py extract title --articles out/articles
+
+# 提取标题，保存到文件
+python src/main.py extract title --articles out/articles --output out/titles.txt
+```
+
+### 3. 导出到 Excel
+
+将所有提取的字段导出到 Excel 文件。
+
+**使用统一命令行接口**：
+```bash
+python src/main.py export-excel --articles out/articles --output out/metadata.xlsx
+```
+
+**或使用独立脚本**：
+```bash
+python src/export_to_excel.py --articles out/articles --output out/metadata.xlsx
+```
+
+**参数说明**：
+- `--articles`: 文章目录（默认：`out/articles`）
+- `--output`: 输出 Excel 文件路径（默认：`out/articles_metadata.xlsx`）
+
+**输出格式**：
+- Excel 文件包含所有提取的字段作为列
+- 每行对应一篇文章
+- 列顺序：文章编号、标题、英文标题、作者、英文作者、作者单位、英文作者单位、DOI、分类、起始页、结束页、摘要、英文摘要、关键词、英文关键词、中图分类号、文献标志码、基金项目、作者简介、通信作者、收稿日期、参考文献、编辑
+
+**依赖**：需要安装 `pandas` 和 `openpyxl`
+```bash
+python3 -m pip install pandas openpyxl
+```
+
+### 4. 拆分 PDF
+
+根据文章页码信息将 PDF 文件拆分为单篇文章 PDF。
+
+**使用统一命令行接口**：
+```bash
+python src/main.py split-pdf --pdf src/test.pdf --articles out/articles --output out/pdfs
+```
+
+**或使用独立脚本**：
+```bash
+python src/split_pdf.py --pdf src/test.pdf --articles out/articles --output out/pdfs
+```
+
+**参数说明**：
+- `--pdf`: PDF 文件路径（默认：`src/test.pdf`）
+- `--articles`: 文章目录（默认：`out/articles`）
+- `--output`: 输出目录（默认：`out/pdfs`）
+- `--skip-special`: 跳过特殊页面标记（如"封二"），默认为 True
+
+**工作原理**：
+- 从文章文本文件中提取起始页和结束页信息
+- 根据页码范围从源 PDF 中提取相应页面
+- 保存为独立的 PDF 文件（`article_001.pdf`、`article_002.pdf` 等）
+
+**依赖**：需要安装 `pypdf`
+```bash
+python3 -m pip install pypdf
+```
+
+## 项目结构
+
+```
+src/
+├── main.py                    # 统一命令行接口
+├── article_splitter.py        # 文章拆分器（可配置规则）
+├── split_articles.py          # 文章拆分脚本（独立使用）
+├── split_config.json          # 文章拆分配置文件
+├── split_pdf.py               # PDF 拆分脚本
+├── pdf_split_config.json      # PDF 拆分配置文件（页码偏移等）
+├── export_to_excel.py        # Excel 导出脚本
+└── extractors/                # 提取器模块
+    ├── __init__.py
+    ├── base.py                # 提取器基类
+    ├── registry.py            # 提取器注册表
+    ├── processor.py           # 文章处理器
+    ├── config_loader.py       # JSON 配置加载器
+    ├── strategies.py          # 提取策略
+    ├── generic.py            # 通用提取器
+    └── extractors_config.json # 提取器配置文件
+```
+
+## 配置说明
+
+### 文章拆分配置 (`src/split_config.json`)
+
+定义如何识别和拆分文章：
+
+- **separator_rule**: 分隔符规则（如何识别文章之间的分隔线）
+- **pre_process**: 预处理选项（规范化行结束符等）
+- **post_process**: 后处理选项（去除首尾空白行等）
+- **output**: 输出配置（文件名模式、编码等）
+
+### 提取器配置 (`src/extractors/extractors_config.json`)
+
+定义所有字段的提取规则，支持：
+
+- **策略类型**：`regex`（正则）、`marker`（标记）、`line_based`（基于行）、`position_based`（基于位置）、`composite`（组合）、`conditional`（条件）
+- **后处理**：`normalize_spaces`、`replace`、`replace_regex`、`remove_all_spaces`、`chain`（链式）、`conditional`（条件）、`parallel`（并行）
+
+### PDF 拆分配置 (`src/pdf_split_config.json`)
+
+定义 PDF 拆分相关参数：
+
+- **page_offset**: 页码偏移量（用于补偿实际 PDF 页码与文章页码的偏差）
+- **skip_special**: 是否跳过特殊页面标记（如"封二"）
+
+## 完整工作流程示例
+
+```bash
+# 1. 拆分文章
+python src/main.py split-articles --input src/test.fbd --output out/articles
+
+# 2. 导出所有字段到 Excel
+python src/main.py export-excel --articles out/articles --output out/metadata.xlsx
+
+# 3. 拆分 PDF（从文章文本提取页码）
+python src/main.py split-pdf --pdf src/test.pdf --articles out/articles --output out/pdfs
+
+# 或者：提取单个字段
+python src/main.py extract title --articles out/articles --output out/titles.txt
+```
+
+## 依赖库
+
+在使用脚本之前，可能需要安装一些 Python 包。运行诊断脚本检查：
 
 ```bash
 python3 check_dependencies.py
 ```
 
-This will show which packages are missing and provide installation instructions.
-
-## Usage
-Run the splitter from the project root:
-
-```bash
-python src/split_articles.py --input src/test.fbd --output out/articles
-```
-
-### Arguments
-- `--input`: Path to the `.fbd` source file. Defaults to `src/test.fbd`.
-- `--output`: Directory to save the split article files. Defaults to `out/articles`. The directory is created if it does not exist.
-
-### Output
-- The script saves each article as `article_XXX.txt` inside the output directory (`XXX` starts at `001`). It also prints how many articles were extracted.
-
-### Extract article numbers
-After splitting, run:
-
-```bash
-python src/extract_numbers.py --articles out/articles --output out/article_numbers.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted numbers; if omitted, results print to stdout.
-
-### Extract article titles
-After splitting, run:
-
-```bash
-python src/extract_titles.py --articles out/articles --output out/article_titles.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted titles; if omitted, results print to stdout.
-
-### Extract article English titles
-After splitting, run:
-
-```bash
-python src/extract_english_title.py --articles out/articles --output out/article_english_titles.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted English titles; if omitted, results print to stdout.
-- **Note**: English titles are extracted from the content after the `[关键词]` or `[中图分类号]` marker and before the `[Abstract]` or `［Abstract］` marker. The script automatically separates the title from author names and affiliation information.
-
-### Extract article authors
-After splitting, run:
-
-```bash
-python src/extract_authors.py --articles out/articles --output out/article_authors.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted authors; if omitted, results print to stdout.
-
-### Extract article English authors
-After splitting, run:
-
-```bash
-python src/extract_english_authors.py --articles out/articles --output out/article_english_authors.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted English authors; if omitted, results print to stdout.
-- **Note**: English authors are extracted from the content after the English title and before the `[Abstract]` or `［Abstract］` marker. Only author names (in all caps) are extracted, excluding affiliation information. For affiliation information, use `extract_english_affiliations.py`.
-
-### Extract article English author affiliations
-After splitting, run:
-
-```bash
-python src/extract_english_affiliations.py --articles out/articles --output out/article_english_affiliations.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted English affiliations; if omitted, results print to stdout.
-- **Note**: English author affiliations are extracted from the content after the English author names (after the period) and before the `[Abstract]` or `［Abstract］` marker. Multiple affiliations (separated by semicolons) are preserved.
-
-### Extract article DOI
-After splitting, run:
-
-```bash
-python src/extract_doi.py --articles out/articles --output out/article_doi.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted DOI; if omitted, results print to stdout.
-
-### Extract author affiliations
-After splitting, run:
-
-```bash
-python src/extract_affiliations.py --articles out/articles --output out/article_affiliations.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted affiliations; if omitted, results print to stdout.
-
-### Extract article categories
-After splitting, run:
-
-```bash
-python src/extract_categories.py --articles out/articles --output out/article_categories.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted categories; if omitted, results print to stdout.
-
-### Extract article start pages
-After splitting, run:
-
-```bash
-python src/extract_start_page.py --articles out/articles --output out/article_start_pages.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted start pages; if omitted, results print to stdout.
-
-### Extract article end pages
-After splitting, run:
-
-```bash
-python src/extract_end_page.py --articles out/articles --output out/article_end_pages.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted end pages; if omitted, results print to stdout.
-- **Note**: End pages are calculated from start pages and page counts found in article numbers. The formula is: end page = start page + page count - 1. For articles with special start page markers (like "封二"), end page cannot be calculated and will be empty.
-
-### Extract article abstracts
-After splitting, run:
-
-```bash
-python src/extract_abstract.py --articles out/articles --output out/article_abstracts.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted abstracts; if omitted, results print to stdout (long abstracts are printed on separate lines for readability).
-
-### Extract article English abstracts
-After splitting, run:
-
-```bash
-python src/extract_english_abstract.py --articles out/articles --output out/article_english_abstracts.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted English abstracts; if omitted, results print to stdout (long abstracts are printed on separate lines for readability).
-- **Note**: English abstracts are extracted from the `[Abstract]` or `［Abstract］` marker and before the `[Keywords]` or `［Keywords］` marker. Multi-line abstracts are automatically merged.
-
-### Extract article keywords
-After splitting, run:
-
-```bash
-python src/extract_keywords.py --articles out/articles --output out/article_keywords.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted keywords; if omitted, results print to stdout.
-
-### Extract article English keywords
-After splitting, run:
-
-```bash
-python src/extract_english_keywords.py --articles out/articles --output out/article_english_keywords.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted English keywords; if omitted, results print to stdout.
-- **Note**: English keywords are extracted from the `[Keywords]` or `［Keywords］` marker and before the next section marker such as `[基金项目]` or `[作者简介]`, or empty line followed by Chinese text.
-
-### Extract article classification numbers
-After splitting, run:
-
-```bash
-python src/extract_classification.py --articles out/articles --output out/article_classifications.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted classification numbers; if omitted, results print to stdout.
-
-### Extract article literature codes
-After splitting, run:
-
-```bash
-python src/extract_literature_code.py --articles out/articles --output out/article_literature_codes.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted literature codes; if omitted, results print to stdout.
-
-### Extract article references
-After splitting, run:
-
-```bash
-python src/extract_references.py --articles out/articles --output out/article_references.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted references; if omitted, results print to stdout.
-- **Note**: References are extracted with their original formatting preserved (including line breaks). Each article's references are separated by a clear marker in the output file.
-
-### Extract article editor information
-After splitting, run:
-
-```bash
-python src/extract_editor.py --articles out/articles --output out/article_editors.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted editor information; if omitted, results print to stdout.
-- **Note**: Editor information is extracted from the `[编辑]` or `［编辑］` marker, typically at the end of the article after the references section.
-
-### Extract article funding information
-After splitting, run:
-
-```bash
-python src/extract_funding.py --articles out/articles --output out/article_funding.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted funding information; if omitted, results print to stdout.
-- **Note**: Funding information is extracted from the `[基金项目]` or `［基金项目］` marker. If an article has no funding information, the result will be empty.
-
-### Extract article author biography
-After splitting, run:
-
-```bash
-python src/extract_author_bio.py --articles out/articles --output out/article_author_bios.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted author biography; if omitted, results print to stdout.
-- **Note**: Author biography is extracted from the `[作者简介]` or `［作者简介］` marker. Multi-line author biography is automatically merged. If an article has no author biography, the result will be empty.
-
-### Extract article corresponding author information
-After splitting, run:
-
-```bash
-python src/extract_corresponding_author.py --articles out/articles --output out/article_corresponding_authors.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted corresponding author information; if omitted, results print to stdout.
-- **Note**: Corresponding author information is extracted from the `[通信作者]`, `［通信作者］`, `[通讯作者]`, or `［通讯作者］` marker. Multiple corresponding authors (separated by semicolons) are preserved. If an article has no corresponding author, the result will be empty.
-
-### Extract article received dates
-After splitting, run:
-
-```bash
-python src/extract_received_date.py --articles out/articles --output out/article_received_dates.txt
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Optional file to save the extracted received dates; if omitted, results print to stdout.
-- **Note**: Received dates are extracted from the `[收稿日期]` or `［收稿日期］` marker. The date format is normalized to YYYY-MM-DD. If an article has no received date, the result will be empty.
-
-### Split PDF into individual article PDFs
-After extracting start and end pages, run:
-
-```bash
-python src/split_pdf.py --pdf src/test.pdf --articles out/articles --output out/pdfs
-```
-
-- `--pdf`: Path to the source PDF file (default: `src/test.pdf`).
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Directory to save split PDFs (default: `out/pdfs`). The directory is created if it does not exist.
-- `--skip-special`: Skip articles with special page markers like "封二" (default: True).
-- **Note**: This script requires the `pypdf` library.
-  - **安装方法**：使用与运行脚本相同的 Python 解释器安装：
-    ```bash
-    python3 -m pip install pypdf
-    ```
-  - **如果安装后仍然提示找不到模块**：
-    1. 确保使用 `python3 -m pip` 而不是 `pip` 或 `pip3`
-    2. 检查 Python 版本是否一致：`python3 --version` 和 `python3 -m pip --version`
-    3. 如果使用虚拟环境，请先激活虚拟环境
-    4. 尝试使用 `--user` 参数：`python3 -m pip install --user pypdf`
-    5. 运行诊断脚本检查：`python3 check_dependencies.py`
-  - The script automatically extracts start and end page information from article text files and splits the PDF accordingly. Articles with special page markers (like "封二") or invalid page ranges are skipped by default.
-
-### Export all fields to Excel
-To export all extracted metadata fields to a single Excel file, run:
-
-```bash
-python src/export_to_excel.py --articles out/articles --output out/articles_metadata.xlsx
-```
-
-- `--articles`: Directory containing the split `article_XXX.txt` files (default: `out/articles`).
-- `--output`: Output Excel file path (default: `out/articles_metadata.xlsx`).
-- **Note**: This script requires the `pandas` and `openpyxl` libraries.
-  - **安装方法**：使用与运行脚本相同的 Python 解释器安装：
-    ```bash
-    python3 -m pip install pandas openpyxl
-    ```
-  - **如果安装后仍然提示找不到模块**：参考上面的 PDF 拆分脚本的安装说明。
-  - The script extracts all metadata fields (article number, titles, authors, affiliations, DOI, abstracts, keywords, classification, references, funding, etc.) and combines them into a single Excel file with one row per article.
-
-## Notes
-- Articles are detected by separator lines that consist solely of hyphens (ignoring surrounding whitespace). Multiple separator lines in a row are treated as a single boundary.
-- The splitter keeps the original text for each article but trims leading and trailing blank lines per article.
-
-## Post-task reflection
-- Initial version focuses on reliable splitting with minimal assumptions. Future improvements could include validation that each article contains expected metadata fields and exporting JSON alongside plain text for easier downstream processing.
-- Added extractors to pull `文章编号` values (content between `文章编号：` and `DOI：` with normalized spacing), article titles (content after the number line and before the author line), article English titles (content after the `[关键词]` or `[中图分类号]` marker and before the `[Abstract]` or `［Abstract］` marker, automatically separated from author names), article authors (content after the title and before the institution line), article English authors (content after the English title and before the `[Abstract]` or `［Abstract］` marker, author names only, excluding affiliation information), article English author affiliations (content after the English author names and before the `[Abstract]` or `［Abstract］` marker), article DOI (content after `DOI：` marker), author affiliations (content after the author line and before the `[摘要]` marker), article categories (content between `·` markers at the beginning of articles), article start pages (formatted as "P" followed by digits or special markers like "封二"), article end pages (calculated from start pages and page counts), article abstracts (content after the `[摘要]` or `［摘要］` marker and before the `[关键词]` or `［关键词］` marker), article English abstracts (content after the `[Abstract]` or `［Abstract］` marker and before the `[Keywords]` or `［Keywords］` marker), article keywords (content after the `[关键词]` or `［关键词］` marker and before the `[中图分类号]` or `［中图分类号］` marker), article English keywords (content after the `[Keywords]` or `［Keywords］` marker and before the next section marker or empty line followed by Chinese text), article classification numbers (content after the `[中图分类号]` or `［中图分类号］` marker and before the `[文献标志码]` or `［文献标志码］` marker), article literature codes (content after the `[文献标志码]` or `［文献标志码］` marker), article references (content after the `参考文献` section header and before the `[编辑]` or `［编辑］` marker or end of file), article editor information (content after the `[编辑]` or `［编辑］` marker, typically at the end of the article), article funding information (content after the `[基金项目]` or `［基金项目］` marker and before the next section marker), article author biography (content after the `[作者简介]` or `［作者简介］` marker and before the next section marker), article corresponding author information (content after the `[通信作者]`, `［通信作者］`, `[通讯作者]`, or `［通讯作者］` marker and before the next section marker), and article received dates (content after the `[收稿日期]` or `［收稿日期］` marker, normalized to YYYY-MM-DD format). A next step could be exporting a structured CSV/JSON with all metadata fields combined.
-# 项目简介
-- 目标：从 `src/test.fbd` 杂志排版源文件中自动拆分并提取每篇文章的正文内容。
-- 核心脚本：`src/extract_fbd_articles.py`（Python 3，无额外依赖）。
-
-# 使用步骤（面向零基础同学）
-1. 电脑需要有 Python 3（macOS 默认已带，若没有可以去 python.org 下载）。
-2. 打开终端，进入项目目录：
-   - `cd /Users/yuwenshenbing/Documents/code/youthank/journal`
-3. 运行脚本（示例）：
-   - `python src/extract_fbd_articles.py --input src/test.fbd --out-dir output --json`
-4. 查看结果：
-   - `output/article_1.txt`、`output/article_2.txt` … 每个文件是一篇文章的正文。
-   - 若加了 `--json`，还会生成 `output/articles.json`，里面包含标题猜测和正文。
-
-# 脚本做了什么（浅显版）
-- 读取 `test.fbd` 原始内容，用 `gb18030` 解码并自动忽略无法识别的符号。
-- 利用版式标记 `BT(...MZ(1H` 定位每篇文章开头，再按位置切分全文。
-- 清洗版式控制符，仅保留中文、英文、数字和常见标点，压缩多余空格换行。
-- 为每段内容猜一个标题（取首行文本），然后按篇序号存盘。
-
-# 命令参数
-- `--input`：输入文件路径，默认 `src/test.fbd`。
-- `--out-dir`：输出目录，默认 `output`，会自动创建。
-- `--json`：可选，生成含标题与正文的 `articles.json` 方便后续处理。
-
-# 已知局限与改进想法
-- 文章起始标记基于当前文件的版式编码（`BT(...MZ(1H`）；若遇到其他刊物格式，需要调整正则。
-- 文本清洗为“尽量保留正文，去掉控制符”，但极个别特殊符号可能被删除，可根据需要放宽保留字符集。
-- 标题是依据清洗后首行猜测的，若想更准，可根据具体刊物规则（如作者行、摘要标记）进一步优化。
-
-# 本次交付后复盘
-- 完成内容：新建 README，给出全流程说明；编写 Python 脚本实现文章拆分、清洗与输出。
-- 后续可做：加入简单单元测试；把提取逻辑做成模块/命令行工具；支持用户自定义正则和字符保留表。
+这会显示缺少哪些包并提供安装说明。
+
+**主要依赖**：
+- **pypdf**：用于 PDF 拆分（`python3 -m pip install pypdf`）
+- **pandas** 和 **openpyxl**：用于 Excel 导出（`python3 -m pip install pandas openpyxl`）
+
+## 注意事项
+
+- 文章通过分隔符行识别（默认是仅包含连字符的行，忽略周围空格）
+- 拆分器会保留每篇文章的原始文本，但会去除每篇文章的首尾空白行
+- 所有提取规则通过 JSON 配置文件定义，可以根据需要修改配置文件来调整提取逻辑
+- 支持从 Excel 文件读取页码信息进行 PDF 拆分（优先使用 Excel，如果不存在则从文本文件提取）
+
+## 项目改进历程
+
+### 已完成的功能
+
+1. ✅ **面向对象架构重构**：采用清晰的类层次结构，易于扩展和维护
+2. ✅ **JSON 配置驱动**：所有提取规则通过 JSON 配置文件定义，无需修改代码
+3. ✅ **统一命令行接口**：通过 `main.py` 提供统一的命令入口
+4. ✅ **灵活的提取策略**：支持正则、标记、基于行、基于位置、组合、条件等多种策略
+5. ✅ **强大的后处理**：支持链式、条件、并行等多种后处理组合方式
+6. ✅ **可配置的文章拆分**：支持自定义分隔符规则和预处理/后处理选项
+7. ✅ **PDF 拆分增强**：支持从 Excel 读取页码、页码偏移、封面检测等功能
+8. ✅ **完整的字段提取**：支持 23 个字段的提取，包括中英文标题、作者、摘要、关键词等
+
+### 未来可能的改进
+
+- 支持更多数据格式的导出（JSON、CSV 等）
+- 添加数据验证功能，确保提取的数据质量
+- 支持批量处理多个期刊文件
+- 添加 Web 界面或 API 接口
+- 支持自定义提取器插件系统

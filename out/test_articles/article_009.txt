@@ -1,0 +1,82 @@
+P846
+· 生长发育及影响因素 ·
+文章编号：1001 - 7062（2025）11 - 0846 - 05    DOI：10.20161/j.cnki.32-1199/R.20250192
+居住地室外夜间人造光暴露与中学生
+心理健康的关联研究
+张顺军，周艳凤
+广州松田职业学院体育与教育学院，广东  广州  511370
+[摘要]　目的　了解住宅室外夜间人造光与青少年心理健康的关系，为基于新型环境风险行为因素的青少年心理健康干预提供理论依据。方法　2023年10—12月，运用分层整群随机抽样法，以昆明市4个主城区3所初中和2所普通高中的1 258名学生为研究对象，使用中学生心理健康自评量表（MMHI-60）评估心理健康问题，同时利用卫星数据获取学生居住地区室外夜间人造灯光（ALAN）数值。采用χ2检验和线性回归方法对住宅室外夜间人造光等因素与中学生心理健康进行分析。结果　昆明市中学生心理健康问题检出人数为596（47.38%）人。不同室外间ALAN中学生心理健康问题检出率存在显著差异（χ2=715.93，P < 0.01）。女生（56.15%）高于男生（37.99%），处于吸烟环境学生（60.93%）高于不处于吸烟环境学生（42.30%），存在失眠学生（69.83%）高于不失眠者（38.44%）（χ2=226.248、204.38、213.202、311.07、932.294，P< 0.05）。线性回归分析结果显示：ALAN、性别、年级、是否处于吸烟环境、是否失眠均是中学生心理健康的影响因素（β=-0.002、0.211、0.043、-0.143、-0.471，P< 0.001）。其中，住宅室外ALAN和中学生心理健康得分呈负向关联，即ALAN越高学生心理越健康。结论　昆明市中学生心理健康问题检出率较高，住宅室外夜间人造光等因素和青少年心理健康相关。
+[关键词]　室外夜间人造光；心理健康；中学生；新型社会环境行为风险
+[中图分类号]　B 844.2；TU 113.6          [文献标志码]　A
+Association between residential outdoor nighttime artificial light exposure and mental health among secondary school students 　ZHANG Shunjun, ZHOU Yanfeng. College of Physical Education and Sport, Guangzhou Songtian Vocational College, Guangzhou 511370, Guangdong, China
+［Abstract］　 Objective　To understand the associations between residential outdoor nighttime artificial light and mental health among students, and to provide a theoretical basis for students’ mental health interventions based on novel environmental risk behavior factors. Methods　From October to December 2023, 1 258 students from three junior high schools and two general high schools in four main urban areas in Kunming were enrolled with a stratified cluster random sampling method. The Mental Health Self-Assessment Scale for Secondary School Students (MMHI-60) was performed to assess mental health problems. The values of the outdoor Artificial Light at Night  (ALAN) in the area where the students lived were obtained with satellite data. The χ2 test and linear regression methods were employed to examine the associations between residential outdoor nighttime artificial light and students’ mental health. Results　Among the secondary school students in Kunming, 596 (47.38%) exhibited mental health problems. Significant differences in detection rates of mental health problems were observed across different outdoor ALAN levels (χ2= 715.93, P< 0.01). Female students (56.15%) had higher detection rate than male students (37.99%), students exposed to smoking environments (60.93%) had a higher rate than those not exposed (42.30%), and students with insomnia (69.83%) had higher rate than those without insomnia (38.44%) (χ2= 226.248, 204.38, 213.202, 311.07, and 932.294, P< 0.05). Linear regression analysis showed that ALAN, gender, grades, exposure to smoking environments, and insomnia were all influencing factors in students’mental health (β= -0.002, 0.211, 0.043, -0.143, -0.471, P< 0.001). Among these, residential outdoor ALAN was negatively correlated with student’s mental health scores, indicating that higher ALAN levels were associated with better mental health. Conclusions　The detection rate of mental health problems among the secondary school students in Kunming is relatively high. Residential outdoor artificial light at night and other factors are associated with adolescent mental health. 
+［Keywords］　 Outdoor nighttime artificial light; Mental health; Secondary school students; Novel environmental behavioral risks
+［基金项目］　广东省高等学校教学管理学会民办高校教学质量管理专业委员会项目（GDZLGL25157）
+［作者简介］　张顺军（1996—），男，重庆云阳人，硕士研究生，助教，研究方向为居住环境和运动促进青少年心理健康。
+［通信作者］　周艳凤，E-mail: lucky813@163.com
+［收稿日期］　2025-04-11
+青少年健康状态是衡量一个国家和社会全面进步的重要指标。近年来，心理健康危机加剧，精神障碍和自杀导致的健康寿命年损失预计将达4 200万年［1］，确保青少年心理健康，已成为全球范围内备受瞩目的关键议题［2］。除传统心理健康诱因（例如：遗传易感性、家庭环境、学业压力、社交关系等）外，行为环境风险暴露也已成为中学生健康问题的重要影响因素［3］。室外夜间人造灯光（Artificial Light at Night，ALAN）是指夜间室外环境中的所有人造光，其中包含固定光源和移动光源，固定光源有路灯、公共显示屏和体育/广场（馆）照明等，移动光源有交通工具照明、手电筒和室外相关移动光［4］。人造光虽然能够增加人类的夜间活动时间和扩大活动范围，但也会导致“人为白昼”的光污染现象，全球超80%的人口生活在此类光污染环境中［5］。有研究指出，室外ALAN可以改变自然环境的昼夜交替规律，导致心理障碍［6-7］、影响中学生的睡眠［8］、增加肥胖风险［9］等。然而，有关中学生室外ALAN与心理健康的关系尚有待研究，因此本研究以昆明市中学生为调查对象，分析居住地室外夜间人造光与中学生心理健康的关系，为预防青少年心理问题提供新策略。
+1　对象与方法
+1.1　研究对象　云南省昆明市4个区的1 258名中学生。纳入标准：（1）于本校就读3个月及以上的学生；（2）认知健全，语言表达正常；（3）自愿参与调查。排除标准：（1）监护人或本人拒绝参与调查者；（2）存在
+自语、激越、极端行为、暴力举措、极度退缩等异常行为，无法独立完成调查者；（3）对调查充满极度负面情绪者；（4）神经系统疾病，如癫痫、脑瘫等。在调查前征得学校相关负责人批准，并获得学生本人和监护人允许，同时签署知情同意书。
+1.2　抽样方法　研究于2023年10—12月，运用分层整群随机抽样法，在昆明市4个主城区中，将学生分为普通全日制高级中学和普通全日制初级中学2类学校，选取3所初中与2所高中，随机抽取初一3个班级、初二和初三各2个班级、高一和高二各3个班级，确保每班学生不少于40人，抽中班级的所有学生作为研究对象。鉴于升学压力，高三学生未纳入调查。文献提示我国在校学生心理健康问题检出率（p）为23.1%［10］，经样本量计算n=Deff*［Zα²p(1-p)］/d²，（Za=1.96，d=3%，Deff=1.5），
+确定抽取最小样本量为1 139人。共发放问卷1 357
+份，回收有效问卷1 258份，回收率达92.70%。本研究已获云南师范大学生物医学研究伦理委员会批准（ynnuethic2025—043）。
+1.3　调查工具
+1.3.1　基本情况调查　收集调查对象基本信息，包括性别、年级、是否处于吸烟环境（过去一周内在家或学校等地是否有吸入其他吸烟者的烟雾情况）［11］、近一周是否失眠（近一周是否存在入睡困难、睡眠质量下降和睡眠时间减少等现象）［12］、父亲学历、母亲学历和居住地。
+1.3.2　中学生心理健康自评量表　本研究采用王极盛等学者［13］编订的中学生心理健康自评量表（MMHI-60），该量表由10个核心维度构成，包括强迫、敌对、偏执、抑郁、人际关系敏感、适应不良、焦虑、情绪不稳定、学习压力感和心理不平衡。每个维度下设有6个条目，总计60个条目。量表运用5级评分方法，涵盖从“无”到“严重”5个程度。总均分≥2分
+则认为存在心理健康问题［14］。中学生心理健康自评量表的Cronbach’s α系数为0.97［15］。
+1.3.3　居住地室外夜间人造光数据　采用西南大学地理科学院“伪不变像素”二次模型获得分辨率为1 km
+的校正夜间灯光数据值［16］。以学生的居住地为中心，利用AriGIS 10.0提取学生居住地（8个行政区）室外夜间12时ALAN数值［17］，宜良区（N_1）、盘龙区（N_2）、晋宁区（N_3）、嵩明县（N_4）、五华区（N_5）、西山区（N_6）、呈贡区（N_7）、官渡区（N_8）室外ALAN数值分别为6.279、14.622、15.485、23.388、26.687、27.084、54.258、55.714nW/（cm2·sr）。
+1.4　质量控制　调查前对调查员进行统一的技术培训，调查员在问卷发放时统一讲解、指导，学生匿名、独立完成问卷填写。调查员现场收回问卷时检查问卷是否存在缺页漏填等现象，提醒学生填写完整。
+1.5　统计方法　利用Epidata 3.1进行双人数据录入并检查一致性。分类变量采用百分数描述，组间比较采用χ2检验。以中学生心理健康评分为因变量，性别、年级、吸烟环境、是否失眠、父亲学历和居住地室外ALAN作为自变量进行线性回归分析，以揭示室外ALAN等相关因素与中学生心理健康的关系。检验水准为α=0.05。
+2　结果
+2.1　一般情况　共发放问卷1 357份，剔除99份逻辑错误和主要指标漏填超5%的数据，回收有效问卷1 258份。其中男生608人、女生650人，初中生770人、高中生488人。父亲为初中学历占比最高，为26.07%（328人），其次是本科及以上学历占比为25.76%（324人）；母亲为初中学历占比最低，为24.72%（311人），占比最低的是中专学历，为9.38%（118人）。
+2.2　不同组别的中学生心理健康状况　心理健康问题检出人数596人（47.38%）。不同性别、年级、是否处于吸烟环境、是否失眠、父亲学历、ALAN组别中学生心理健康检出率存在显著差异
+（χ2值=226.248、204.380、213.202、311.070、932.294、715.93，P均值< 0.05）。见表1。
+2.3　室外ALAN与中学生心理健康的回归分析　以中学生心理健康评分为因变量，ALAN为自变量，调整性别、年级、是否处于吸烟环境和是否失眠等因素（变量赋值见表2），结果显示：ALAN与心理健康评分呈负向关联，性别、年级、是否处于吸烟环境和是否失眠均是影响中学生心理健康的因素（ß=-0.002，0.210，0.145，-0.141，-0.472，P均值< 0.05）。见表3。
+3　讨论
+研究结果显示：参与研究的昆明市中学生心理健康问题检出人数为596人，占总人数的47.38%，低于青岛市中学生58.21%的检出率［18］，高于台州市中学生19.3%的检出率［19］。可能由于昆明市的城市生活相较其他地区更有可能为学生提供更多的心理支持和社交机会，有助于学生建立更广泛的社交网络，提升生活满意度，减少心理压力［20］。此外，昆明市学生可能还面临更多的文化冲突和适应问题，导致相对心理健康得分较高。有研究显示：塔城牧区哈萨克族学生可能因为拥有独特的游牧文化背景和生活方式，这些差异可能使他们具有更强的心理韧性和适应能力［21］。
+本研究发现：居住地室外ALAN对青少年心理健康具有显著影响，ALAN与中学生心理健康呈现负向关联，室外ALAN可能更多反映社区尺度的整体夜间照明水平。较高的社区尺度夜间照明可能关联着其他有利因素，例如更好的街道照明能够提高夜间安全感，减少犯罪恐惧感，从而间接促进心理健康［22］。夜间照明充足的区域可能意味着更发达的商业、娱乐设施或更好的公共空间［23］，可以提供更多的社交互动、休闲活动机会和身体活动机会［24］，这对青少年心理健康有积极影响。此外，社区尺度ALAN较高区域，往往也是城市化程度更高、基础设施更完善、社会经济地位可能更高的区域［25］，这意味着青少年可能接受更丰富的健康服务，从而促进学生健康水平提高。
+回归分析结果显示：女生比男生心理健康得分更高，并且更容易出现心理健康问题。这与曲靖市和内蒙古自治区学生心理健康调查的研究结果一致［26-27］，可能与空间行为差异（如女生居家时间更长）或光敏感性差异介导ALAN效应有关［28］。随着年级的升高，中学生心理健康问题可能有所增加，这与近10年的研究结果相一致［29］。中学生年级升高伴随的学业压力可能延长夜间人工光暴露时间，形成ALAN-压力-心理问题的级联效应［30］。处于吸烟环境的中学生比未处于吸烟环境的中学生心理健康问题检出率高，这与王丹等［31］的研究结果一致。吸烟环境往往与高密度居住区（强ALAN区域）共存，提示存在社会环境和物理环境的协同心理危害［32］。失眠的青少年比不失眠的青少年心理健康问题检出率更高，这与张林等［33］的研究结果一致。失眠或睡眠不足可能会影响褪黑素的正常分泌，导致青少年产生抑郁、焦虑、易怒等负性情绪增加，从而进一步降低个体心理健康水平［34］。
+综上所述，昆明市中学生心理健康问题检出率较高，住宅室外夜间人造光等因素和青少年心理健康相关。应营造健康的新型城市生活环境，确保中学生能在适宜的光照环境中生活和学习。本文存在以下不足之处：第一，虽采用GIS空间分析，但未纳入室内遮光措施、个人作息模式等个体暴露调节因素。第二，横断面研究无法确立ALAN与心理健康问题的因果时序，队列研究可进一步验证。第三，未测量的潜在混杂因素，如遗传因素、家庭关系质量等未被充分评估的变量可能影响结果。后续应该补充完善此方面的研究。
+利益冲突声明　作者均声明无任何利益冲突
+作者贡献声明　张顺军负责论文撰写、数据收集整理和分析；周艳凤负责论文审阅修订
+4　参考文献
+［1］	Prof SB, Shakira C, Prof PS A, et al. A call to action: The Second Lancet Commission on adolescent health and wellbeing ［J］.Lancet, 
+2025, 405(10493): 1945-2022.
+［2］	Newby H, Marsh AD, Moller AB, et al. A scoping review of adolescent health indicators ［J］. J Adolesc Health, 2021, 69(3): 365-374.
+［3］	陶芳标.关注新型环境行为风险因素对青少年健康的影响 ［J］.中国学校卫生, 2024, 45(4): 457-460, 464.
+［4］	Helbich M, Hebich MH, Huss A. Outdoor light at night, air pollution and depressive symptoms: A cross-sectional study in the netherlands ［J］. Sci Total Environ, 2020(744): 140914.
+［5］	Palchi F, Cinzano P, Duriscoe D, et al. The new world atlas of artificial night sky brightness ［J］. Sci Adv, 2016, 2(6): e1600377.
+［6］	Wang TY, Kaida NK, Xiada KS. Effects of outdoor artificial light at night on human health and behavior: A literature review ［J］. Environ Pollut, 2023(323): 121321.
+［7］	Bozejko M, Tarski L, Malodobra MM. Outdoor artificial light at night and human health: A review of epidemiological studies ［J］. Environ Res, 2023(218): 115049.
+［8］	Mead MP, Reid KJ, Knytson KL. Night-to-night associations between light exposure and sleep health ［J］. J Sleep Res, 2023, 32(2): e13620.
+［9］	Lin LZ, Zeng XW, Beb BH, et al. Outdoor light at night, overweight, and obesity in school-aged children and adolescents ［J］. Environ Pollut, 2022(305): 119306. 
+［10］	俞国良. 中国学生心理健康问题的检出率及其教育启示 ［J］. 清华大学教育研究, 2022, 43(4): 20-32.
+［11］	葛晗, 单安琪, 闫梦璠, 等. 被动吸烟行为特征对非吸烟者心血管代谢异常的影响 ［J］. 中国慢性病预防与控制, 2023, 31(5): 354-357, 362.
+［12］	梁桂烨, 弓建, 周玥, 等. 兰州市中小学生睡眠健康状况及影响因素 ［J］. 中国儿童保健杂志, 2024, 32(10): 1070-1075.
+［13］	王极盛,李焰,赫尔实. 中国中学生心理健康量表的编制及其标准化 ［J］. 社会心理科学, 1997(4): 6.
+［14］	李婷, 王宏, 刁华, 等. 同伴教育对青春期中小学生心理健康干预效果评价 ［J］. 中国学校卫生, 2020, 41(3): 375-378, 382.
+［15］	陈燕红, 赵颖, 段艳梅, 等. 青少年回避与融合问卷（简版）的信效度分析 ［J］. 中国临床心理学杂志, 2019, 27(6): 1192-1195, 1114.
+［16］	Wu YZ, Shi KF, Chen ZQ, et al. “An improved time-series DMSP-OLS-like data (1992-2023) in China by integrating DMSP-OLS and SNPP-VIIRS”, IEEE TGRS, 2021 ［J］. IEE Xplore, 2021(60): 714.
+［17］	党佳佳, 蔡珊, 钟盼亮, 等. 室外夜间人工光暴露与中国9～18岁儿童青少年超重肥胖的关联 ［J］. 北京大学学报(医学版), 2023, 55(3): 421-428.
+［18］	刘艳, 陈杰, 李新, 等. 青岛市中学生抑郁症状现况及影响因素分析 ［J］. 中国儿童保健杂志, 2024, 32(7): 790-794, 808.
+［19］	王子瑶, 陈潇潇, 林海江, 等. 台州市中学生抑郁焦虑症状现状及其与学业负担的关系 ［J］. 中国学校卫生, 2023, 44(11): 1655-1659.
+［20］	林赛南, 张旭, 郭炎. 城市环境感知、生活满意度与流动人口的心理健康影响机理研究——以武汉市为例 ［J］. 人文地理, 2023, 38(2): 97-105.
+［21］	马真. 异文化环境下民族学生的心理引导——以内地西藏班、新疆班学生为例 ［J］.贵州民族研究, 2018, 39(7): 234-237.
+［22］	Huang HJ, Zhang BY, Cheng JR, et al. Psychological and visual perception of campus lightscapes based on lightscape walking evaluation: A case study of Chongqing University in China ［J］. Buildings, 2024, 14(3): 24.
+［23］	Wang TY, Kaida N, Kaida K. Associations of positive and negative perceptions of outdoor artificial light at night with nighttime outdoor behaviors and health: Self-reported data analyses on urban and suburban residents in Japan ［J］. Sustainability, 2023, 15(17): 1050.
+［24］	Li HS, Yang Y, Liu Q, et al. Neighborhood social contact and cohesion mediate the relationship between subjectively perceived artificial light at night and mental wellbeing ［J］. J Health Psychol, 2024(12): 1461.
+［25］	Vechkina A, Trop T, Portnov B. A. How much lighting is required to feel safe when walking through the streets at night? ［J］. Sustainability, 2020, 12(8): 121-131.
+［26］	张顺军, 冉飞, 熊亚兵, 等. 曲靖市四至六年级小学生心理健康状况及影响因素分析 ［J］. 中国校医, 2024, 38(3): 161-164, 167.
+［27］	王少君, 张薇, 德力格尔. 内蒙古自治区学生心理健康状况分析 ［J］. 中国学校卫生, 2022, 43(4): 578-581, 585.
+［28］	Johnson DA, Wallace DA, Waed L. Racial/ethnic and sex differences in the association between light at night and actigraphy-measured sleep duration in adults: NHANES 2011-2014 ［J］. Sleep Health, 2024, 10(1): S184-S190.
+［29］	张亚利, 靳娟娟, 俞国良. 2010—2020中国内地初中生心理健康问题检出率的元分析 ［J］.心理科学进展, 2022, 30(5): 965-977.
+［30］	Shi Q. Analysis of factors affecting seasonal affective disorder in public environment and college football players based on computerized neural network light therapy ［J］. Rev Psicol Dep, 2023, 32(4): 81-93.
+［31］	王丹, 高煜, 郑晓萌, 等. 中学生健康危险行为与心理健康状况的关系 ［J］. 中国学校卫生, 2021, 42(5): 693-696.
+［32］	Franklin M, Yin XZ, Mcconnell R, et al. Association of the built environment with childhood psychosocial stress ［J］. JAMA Netw Open, 2020, 3(10): e2017634.
+［33］	张林, 黄霜, 罗磊, 等. 2021年长沙市居民心理健康素养调查 ［J］.
+中国慢性病预防与控制, 2023, 31(4): 304-307.
+［34］	张鹏程, 李喜, 韩午阳, 等. 睡眠不足对中小学生负性情绪的影响: 一个链式中介模型 ［J］. 心理发展与教育, 2023, 39(3): 402-409.
+［编辑］　秦宛

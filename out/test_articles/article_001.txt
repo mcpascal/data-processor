@@ -1,0 +1,77 @@
+P803
+· 述评 ·
+文章编号：1001 - 7062（2025）11 - 0803 - 05     DOI：10.20161/j.cnki.32-1199/R.20250184
+儿童青少年心理健康公共卫生综合防控现状
+与模式展望
+杨婕，王欣
+江苏省疾病预防控制中心，江苏  南京  210009
+[摘要]　心理健康是儿童青少年健康的重要组成部分，是关系国家和民族未来的重大公共卫生问题和社会问题。虽相关政策不断演进，但落地仍面临筛查机制不完善、“重治疗轻预防” 等困境；学校防控体系在学生心理问题发现、师资配比等方面存在效能瓶颈。儿童青少年心理健康监测预警体系尚未完全建立、综合干预服务体系和有效的隐私保护机制尚不健全是综合防控工作中存在的突出问题，需要尽快构建多方协同、“五位一体”的公共卫生综合防控体系，明确部门职责，优化资金保障与隐私保护，加强专业人才培养；建立适宜的校内监测预警体系，开发测评工具，完善档案管理，建立评价体系；健全公共卫生干预服务体系，构建 “家校卫一体化” 平台，完善干预服务模式与效果评价机制，并加强家庭教育指导。
+[关键词]　儿童青少年；心理健康；综合防控
+[中图分类号]　R 179          [文献标志码]　A
+Current status and model prospects of public health comprehensive prevention and control for children and adolescents mental health 　YANG Jie, WANG Xin. Jiangsu Center for Disease Control and Prevention, Nanjing 210009, Jiangsu, China
+［Abstract］　 Mental health is an important component of children and adolescents health and represents a significant public health and social challenge for national and ethnic futures. Although policies have continued to evolve, their implementation faces challenges such as imperfect screening mechanisms and a predominant focus on treatment over prevention. The school-based prevention system encounters efficacy bottlenecks in identifying students’ psychological issues and maintaining appropriate teacher-to-student ratios. The outstanding public health problems in prevention and control include the incomplete establishment of monitoring and early warning systems, inadequate comprehensive intervention service systems, and ineffective privacy protection mechanisms. To address these gaps, there is an urgent need to develop a multi-stakeholder collaborative “five-in-one” public health comprehensive prevention and control system. This system should clarify institutional responsibilities, optimize funding allocation and privacy safeguards, strengthen professional workforce training, establish school-based monitoring and early warning frameworks with validated assessment tools, refine archival management, and implement evaluation protocols. Concurrently, enhancing public health intervention services through a “family-school-health integrated platform” improving intervention models and outcome evaluation mechanisms, and intensifying family education guidance are essential for sustainable progress.
+［Keywords］　 Children and adolescents; Mental health; Comprehensive prevention and control 
+［基金项目］　江苏省社科基金（JSSG20240175）
+［作者简介］　杨婕（1978— ），女，江苏南京人，主任医师，博士研究生学历，主要从事儿少与学校卫生研究。
+［收稿日期］　2024-11-11
+随着社会快速发展，学业压力、社会压力向低龄群体传导，而处于身心发育关键期的儿童青少年心理承受能力与之不匹配，近年来其心理行为问题发生率和精神障碍患病率明显上升［1］。儿童青少年心理健康已是家庭与社会共同关注的重点，是关系国家和民族未来的重大公共卫生问题和社会问题［2］。国家卫生健康委明确了2025—2027年为“儿科与精神卫生服务年”的工作部署。《健康中国行动（2019—2030年）》《全面加强和改进新时代学生心理健康工作专项行动计划（2023—2025年）》《中国儿童发展纲要（2021—2030年）》《中小学生心理健康教育指导纲要》等［3-6］政策性文件相继出台，旨在构建全方位、多层次的心理健康支持体系；明确各部门职责，强调通过多部门协同、全社会参与的方式，推动儿童青少年心理健康工作的落实。2023年“世界精神卫生日”国家卫生健康委提出：儿童青少年心理健康问题涉及各个领域，需要把这项工作纳入公共卫生服务体系，各部门、各个行业甚至全社会都来关注、共同发力［7］。可见，儿童青少年心理健康促进工作的复杂性和综合性，其既属于公共卫生范畴，又与教育等领域深度交织，在实践过程中面临诸多挑战，亟待通过深入研究和实践探索加以解决。本文围绕儿童青少年心理健康公共卫生综合防控现状、防控模式的不足及防控体系建设路径进行综合阐述。
+1　儿童青少年心理健康公共卫生综合防控的现状
+1.1　儿童青少年心理健康问题较普遍　一项研究结果显示：2021年全球3.34亿儿童青少年患精神障碍超过3 000万［8］；《中国青年发展报告》［9］显示：17岁以下儿童和青少年中，约3 000万人遭受各种情绪障碍和行为问题的困扰，中小学生心理障碍患病率为21.6%～32.0%，达到抑郁症诊断标准的约为5%。研究［10-11］显示：青少年的压力、焦虑、抑郁、自残和自杀倾向正在快速增加，并且多数会持续至成年期。因此，及时进行青少年儿童抑郁的早期筛查,有利于早期诊断、干预和治疗，以减少个人、家庭和社会负担。
+1.2　政策响应的演进与局限　2019年12月，国家卫生健康委等12部门联合印发《健康中国行动——儿童青少年心理健康行动方案（2019—2022年）》［12］，
+提出六大建设指标，包括宣传教育、环境营造、健康促进、健康关爱、服务体系完善与服务能力提升；2023年4月，教育部等17部门联合印发《全面加强和改进新时代学生心理健康工作专项行动计划（2023—2025年）》［4］，部署开展8项重点工作，包括五育并举促进心理健康、加强心理健康教育、规范心理健康监测、完善心理预警干预、建强心理人才队伍、支持心理健康科研、优化社会心理服务、营造健康成长环境。其中，规范心理健康监测行动和完善心理健康预警行动明确了公共卫生在心理健康促进中的重要职责。地方政府也高度关注儿童青少年心理健康问题，例如《江苏省精神卫生条例》［13］从2022年9月1日起实施，条例从医疗、学校、家庭等方面对儿童青少年的精神卫生保障提出明确要求，强调要保障儿童青少年精神卫生需求及患者的合法权益。然而政策落地仍面临现实困境。一方面，大多数地区筛查机制尚未建立、筛查内容的科学性也缺乏论证，而精神卫生专科机构尚不具备承担学生人群主动识别工作的能力，主要针对心理问题达到疾病程度，主动就诊的孩子进行诊治，开展临床干预［14］；另一方面，儿童青少年精神障碍患者具有临床表现复杂多样、合并疾病多、病程迁延漫长、对治疗的耐受个体差异大及难治性病例比例高等特征。这种“重末端治疗、轻前端预防”的服务模式使部分儿童青少年在早期没有得到很好的帮助和治疗，逐渐发展至疾病阶段。
+1.3　学校防控体系的效能瓶颈　校内学生心理健康工作的推进与建设内容包括心理健康工作体系与领导小组的建立、管理制度与应急预案的制订、队伍建设和专兼职心理咨询师资的培养、家校合作机制与途径、个体危机干预等［15］。学校注重专兼职心理咨询教师的培养，按学生数量培训相应比例的咨询师资；加强心理辅导工作室的建设，对有心理健康问题的学生建档并开展个体危机干预并持续跟踪［16］。但目前学校对心理亚健康学生的发现有一定的困难，大多数学校缺少定期筛查制度和专业性强的评估方法；心理咨询师资与学生配比仍旧不足［17］；学校对于心理亚健康学生建档与危机干预主要通过自身和家长求助这种被动途径，而此时大多数学生症状已严重，或者已经进展为疾病状态。
+2　现有公共卫生综合防控模式存在的不足
+2.1　监测预警体系尚未完全建立　我国大部分中小学校未建立心理健康筛查预警制度，部分学校建立的筛查预警制度也不够规范，计划性不强，筛查的覆盖面和周期性不固定，内容专业性不足，学校对心理亚健康或者精神行为障碍的高危学生发现能力不足、及时性不够［18-21］。
+目前我国中小学生健康档案中并未包含心理健康相关内容，全国人大代表阎美蓉提议将心理健康成长档案纳入中小学生学籍档案管理［22］。部分学校虽然建立了学生心理健康档案，但大多局限于已经出现精神行为障碍的学生，且档案的可持续性欠佳［23］，导致一方面无法长期跟踪评估学生个体心理状况，另一方面无法掌握学校全体学生心理健康状况的发展趋势。因此，专业技术人员和专兼职心理教师无法利用客观监测数据预警、精准开展群体和个体危机干预。
+此外，我国尚未建立全面科学的心理健康评价机制。目前中小学校学生心理健康评价主要通过专兼职心理教师对学生个体进行评估，评估结果缺乏专业性和全面性［18］，既无法为学生个体心理状况提供预警和干预指导，也无法为以学校为整体的精神卫生工作考核提供准确的评估结论。
+2.2　公共卫生综合干预服务体系尚不健全　目前我国儿童青少年心理健康问题干预比例偏低，干预资源分布不均，得不到及时干预的孩子容易错失最佳干预时间而导致症状加重，甚至进展为心理疾病［19］。另外，我国精神卫生服务机构和学校配备的心理教师人员数量、质量等干预资源在地域上不均衡。
+缺少对心理亚健康学生的干预服务。经专业医疗机构诊断为精神行为障碍的学生大多可以接受门诊或住院治疗，这类儿童青少年占比极少。Yao M等［24］的研究表明，大多数有相关症状、尚未达到疾病诊断标准、亚健康的高危学生人群常被忽视。一是因为学生和家庭缺乏相关心理健康知识和技能；二是由于学业繁忙、病耻感等因素导致讳疾忌医；三是医疗资源有限，费用昂贵，亚健康人群干预难以实施。
+未建立统一的干预效果评价机制。目前，我国心理亚健康学生的干预主要由学校和家庭共同完成，校内干预具有一定专业性，效果具有相对一致性［25］。家庭干预效果与家长重视程度和具备的精神卫生相关知识水平有很大关系［26］，没有科学的指导很难获得良好的家庭干预效果［27］。
+2.3　有效的隐私保护机制尚未完善　存在心理健康问题的儿童青少年对自身心理健康状况敏感度较高，为数不少的孩子会因病耻感不愿向家长、学校和医生倾诉，若无法保障他们的隐私，会进一步降低他们接受干预治疗的意愿［25］。学校在开展问卷调查和心理危机干预服务、医院在就诊和住院信息收集、社区在对重症精神疾病患者进行随访跟踪等环节时对学生的隐私保护仍然是薄弱环节。儿童青少年心理健康监测、干预与诊疗涉及家庭、学校、公共卫生和医疗机构、社区多个部门，孩子的私人信息也会在各部门流转。加强全流程信息管理和隐私保护是开展儿童青少年心理健康公共卫生服务工作的基本要求。
+3　推进公共卫生综合防控体系建立的路径
+3.1　尽快建立多方协同的综合防控机制　应重点聚焦于政府主导下多部门协同模式的构建，形成政策性文件引领，探索卫健、教育等多部门联合的资源整合路径，将儿童青少年心理健康促进纳入社会服务体系、公共卫生服务体系、社会保障体系协同推进。现有研究表明，有效的协同机制需要突破传统行政壁垒，建立基于数据共享的决策支持系统［26］。通过激活学校、家庭、公共卫生机构、医院和社区等关键环节，构建政府、学校、家庭、专业机构、社区“五位一体”的防控模式；创建共享平台，打通信息、资源壁垒。在儿童青少年心理健康综合防控体系的建设中，跨部门协同机制的构建面临两大核心难点：权责边界的科学量化与可持续协作激励机制的建立。现有的权责划分多基于静态政策文件，难以适应不同地区、不同发展阶段的需求变化。如何明确各部门的权责分配，建立可量化的贡献度评估体系,仍需实证研究支持。
+建立健全部门协作、社会动员、全民参与的工作机制，明确部门职责，在儿童青少年心理健康促进与精神障碍发现、转介、诊断治疗等工作中建立协作机制。推动儿童专科医院、妇幼保健院、二级以上综合医院等开设精神（心理）科，建立学校、社区、社会心理服务机构等向医疗卫生机构的转介通道。中小学校设立心理健康服务平台，或通过培训校医、引入心理学专业教师、购买专业社工服务等形式开展学生心理健康服务，并加大中小学校专兼职心理健康工作人员配置力度，积极开展同伴教育，增强同伴支持［24］。依托社区综合服务设施、社区卫生服务中心、社区教育机构、社会工作站、儿童之家、青年之家、家长学校或家庭教育指导服务站点等活动阵地搭建社区心理服务平台，整合社会资源，开展儿童青少年心理健康教育。
+做好青少年心理健康服务的资金保障机制。首先，各级政府根据工作需要和自身财力，做好资金保障工作，应遵循成本效益最优的经费保障机制，物价部门要提高学生体检费用标准，财政部门设立专项经费补足学校的公共经费支出，并加强对资金使用效益的考核，鼓励各种社会资源支持开展青少年心理健康服务。其次，优化研究医保覆盖范围，如何将儿童青少年心理诊疗和干预产生的费用全面纳入医保统筹也是一个值得深入研究的方向。
+此外，隐私保护机制也要注意两面性：一方面对患者的医疗记录作保密处理，任何人未经患者和监护人同意不得获取患者的心理诊疗和干预相关信息；另一方面又需确保必要情况下的信息共享以保障干预连续性，这要求权限管理机制更加精细。
+3.2　建立适宜的校内监测预警体系　在测评工具开发方面，亟须开发符合中国文化背景和当代青少年特点的心理健康测评工具。可以考虑将心理健康测评纳入学生健康体检，至少每学期完成1次监测评估，通过添加心理健康管理模块，为学生建立动态心理健康档案，并健全心理健康档案管理制度。
+对监测中提示的预警信息要做复核，公共卫生机构要充分利用监测数据，基于大数据算法，优化心理健康问题高危学生的识别能力，对儿童青少年心理健康状况进行科学研判和预警。可以通过制订标准、指南、专家共识等形式，科学建立统一的儿童青少年心理健康评价体系，结合心理健康监测大数据，尤其对存在亚临床症状的学生，做到早发现，为尽早干预提供科学依据。
+依托教育部全国学生心理健康工作咨询委员会，全国学生心理健康监测平台在2024年5月正式启动建设［28］。利用该平台对全国大中小学生心理健康状况进行抽样监测，发挥监测预警等功能作用，为地方和学校学生心理健康工作提供科学指导和支持。
+3.3　尽力健全公共卫生综合干预服务新模式　学生常见健康问题的公共卫生干预服务模式包括以下3个层次：一级干预主要侧重推广普适性、简单易行、效果可靠的方法，如加强心理健康教育和改善学校支持环境；二级干预侧重早期发现高危群体，进行分级管理，并针对重点人群开展干预，可以创新形式，如将临床验证有效的音乐疗法、认知行为疗法集成在信息平台上，服务能力会大大提升；三级干预针对患病学生，为广大学生提供线上心理健康服务，学生以匿名形式接受心理健康服务，指导学生到专业机构诊疗，出院后进行校内长期随访。
+以“云服务”为根本方式，面向健康、高危和患病学生人群，构建“家校卫一体化”心理健康干预三级防控公共卫生服务平台，将学校、家庭、公共卫生机构与专科医院连接起来，建立以学生为中心、功能完善的心理健康服务网络。学校平等地为每个学生建立“心灵卡”，在日常学习生活中无差别采集心理健康相关信息，打破标签化管理。大数据技术的应用为风险识别提供新思路，可以有效整合学业数据、网络行为等多元信息，同时解决数据孤岛问题。公共卫生机构根据平台数据，动态协调各部门联动，共同建立统一的干预效果评价机制。以结果为导向，根据干预前后学生的实际情况，匹配心理健康监测数据，对干预效果进行短期和长期评价。强调预防性干预，将心理问题消灭在萌芽状态，做好危机干预，避免极端事件发生，减少社会负面影响。
+综上所述，儿童青少年心理健康问题在当前社会形势下日益凸显，已成为不容忽视的重大公共卫生和社会问题。政策虽在不断演进，但落地面临困境，如筛查机制不完善、服务模式重治疗轻预防等；学校防控体系也存在效能瓶颈，如监测预警体系缺失、健康档案不完善等。建议形成多方协同的综合防控机制，明确部门职责，解决资金保障、隐私保护等难题；建立适宜的校内监测预警体系，开发测评工具、建立动态档案、科学研判预警并利用监测平台；健全公共卫生干预服务体系，构建 “家校卫一体化” 平台，实施三级干预，建立评价机制；还要加强家庭教育指导，提高家长对孩子心理健康的重视程度，引导家长关注孩子的情绪变化和行为表现，及时发现心理问题的早期迹象，并积极寻求专业帮助，将政府—专业机构—家庭—学校—社区“五位一体”的防控模式落地。
+利益冲突声明　作者均声明无任何利益冲突
+作者贡献声明　杨婕、王欣负责论文设计、资料收集、论文撰写与修订
+4　参考文献
+［1］	Weersing VR, Jeffreys M, Do MT, et al. Evidence base update of psychosocial treatments for child and adolescent depression ［J］. 
+J Clin Child Adolesc Psychol, 2017, 46(1): 11-43. 
+［2］	宋逸, 马军. 全面促进中国儿童青少年心理健康发展 ［J］. 中华流行病学杂志, 2023, 44(10): 1531-1536. 
+［3］	健康中国行动推进委员会. 健康中国行动（2019—2030年）［EB/OL］. （2019-07-09）［2024-10-22］.https://www.gov.cn/xinwen/2019-07/15/content_5409694.htm. 
+［4］	教育部, 最高人民检察院, 中央宣传部, 等. 教育部等十七部门关于印发《全面加强和改进新时代学生心理健康工作专项行动计划（2023—2025年）》的通知［EB/OL］. （2023-04-27）［2024-10-22］. 
+http://www.moe.gov.cn/srcsite/A17/moe_943/moe_946/202305/t20230511_1059219.html.
+［5］	国务院. 中国儿童发展纲要（2021—2030年）［EB/OL］. （2021-09-08）［2024-10-22］. https://www.gov.cn/gongbao/content/2021/content_5643262.htm.
+［6］	教育部. 中小学心理健康教育指导纲要（2012年修订）［EB/OL］. （2012-12-07） ［2024-10-22］. http://www.moe.gov.cn/srcsite/A06/s3325/201212/t20121211_145679.html.
+［7］	国家卫生健康委. 国家卫生健康委就促进儿童心理健康共同守护美好未来有关情况举行新闻发布会［EB/OL］. （2023-10-09）［2024-10-22］. http://www.scio.gov.cn/xwfb/bwxwfb/gbwfbh/wsjkwyh/202310/t20231010_773799.html.
+［8］	Dong WY, Liu YN, Bai RH, et al. The prevalence and associated disability burden of mental disorders in children and adolescents in China: A systematic analysis of data from the Global Burden of Disease Study［J］. Lancet Reg Health West Pac, 2025(55): 101486.
+［9］	陈光金, 赵克斌, 赵联飞, 等. 中国青年发展报告 ［M］. 北京: 社会科学文献出版社, 2022.
+［10］	Wilson S, Dumornay NM. Rising rates of adolescent depression in the United States: Challenges and opportunities in the 2020s ［J］. 
+J Adolesc Health, 2022, 70(3): 354-355. 
+［11］	Johnson D, Dupuis G, Piche J, et al. Adult mental health outcomes of adolescent depression: A systematic review ［J］. Depress Anxiety, 2018, 35(8): 700-716.
+［12］ 国家卫生健康委, 中宣部, 中央文明办, 等. 关于印发《健康中国行动——儿童青少年心理健康行动方案（2019—2022年）》的通知 ［EB/OL］. （2019-12-18） ［2024-10-22］.https://www.gov.cn/
+xinwen/2019-12/27/content_5464437.htm.
+［13］	江苏省卫生健康委. 江苏省精神卫生条例 ［S/OL］.（2023-03-02）［2024-10-22］ . https://wjw.jiangsu.gov.cn/art/2023/3/2/art_80252_10784290.html.
+［14］	Li F, Cui Y, Li Y, et al. Prevalence of mental disorders in school children and adolescents in China: Diagnostic data from detailed clinical assessments of 17 524 individuals ［J］. J Child Psychol Psychiatry, 2022, 63(1): 34-46.
+［15］	Guo C, Keller C, Soderqvist F, et al. Promotion by education: Adolescent mental health policy translation in a local context of China ［J］.Adm Policy Ment Health, 2020, 47(1): 1-7.
+［16］	He F, Chen S, Ke X, et al. Training status of child and adolescent psychiatrists in China ［J］.Eur Child Adolesc Psychiatry, 2020, 29(1): 83-88.
+［17］	Dray J, Bowman J, Campbell E, et al. Systematic review of universal resilience-focused interventions targeting child and adolescent mental health in the school setting ［J］. J Am Acad Child Adolesc Psychiatry, 2017, 56(10): 813-824.
+［18］	吕剑晨, 刘星. 中小学心理筛查工作面临的难题与对策 ［J］. 中小学心理健康教育, 2024(27): 70-73.
+［19］	钟建军, 董云波, 孟繁军. 新时代青少年学生心理健康筛查预警体系的解构与重构 ［J］. 内蒙古师范大学学报（哲学社会科学版）, 2024, 53(3): 84-91.
+［20］	刘传星. 中小学心理健康监测存在的主要问题及优化策略 ［J］.教育科学论坛, 2025(5): 77-80.
+［21］	尹建强. 和谐心育: 中小学生心理健康教育的区域实践 ［J］.中小学管理, 2024(6): 44-47.
+［22］	邵春雷, 张若楠. 将“一生一策”心理成长档案纳入中小学生学籍档案 ［N］.民主与法制时报, 2024-03-12(4).
+［23］	杨颖.档案视角下的中小学生心理健康问题研究 ［J］. 山西档案, 2024(9): 129-131.
+［24］	Yao M, Kadetz PI, Sidibe AM, et al. Teachers’ perceptions of student mental health in eastern China: A qualitative study ［J］. Int J Environ Res Public Health, 2021, 18(14): 7271.
+［25］	Dodd S, Widnall E, Russell AE, et al. School-based peer education interventions to improve health: A global systematic review of effectiveness ［J］. BMC Public Health, 2022, 22(1): 2247. 
+［26］	Waid J, Kelly M. Supporting family engagement with child and adolescent mental health services: A scoping review ［J］. Health Soc Care Community, 2020, 28(5): 1333-1342.
+［27］	Hinton L, Kohrt BA, Kleinman A. Engaging families to advance global mental health intervention research ［J］. Lancet Psychiatry, 2019, 6(5): 365-367.
+［28］	教育部. 全国学生心理健康监测平台建设启动 ［EB/OL］.（2024-05-27）［2024-10-22］. https://hudong.moe.gov.cn/jyb_xwfb/s5147/202405/t20240527_1132732.html.
+［编辑］　林敬德

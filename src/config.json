@@ -1,0 +1,604 @@
+{
+  "version": "1.0",
+  "description": "期刊文章数据处理工具统一配置文件",
+  "extractors": {
+    "文章编号": {
+      "type": "regex",
+      "pattern": "文章编号：(.+?)DOI：",
+      "group": 1,
+      "flags": [
+        "DOTALL"
+      ],
+      "post_process": {
+        "type": "chain",
+        "processes": [
+          {
+            "type": "normalize_spaces"
+          },
+          {
+            "type": "replace",
+            "old": " ",
+            "new": ""
+          },
+          {
+            "type": "replace",
+            "old": "（",
+            "new": "("
+          },
+          {
+            "type": "replace",
+            "old": "）",
+            "new": ")"
+          }
+        ]
+      },
+      "description": "提取文章编号（去除空格，替换中文括号为英文括号）"
+    },
+    "DOI": {
+      "type": "regex",
+      "pattern": "DOI：\\s*([^\\s\\n]+)",
+      "group": 1,
+      "flags": [
+        "IGNORECASE"
+      ],
+      "description": "提取DOI"
+    },
+    "摘要": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]摘要[\\]］]\\s*",
+      "end_marker": "^\\s*[\\[［]关键词[\\]］]",
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "end_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取摘要"
+    },
+    "关键词": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]关键词[\\]］]\\s*",
+      "end_marker": "^\\s*[\\[［]中图分类号[\\]］]",
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "end_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取关键词"
+    },
+    "中图分类号": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]中图分类号[\\]］]\\s*",
+      "end_marker": "^\\s*[\\[［]文献标志码[\\]］]",
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "end_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取中图分类号"
+    },
+    "文献标志码": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]文献标志码[\\]］]\\s*",
+      "end_marker": null,
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取文献标志码"
+    },
+    "基金项目": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]基金项目[\\]］]\\s*",
+      "end_marker": "^\\s*[\\[［](?:作者简介|通信作者|通讯作者|收稿日期)[\\]］]",
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "end_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取基金项目"
+    },
+    "作者简介": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]作者简介[\\]］]\\s*",
+      "end_marker": "^\\s*[\\[［](?:通信作者|通讯作者|收稿日期)[\\]］]",
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "end_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取作者简介"
+    },
+    "通信作者": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［](?:通信作者|通讯作者)[\\]］]\\s*",
+      "end_marker": "^\\s*[\\[［]收稿日期[\\]］]",
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "end_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取通信作者"
+    },
+    "收稿日期": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]收稿日期[\\]］]\\s*",
+      "end_marker": null,
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取收稿日期"
+    },
+    "编辑": {
+      "type": "marker",
+      "start_marker": "^[\\[［]编辑[\\]］]",
+      "end_marker": null,
+      "start_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取编辑信息"
+    },
+    "标题": {
+      "type": "position_based",
+      "position_locator": {
+        "type": "regex",
+        "pattern": "文章编号：.+?DOI：",
+        "flags": [
+          "DOTALL"
+        ]
+      },
+      "boundary_conditions": [
+        {
+          "type": "regex",
+          "pattern": "^[\\u4e00-\\u9fa5]{2,4}(?:\\d+)?(?:[，、,][\\u4e00-\\u9fa5]{2,4}(?:\\d+)?)+",
+          "flags": [
+            "MULTILINE"
+          ]
+        },
+        {
+          "type": "regex",
+          "pattern": "^[\\[［]摘要[\\]］]",
+          "flags": [
+            "MULTILINE"
+          ]
+        },
+        {
+          "type": "regex",
+          "pattern": "^\\d+\\.",
+          "flags": [
+            "MULTILINE"
+          ]
+        }
+      ],
+      "line_filter": {
+        "type": "and",
+        "conditions": [
+          {
+            "type": "not",
+            "condition": {
+              "type": "regex",
+              "pattern": "^\\d+\\.cnki",
+              "flags": [
+                "IGNORECASE",
+                "MULTILINE"
+              ]
+            }
+          }
+        ]
+      },
+      "post_process": {
+        "type": "chain",
+        "processes": [
+          {
+            "type": "normalize_spaces"
+          },
+          {
+            "type": "replace",
+            "old": " ",
+            "new": ""
+          }
+        ]
+      },
+      "description": "提取文章标题（去除所有空格）"
+    },
+    "作者": {
+      "type": "line_based",
+      "start_condition": {
+        "type": "regex",
+        "pattern": "文章编号：.+?DOI：",
+        "flags": [
+          "DOTALL"
+        ]
+      },
+      "end_condition": {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "regex",
+            "pattern": "^[\\[［]摘要[\\]］]",
+            "flags": [
+              "MULTILINE"
+            ]
+          },
+          {
+            "type": "regex",
+            "pattern": "^\\d+\\.",
+            "flags": [
+              "MULTILINE"
+            ]
+          }
+        ]
+      },
+      "line_filter": {
+        "type": "regex",
+        "pattern": "^[\\u4e00-\\u9fa5]{2,4}(?:\\d+)?[，、,]",
+        "flags": [
+          "MULTILINE"
+        ]
+      },
+      "post_process": {
+        "type": "chain",
+        "processes": [
+          {
+            "type": "normalize_spaces"
+          },
+          {
+            "type": "replace_regex",
+            "pattern": "([\\u4e00-\\u9fa5]{2,4})(\\d{1,2})(?=[，、,;；]|$)",
+            "replacement": "\\1<sup>\\2</sup>"
+          },
+          {
+            "type": "replace_regex",
+            "pattern": "([，、,])(\\d{1,2})(?=[，、,;；]|$)",
+            "replacement": ";<sup>\\2</sup>"
+          },
+          {
+            "type": "replace",
+            "old": "，",
+            "new": ";"
+          },
+          {
+            "type": "replace",
+            "old": ",",
+            "new": ";"
+          }
+        ]
+      },
+      "description": "提取作者（逗号替换为分号，数字转为HTML上角标）"
+    },
+    "作者单位": {
+      "type": "line_based",
+      "start_condition": {
+        "type": "regex",
+        "pattern": "^[\\u4e00-\\u9fa5]{2,4}(?:\\d+)?(?:[，、,][\\u4e00-\\u9fa5]{2,4}(?:\\d+)?)+",
+        "flags": [
+          "MULTILINE"
+        ]
+      },
+      "end_condition": {
+        "type": "regex",
+        "pattern": "^[\\[［]摘要[\\]］]",
+        "flags": [
+          "MULTILINE"
+        ]
+      },
+      "line_filter": {
+        "type": "and",
+        "conditions": [
+          {
+            "type": "not",
+            "condition": {
+              "type": "regex",
+              "pattern": "^[\\u4e00-\\u9fa5]{2,4}(?:\\d+)?(?:[，、,][\\u4e00-\\u9fa5]{2,4}(?:\\d+)?)+",
+              "flags": [
+                "MULTILINE"
+              ]
+            }
+          },
+          {
+            "type": "or",
+            "conditions": [
+              {
+                "type": "regex",
+                "pattern": "^\\d+\\.",
+                "flags": [
+                  "MULTILINE"
+                ]
+              },
+              {
+                "type": "contains",
+                "substring": "中心"
+              },
+              {
+                "type": "contains",
+                "substring": "学院"
+              },
+              {
+                "type": "contains",
+                "substring": "大学"
+              },
+              {
+                "type": "contains",
+                "substring": "医院"
+              },
+              {
+                "type": "contains",
+                "substring": "研究所"
+              }
+            ]
+          }
+        ]
+      },
+      "description": "提取作者单位"
+    },
+    "分类": {
+      "type": "regex",
+      "pattern": "^·\\s*([^·]+?)\\s*·",
+      "group": 1,
+      "flags": [
+        "MULTILINE"
+      ],
+      "description": "提取分类"
+    },
+    "起始页": {
+      "type": "regex",
+      "pattern": "^P(\\d+)",
+      "group": 1,
+      "flags": [
+        "MULTILINE"
+      ],
+      "description": "提取起始页"
+    },
+    "英文摘要": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]Abstract[\\]］]\\s*",
+      "end_marker": "^\\s*[\\[［]Keywords[\\]］]",
+      "start_flags": [
+        "MULTILINE",
+        "IGNORECASE"
+      ],
+      "end_flags": [
+        "MULTILINE",
+        "IGNORECASE"
+      ],
+      "description": "提取英文摘要"
+    },
+    "英文关键词": {
+      "type": "marker",
+      "start_marker": "^\\s*[\\[［]Keywords[\\]］]\\s*",
+      "end_marker": "^\\s*[\\[［](?:基金项目|作者简介)[\\]］]",
+      "start_flags": [
+        "MULTILINE",
+        "IGNORECASE"
+      ],
+      "end_flags": [
+        "MULTILINE"
+      ],
+      "description": "提取英文关键词"
+    },
+    "参考文献": {
+      "type": "line_based",
+      "start_condition": {
+        "type": "regex",
+        "pattern": "^\\d+\\s*[　\\s]+参考文献\\s*$",
+        "flags": [
+          "MULTILINE"
+        ]
+      },
+      "end_condition": {
+        "type": "regex",
+        "pattern": "^[\\[［]编辑[\\]］]",
+        "flags": [
+          "MULTILINE"
+        ]
+      },
+      "description": "提取参考文献"
+    },
+    "英文标题": {
+      "type": "position_based",
+      "position_locator": {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "regex",
+            "pattern": "^\\s*[\\[［]关键词[\\]］]",
+            "flags": [
+              "MULTILINE"
+            ]
+          },
+          {
+            "type": "regex",
+            "pattern": "^\\s*[\\[［]中图分类号[\\]］]",
+            "flags": [
+              "MULTILINE"
+            ]
+          }
+        ]
+      },
+      "boundary_conditions": [
+        {
+          "type": "regex",
+          "pattern": "^\\s*[\\[［]Abstract[\\]］]",
+          "flags": [
+            "MULTILINE",
+            "IGNORECASE"
+          ]
+        }
+      ],
+      "post_process": {
+        "type": "chain",
+        "processes": [
+          {
+            "type": "normalize_spaces"
+          },
+          {
+            "type": "replace_regex",
+            "pattern": "([^\\s　]+)\\s*　\\s*([A-Z]{2,4}(?:\\d+)?(?:\\s+[A-Z][a-z]+(?:\\d+)?)*(?:,\\s+[A-Z]{2,4}(?:\\d+)?(?:\\s+[A-Z][a-z]+(?:\\d+)?)*)*)",
+            "replacement": "\\1"
+          },
+          {
+            "type": "replace_regex",
+            "pattern": "([a-z]|[A-Z][a-z])\\s+([A-Z]{2,4}(?:\\d+)?(?:\\s+[A-Z][a-z]+(?:\\d+)?)*(?:,\\s+[A-Z]{2,4}(?:\\d+)?(?:\\s+[A-Z][a-z]+(?:\\d+)?)*)*)",
+            "replacement": "\\1"
+          },
+          {
+            "type": "replace_regex",
+            "pattern": "\\.\\s+([A-Z]{2,4}(?:\\d+)?(?:\\s+[A-Z][a-z]+(?:\\d+)?)*(?:,\\s+[A-Z]{2,4}(?:\\d+)?(?:\\s+[A-Z][a-z]+(?:\\d+)?)*)*)",
+            "replacement": ""
+          }
+        ]
+      },
+      "description": "提取英文标题"
+    },
+    "英文作者": {
+      "type": "position_based",
+      "position_locator": {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "regex",
+            "pattern": "^\\s*[\\[［]关键词[\\]］]",
+            "flags": [
+              "MULTILINE"
+            ]
+          },
+          {
+            "type": "regex",
+            "pattern": "^\\s*[\\[［]中图分类号[\\]］]",
+            "flags": [
+              "MULTILINE"
+            ]
+          }
+        ]
+      },
+      "boundary_conditions": [
+        {
+          "type": "regex",
+          "pattern": "^\\s*[\\[［]Abstract[\\]］]",
+          "flags": [
+            "MULTILINE",
+            "IGNORECASE"
+          ]
+        }
+      ],
+      "post_process": {
+        "type": "chain",
+        "processes": [
+          {
+            "type": "normalize_spaces"
+          },
+          {
+            "type": "replace_regex",
+            "pattern": ".*?　\\s*([A-Z]{2,4}(?:\\d+(?:,\\d+)*)?\\s+[A-Z][a-z]+(?:\\d+(?:,\\d+)*)?(?:\\.|\\s*,\\s*[A-Z]{2,4}(?:\\d+(?:,\\d+)*)?\\s+[A-Z][a-z]+(?:\\d+(?:,\\d+)*)?)*)\\.?",
+            "replacement": "\\1"
+          }
+        ]
+      },
+      "description": "提取英文作者"
+    },
+    "英文作者单位": {
+      "type": "position_based",
+      "position_locator": {
+        "type": "or",
+        "conditions": [
+          {
+            "type": "regex",
+            "pattern": "^\\s*[\\[［]关键词[\\]］]",
+            "flags": [
+              "MULTILINE"
+            ]
+          },
+          {
+            "type": "regex",
+            "pattern": "^\\s*[\\[［]中图分类号[\\]］]",
+            "flags": [
+              "MULTILINE"
+            ]
+          }
+        ]
+      },
+      "boundary_conditions": [
+        {
+          "type": "regex",
+          "pattern": "^\\s*[\\[［]Abstract[\\]］]",
+          "flags": [
+            "MULTILINE",
+            "IGNORECASE"
+          ]
+        }
+      ],
+      "post_process": {
+        "type": "chain",
+        "processes": [
+          {
+            "type": "normalize_spaces"
+          },
+          {
+            "type": "replace_regex",
+            "pattern": ".*?([A-Z]{2,4}(?:\\d+(?:,\\d+)*)?\\s+[A-Z][a-z]+(?:\\d+(?:,\\d+)*)?(?:\\.|\\s*,\\s*[A-Z]{2,4}(?:\\d+(?:,\\d+)*)?\\s+[A-Z][a-z]+(?:\\d+(?:,\\d+)*)?)*)\\.\\s*(.+)",
+            "replacement": "\\2"
+          }
+        ]
+      },
+      "description": "提取英文作者单位"
+    },
+    "结束页": {
+      "type": "composite",
+      "strategies": [
+        {
+          "type": "regex",
+          "pattern": "^P(\\d+)",
+          "group": 1,
+          "flags": [
+            "MULTILINE"
+          ]
+        },
+        {
+          "type": "regex",
+          "pattern": "文章编号：.+?-\\s*(\\d+)\\s*DOI：",
+          "group": 1,
+          "flags": [
+            "DOTALL"
+          ]
+        }
+      ],
+      "combine_mode": "calculate_end_page",
+      "description": "计算结束页（起始页+页数-1）"
+    }
+  },
+  "split": {
+    "separator_rule": {
+      "type": "regex",
+      "pattern": "^[-─━]+\\s*$",
+      "flags": [
+        "MULTILINE"
+      ],
+      "description": "匹配仅包含连字符的行（忽略空格）"
+    },
+    "pre_process": {
+      "normalize_line_endings": true,
+      "remove_blank_lines": false
+    },
+    "post_process": {
+      "trim_blank_edges": true,
+      "min_lines": 1
+    },
+    "output": {
+      "filename_pattern": "article_{:03d}.txt",
+      "encoding": "utf-8"
+    }
+  },
+  "pdf_split": {
+    "page_offset": -798,
+    "skip_special": true,
+    "description": "PDF拆分配置文件",
+    "notes": {
+      "page_offset": "页码偏移量，用于补偿实际PDF页码与文章页码的偏差。公式：偏移量 = 实际PDF页码 - 文章页码。例如：文章页码803但PDF实际页码805，使用偏移量2",
+      "skip_special": "是否跳过特殊页面标记（如'封二'），默认为true"
+    }
+  }
+}

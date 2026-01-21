@@ -1,0 +1,105 @@
+P850
+· 生长发育及影响因素 ·
+文章编号：1001 - 7062（2025）11 - 0850 - 05    DOI：10.20161/j.cnki.32-1199/R.20250193
+沈阳市某县城初中生电子烟使用情况及其
+与睡眠的关联分析
+唐铭逊1，杨田语1，王甲娜2，3，石碧涵1，孙琦1
+1.中国医科大学公共卫生学院，辽宁  沈阳  110122；
+2.宁波大学公共卫生学院，浙江  宁波  315211；
+3.中国医科大学健康管理学院，辽宁  沈阳  110122
+[摘要]　目的　探索沈阳市某县城初中生电子烟使用情况及其与睡眠状况之间的关联，为沈阳地区未来制订与执行儿童青少年健康相关措施提供参考。方法　2023年1—3月，对沈阳市某县城初中全体学生共1 183名进行问卷调查。本研究采用美国CDC国家青少年烟草调查和匹兹堡睡眠质量指数调整后形成的问卷，通过电子问卷的形式，收集学生基本特征和电子烟使用情况，采用χ2检验、Fisher精确概率法和logistic回归对学生的电子烟使用情况及其与睡眠状况的关联进行分析。结果　本次调查共回收1 186份问卷，获得有效问卷1 183份，问卷有效率为99.75%。本次调查的1 183名学生中，电子烟使用率为2.87%，是否使用电子烟在入睡时间、起床时间、入睡困难、夜间咳嗽或打鼾、自觉睡眠质量等方面差异有统计学意义（P< 0.05）。电子烟使用与睡眠状况logistic回归结果显示：电子烟使用者出现更晚入睡时间的风险是非电子烟使用者的6.652倍；电子烟使用者出现更晚起床时间的风险是非电子烟使用者的6.251倍；电子烟使用者出现入睡困难的风险是非电子烟使用者的5.700倍；电子烟使用者出现夜间咳嗽或打鼾的风险是非电子烟使用者的5.561倍；电子烟使用者认为自觉睡眠质量变差是非电子烟使用者的8.758倍。结论　初中生电子烟使用与其多项睡眠指标的不良表现之间存在关联，应该严格监管初中生烟草的使用，进行禁烟管理，从而降低其吸烟率，延长其睡眠时间，提高其睡眠质量。
+[关键词]　电子烟；睡眠；回归分析；青少年
+[中图分类号]　R 179；R 18          [文献标志码]　A
+Analysis of e-cigarette use and its association with sleep among junior high school students in a county of Shenyang 　TANG Mingxun1, YANG Tianyu1, WANG Jia’na2,3, SHI Bihan1, SUN Qi1. 1.School of Public Health, China Medical University, Shenyang 110122, Liaoning, China; 2. School of Public Health, Ningbo University, Ningbo 315211, Zhejiang, China; 3. School of Health Management, China Medical University, Shenyang 110122, Liaoning, China
+［Abstract］　 Objective　To explore the prevalence of e-cigarette use and its association with sleep status among junior high school students in a county of Shenyang, and to provide a data basis for the formulation and implementation of children and adolescents health-related measures in Shenyang. Methods 　From January to March 2023, a total of 1 183 junior high school students in a county in Shenyang were surveyed with a questionnaire, which is based on the U.S. CDC National Youth Tobacco Survey and the Pittsburgh Sleep Quality Index, modified according to local conditions. Data on students’ basic characteristics and e-cigarette use were collected. χ2 tests、Fisher’s exact tests and logistic regression were employed to analyze the associations between e-cigarette use and sleep status. Results　A total of 1 186 questionnaires were collected, with 1 183 valid response (validity rate: 99.75%).The rate of e-cigarette smoking among the 1 183 students was 2.87%. The analysis revealed statistically significant differences (P< 0.05) in bedtime, wake-up time, difficulty falling asleep, nocturnal coughing or snoring, and self-perceived sleep quality between e-cigarette users and non-users. Logistic regression results showed that e-cigarette users had a 6.652-fold higher risk of later bedtime, a 6.251-fold higher risk of later wake-up time, a 5.700-fold higher risk of difficulty falling asleep, a 5.561-fold higher risk of nocturnal coughing or snoring, and an 8.758-fold higher risk of perceiving poorer sleep quality compared to non-users. Conclusions　There is an association between e-cigarette use among junior high school students and adverse outcomes in multiple sleep metrics, so the use of e-cigarettes among junior high school students should be strictly supervised, and the smoking ban management should be carried out to reduce the smoking rate, prolong the sleep time, and improve the sleep quality.
+［Keywords］　 E-cigarettes; Sleep; Regression analysis; Adolescents
+［基金项目］　辽宁省社会科学规划基金项目（L18DGL009）；中国医科大学创新创业训练省级项目（S202510159065）
+［作者简介］　唐铭逊（2004—），女，辽宁大连人，本科在读，研究方向为预防医学。
+［通信作者］　孙琦，E-mail：sunqi@cmu.edu.cn
+［收稿日期］　2025-08-14
+烟草危害是全球严峻的公共卫生问题之一，已被世界卫生组织（WHO）确认为人类健康的主要威胁［1］。使用烟草制品会对身体健康造成危害，更易对处在生长发育时期的青少年的消化系统、呼吸系统、神经系统等造成损害［2］。电子烟作为传统烟草制品的发展与延伸，自21世纪进入市场以来，已逐渐成为一种流行的新型烟草制品［3］。近年来，我国青少年群体吸烟率逐年上升，吸烟人群也逐渐向低龄发展［4］。与此同时，在全球流行的背景下，电子烟也深受广大青少年的喜爱，中国青少年电子烟的使用率也在逐渐上升［5］。既往研究结果显示，使用香烟及电子烟等制品均会对睡眠质量造成不良影响［6-7］。曾经使用电子烟者与非电子烟使用者相比，前者睡眠不足的风险是后者的1.17倍；目前每天都使用电子烟者睡眠不足的风险是非电子烟使用者的1.42倍［8］。因此，本文探讨了青少年使用电子烟与睡眠状况之间的关联，为沈阳地区未来制订与执行儿童青少年健康相关措施提供依据。
+1　对象与方法
+1.1　研究对象　本研究在2023年1—3月，选取辽宁省沈阳市某县城一所初中，以七至九年级在校学生为调查对象。采用问卷星设计自填电子调查问卷，由受过专业训练的工作人员进行问卷调查。共回收有效问卷1 183份，问卷有效率为99.75%。其中男生634名，女生549名。年龄为13～16岁。本研究获得中国医科大学伦理委员会批准（2023-69），且所有调查对象及家长/监护人均已知情并表示同意。
+1.2　研究内容与方法
+1.2.1　抽样方法和样本量计算　本研究采用方便抽样法，于2023年1—3月利用问卷星抽取沈阳市某县城初中1 186名学生作为调查对象。本研究未进行事前样本量估算。所有在目标学校且同意参与的学生均被纳入研究，最终共回收有效问卷1 183份。
+1.2.2　问卷调查　以美国CDC发布的青少年电子烟问卷（National Youth Tobacco Survey，NYTS）和匹兹堡睡眠质量问卷（Pittsburgh Sleep Quality Index，PSQI）［9］为基础，参考相关文献制订问卷，并根据我国实际情况修改了部分条目。统一发放问卷并指导学生按统一标准填写。
+问卷内容主要包括人口学特征（性别、民族、年级、成绩、家庭经济条件）、电子烟使用情况、睡眠情况（入睡时间、起床时间、睡眠时长、入睡困难、夜间易醒、夜间咳嗽或打鼾、自觉睡眠质量）等。
+1.3　指标定义
+1.3.1　烟草使用情况定义　是否吸电子烟：过去30 d内吸过电子烟，则为“是”；过去30 d内未吸过电子烟，为“否”。未吸电子烟：到填写问卷为止从未吸电子烟；曾经吸电子烟：过去30 d内未吸电子烟，30 d以前吸过电子烟（包括只吸一两口）；目前吸电子烟：过去30 d内吸过电子烟（包括只吸一两口）。
+1.3.2　睡眠情况定义　本研究中的睡眠情况分为7种结局变量：入睡时间、起床时间、睡眠时长、入睡困难、夜间易醒、夜间咳嗽或打鼾、自觉睡眠质量。其中入睡时间分为< 21时、21—< 22时、22—< 23时、≥23时；起床时间分为< 7时、7—< 8时、8—< 9时、≥9时；睡眠时长分为≥9 h（睡眠充足）、< 9 h（睡眠不足）。入睡困难、夜间易醒、夜间咳嗽或打鼾程度根据频率分为无（无）、轻度（< 1次/周）、中度（1～2次/周）、重度（≥ 3次/周）。自觉睡眠质量由学生主观感受自评汇报，分为很好、较好、较差、很差。
+1.4　质量控制　（1）此调查问卷具有良好的信度和效度，Cronbach’s α系数为0.885。（2）调查前所有抽样对象均被告知调查目的、方法与过程，均在知情同意的前提下完成调查，为本次调查提供真实信息创造条件。（3）工作人员经过统一的规范化培训，确保问卷回收的有效性。（4）采用电子问卷，有效避免人工数据录入环节可能导致的误差。（5）整理数据时，剔除有漏填、答案呈明显规律性的问卷，确保数据准确可靠。
+1.5　统计分析　回收问卷并且检查无误排除无效问卷后，导入SPSS 26.0统一进行分析。运用χ2检验或Fisher精确概率法分析电子烟使用情况。采用Fisher精确概率法分析电子烟使用情况与睡眠情况的关系，对有统计学意义的变量继续进行有序logistic回归分析，检验水准α=0.05。
+2　研究结果
+2.1　调查对象的电子烟使用情况　本次调查的
+1 183名学生中，电子烟使用率为2.87%。结果显示：电子烟使用情况在不同性别、年级、学习成绩学生间的差异有统计学意义（P< 0.05）。男生电子烟使用率高于女生。初三学生电子烟使用率最高，初一学生电子烟使用率最低。成绩越好，电子烟使用率越低。电子烟使用情况在不同民族与家庭经济状况学生间没有明显差异。见表1。
+表1　不同特征学生电子烟使用情况 ［n（%）］
+因素	分组	是否吸电子烟	χ2值	P值
+		是	否		
+性别	男	28（4.42）	606（95.58）	11.64	< 0.01
+	女	6（1.09）	543（98.91）		
+年级	初一	11（3.22）	330（96.73）	14.73	< 0.01
+	初二	5（0.97）	508（99.03）		
+	初三	18（5.47）	311（94.53）		
+民族	回族	1（20.00）	4（80.00）	—	0.15a
+	汉族	26（2.79）	908（97.21）		
+	满族	3（3.09）	94（96.91）		
+	蒙古族	1（1.14）	87（98.86）		
+	锡伯族	3（5.08）	56（94.92）		
+成绩	较差	18（5.75）	295（94.25）	—	< 0.01a
+	差不多	14（2.06）	665（97.94）		
+	较好	2（1.05）	189（98.95）		
+家庭经济条件	差	2（3.28）	59（96.72）	—	0.31a
+	较差	5（5.68）	83（94.32）		
+	中等	24（2.76）	844（97.24）		
+	较好	3（1.78）	163（98.22）		
+　　注：a表示采用Fisher精确概率法。
+2.2　电子烟使用情况与睡眠情况关系分析　χ2检验结果显示：不同电子烟使用学生的入睡时间、起床时间、睡眠时长、入睡困难、夜间易醒、夜间咳嗽或打鼾、自觉睡眠质量等方面存在显著性差异（P< 0.05）。见表2。
+2.3　电子烟使用情况与睡眠情况的logistic回归分析　将学生电子烟使用情况（未吸电子烟=0、曾经吸电子烟=1、目前吸电子烟=2）作为自变量，将入睡时间、起床时间、入睡困难、夜间咳嗽或打鼾、自觉睡眠质量等作为因变量分别进行有序logistic回归分析。同时，在有序回归中将性别、年级、学习成绩作为协变量纳入。这一做法主要基于以下考量：首先，χ2分析结果显示不同性别、年级、学习成绩的电子烟使用情况存在差异（P< 0.05）；其次，既往文献表明这些因素是影响青少年睡眠和吸烟行为的常见混杂因素［10-11］。结果显示：使用电子烟与入睡时间和起床时间推迟、入睡困难、夜间咳嗽或打鼾、自觉睡眠质量较差或很差存在关联，OR值均大于1，不同的指标，其影响程度不同。见表3。
+表3　电子烟使用情况对睡眠情况影响的有序logistic回归结果
+因变量	自变量（电子烟使用情况）	β	OR值（95%CI）	P值
+入睡时间	未吸电子烟		1.00	
+	曾经吸电子烟	1.671	5.315（2.502～11.291）	< 0.01
+	目前吸电子烟	1.895	6.652（1.803～24.542）	< 0.01
+起床时间	未吸电子烟		1.00	
+	曾经吸电子烟	0.759	2.135（0.923～4.941）	0.08
+	目前吸电子烟	1.833	6.251（1.707～22.897）	< 0.01
+入睡困难	未吸电子烟		1.00	
+	曾经吸电子烟	1.082	2.952（1.296～6.724）	0.01
+	目前吸电子烟	1.740	5.700（1.778～18.582）	< 0.01
+夜间咳嗽或打鼾	未吸电子烟		1.00	
+	曾经吸电子烟	0.593	1.810（0.751～4.360）	0.19
+	目前吸电子烟	1.732	5.657（1.636～19.519）	< 0.01
+自觉睡眠质量	未吸电子烟		1.00	
+	曾经吸电子烟	0.494	1.638（0.714～3.759）	0.24
+	目前吸电子烟	2.170	8.758（2.488～30.831）	< 0.01
+　　注：模型均已调整性别、年级和学习成绩。
+3　讨论
+本次调查结果显示：1 183名学生中电子烟使用率为2.87%。男生、初三年级、成绩差的学生电子烟使用率较高。这一结果可归因于社会心理动因：处于青春期的男生更易冲动、偏好新奇和刺激的体验。处于青春期这一特定阶段本身对烟草信息格外敏感，而初三学生面临巨大的学业压力，成绩差的学生易产生焦虑，电子烟可能被错误地当作一种快速缓解压力的工具。
+本研究结果显示使用电子烟与入睡时间和起床时间推迟、入睡困难、夜间咳嗽或打鼾、自觉睡眠质量变差等睡眠问题存在关联。与非电子烟使用者相比，电子烟使用者出现更晚入睡时间的风险是非电子烟使用者的6.652倍；出现更晚起床时间的风险是非电子烟使用者的6.251倍。Dugas等［12］研究指出，吸烟者常因尼古丁依赖而出现睡眠干扰。长期而言，很有可能导致个体陷入夜间失眠与日间嗜睡的恶性循环。电子烟使用者更易出现入睡困难，该结果也得到了Bellatorre等研究者［13］报告的支持。尼古丁通过作用于烟碱乙酰胆碱受体影响人体神经系统，而这一系统在维持人体正常昼夜节律中扮演着关键角色［14-15］。尼古丁的刺激可能与人体昼夜节律破坏有关，其过度激活会提高大脑觉醒程度，导致入睡困难。此外，电子烟还与夜间咳嗽、打鼾风险的增加相关。一项波兰研究也报告了类似现象［16］。其潜在机制可能是电子烟产生的气溶胶对呼吸道有局部刺激作用，导致炎症反应引发气道水肿加剧打鼾［17-18］。同时，我们发现电子烟使用者更易报告自觉睡眠质量变差，是非电子烟使用者的8.785倍，与之前的研究结果一致［19］。值得注意的是，电子烟对睡眠质量的破坏往往是多种因素协同作用下的综合后果。以往许多研究表明，电子烟的主要精神活性成分——尼古丁对睡眠结构存在干扰［20］。与我们的研究结果类似，电子烟使用者常常会经历入睡推迟与入睡困难；而夜间的频繁觉醒与碎片化的睡眠也扰乱了正常的睡眠结构。
+综上所述，青少年的电子烟使用与其睡眠质量下降密切相关。电子烟使用程度越高，青少年的睡眠质量就越差。目前有研究显示：青少年使用烟草制品的行为开始的年龄越早，其成年后的吸烟量就会越大，同时其戒烟的可能性也越小，烟草制品对青少年造成的负面影响也越严重［21］。因此，严格控制青少年使用电子烟是极其必要的。此研究希望能为制订更严格的控烟政策提供科学依据，通过向青少年揭示电子烟对睡眠的具体危害，进而提高青少年的重视程度，减少电子烟的使用。
+本研究存在以下局限性：首先，受限于方便抽样法，所有数据均采集自沈阳一县城初中，研究样本缺乏地理多样性及民族多样性；其次，样本量未能在研究前进行估算，而是由参与调查的实际学生数量决定，这可能影响统计检验的效能；再次，本研究数据来源于学生自填问卷，可能存在报告偏倚；最后，睡眠指标主要依赖自我报告，缺乏客观测量。因此，本研究主要反映了特定区域初中生的情况，外推需谨慎。
+利益冲突声明　作者均声明无任何利益冲突
+作者贡献声明　唐铭逊、杨田语负责论文撰写；杨田语、石碧涵负责数据收集整理和分析；王甲娜、孙琦负责论文审阅修订
+4　参考文献 
+［1］	林丰, 林彩红, 汤捷. 广东省初中生吸烟现况及影响因素分析［J］. 中国学校卫生, 2015, 36(3): 360-362, 365.
+［2］	国胜, 拉布·拉巴卓玛. 西藏青少年2019年吸烟行为现状及相关因素分析 ［J］. 中国学校卫生, 2022, 43(9): 1333-1336, 1341. 
+［3］	谢臣晨, 贾晓娴, 龚正阳, 等. 全球电子烟流行情况及应对策略 ［J］. 中国公共卫生, 2021, 37(10): 1571-1574. 
+［4］	贺蕾, 郭晓亮, 于飞, 等. 河北省青少年烟草危害认知与态度现状调查 ［J］. 中国慢性病预防与控制, 2022, 30(2): 121-124. 
+［5］	王娟娟, 戴珞佳, 谭银亮, 等. 青少年电子烟环境暴露现状及其预防对策 ［J］. 环境与职业医学, 2022, 39(8): 949-953. 
+［6］	张士迪, 董芳, 王宏德, 等. 吸烟成瘾的睡眠障碍研究进展 ［J］. 世界睡眠医学杂志, 2022, 9(3): 579-582. 
+［7］	陈延斌. 电子烟的肺外效应 ［J］. 中国呼吸与危重监护杂志, 2022, 21(7): 522-527. 
+［8］	Kianersi S, Zhang Y, Rosenberg M, et al. Association between e-cigarette use and sleep deprivation in U. S. young adults: Results from the 2017 and 2018 behavioral risk factor surveillance system ［J］. Addict Behav, 2021(112): 106646. 
+［9］	Buysse DJ, Reynolds CF, Monk TH, et al. The Pittsburgh Sleep Quality Index: A new instrument for psychiatric practice and research ［J］. Psychiatry Res, 1989, 28(2): 193-213. 
+［10］	胡其涛, 王娟娟, 陆唯怡, 等. 上海市初中生的电子烟认知和禁烟态度及影响因素分析 ［J］. 职业与健康, 2023, 39(16): 2254-2258.
+［11］	林荣茂, 沈逸琳, 林楠, 等. 青少年睡眠质量的异质性：基于潜在剖面分析 ［J］. 中国临床, 心理学杂志, 2023, 31(2): 442-446. 
+［12］	Dugas EN, Sylvestre MP, O’Loughlin EK, et al. Nicotine dependence and sleep quality in young adults ［J］. Addict Behav, 2017(65): 154-160.
+［13］	Bellatorre A, Choi K, Lewin D, et al. Relationships between smoking and sleep problems in black and white adolescents ［J］. Sleep, 2017, 40(1): zsw031. 
+［14］	Brunzell DH, Stafford AM, Dixon CI. Nicotinic receptor contributions to smoking: Insights from human studies and animal models ［J］. Curr Addict Rep, 2015, 2(1): 33-46. 
+［15］	Fuentes-Cano MA, Bustamante-Valdez DJ, Durán P. Perinatal exposure to nicotine disrupts circadian locomotor and learning efficiency rhythms in juvenile mice ［J］. Brain Struct Funct, 2020, 225(7): 2287-2297. 
+［16］	Kurdy-Bykowska P, Kośmider L, Konwant D, et al. Respiratory Symptoms among Adolescents in Poland: A study on cigarette smokers, e-cigarette users, and dual users ［J］. Pediatr Rep, 2024, 16(3): 530-541. 
+［17］	Wang Q, Khan NA, Muthumalage T, et al. Dysregulated repair and inflammatory responses by e-cigarette-derived inhaled nicotine and humectant propylene glycol in a sex-dependent manner in mouse lung ［J］. FASEB Bioadv, 2019, 1(10): 609-623. 
+［18］	Kasmaoui FE, Benksim A, El Harsi EM, et al. Snoring and its associated comorbidities ［J］. Sleep Sci, 2025, 18(2): e175-e181. 
+［19］	Brett EI, Miller MB, Leavens ELS, et al. Electronic cigarette use and sleep health in young adults ［J］. J Sleep Res, 2020, 29(3): e12902. 
+［20］	Zhang L, Samet J, Caffo B, et al. Cigarette smoking and nocturnal sleep architecture［J］. Am J Epidemiol, 2006, 164(6): 529-537. 
+［21］	尼玛曲措, 宋启飞, 索朗德吉, 等. 西藏自治区初中生现状及影响因素分析 ［J］. 中国健康教育, 2016, 32(5): 396-399, 403. 
+［编辑］　刘荣

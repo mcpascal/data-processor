@@ -1,0 +1,95 @@
+P816
+· 学生常见病及影响因素专栏 ·
+文章编号：1001 - 7062（2025）11 - 0816 - 06    DOI：10.20161/j.cnki.32-1199/R.20250187
+人工智能在青少年抑郁筛查和干预中的研究进展
+朱文迪1，王欣2，汤佳雯1，张锡彦1，2，杨婕1，2
+1.南京医科大学公共卫生学院，江苏  南京  211166；
+2.江苏省疾病预防控制中心，江苏  南京  210009
+[摘要]　青少年抑郁作为日益严重的全球公共卫生问题，传统筛查方法及干预模式仍存在主观性强、识别效率低等不足，而人工智能技术在该领域的创新应用为突破传统方法瓶颈提供了新思路。本文从识别技术、干预方式及现存挑战3个方面系统梳理了国内外相关文献，旨在为青少年抑郁的早期筛查和干预提供理论参考。当前该领域仍面临研究对象局限、样本量小、缺乏应用验证等挑战，未来需着力推动基于人工智能技术的青少年抑郁识别与干预研究向多模态融合、智能化干预及应用场景转化的方向发展。
+[关键词]　人工智能；青少年；抑郁症状；筛查；干预
+[中图分类号]　R 179; B 844.2; TP 399           [文献标志码]　A
+Artificial intelligence in identification and intervention for adolescent depression: A review of recent advances　ZHU Wendi1, WANG Xin2, TANG Jiawen1, ZHANG Xiyan1,2, YANG Jie1,2. 1. School of Public Health, Nanjing Medical University, Nanjing 211166, Jiangsu, China; 2. Jiangsu Provincial Center for Disease Control and Prevention, Nanjing 210009, Jiangsu, China
+［Abstract］　 Adolescent depression has emerged as an increasingly serious global public health issue. However, traditional identification methods and intervention models still have such drawbacks as strong subjectivity and low identification efficiency. The innovative application of artificial intelligence technology in this field provides new insights for breaking through the bottlenecks of traditional methods. This paper systematically reviews relevant domestic and international literature from three aspects: identification technologies, intervention methods, and existing challenges, aiming to provide a theoretical reference for the early identification and intervention of adolescent depression. Currently, the field is still confronted with challenges, including limited research subjects, small sample sizes, and lack of application verification. In the future, efforts should be made to promote the research on artificial intelligence-based identification and intervention of adolescent depression towards the directions of multimodal integration, intelligent intervention, and transformation of application scenarios.
+［Keywords］　 Artificial intelligence; Adolescents; Depressive symptoms; Identification; Intervention
+［基金项目］　江苏省社会科学基金项目（24SHB005）
+［作者简介］　朱文迪（2001—），女，江苏盐城人，硕士研究生在读，研究方向为儿童青少年心理健康。
+［通信作者］　杨婕，E-mail：july-summer@jscdc.cn
+［收稿日期］　2025-06-16
+青少年抑郁作为全球范围内日益严重的公共卫生问题，具有高发生率、高复发率、高自杀风险以及延迟恢复的特征［1］，并且多数会导致成年后严重抑郁障碍以及更高的自残和自杀倾向［2］，及时进行青少年抑郁早期筛查、诊断和干预,有利于减轻个人、家庭和社会负担。然而，传统的筛查方法大多依赖问卷调查、医生经验判断及行为观察，不仅易受主观因素影响导致诊疗效率低，而且会因为家长忽视、青少年隐瞒等出现漏诊或者误诊的情况［3-4］。然而，既往研究大多聚焦成人或临床病例，缺乏面向大规模青少年的抑郁症状早期识别和干预研究，而人工智能技术在该领域的应用，通过结合心理量表、行为信号（如语音、文本、步态等非侵入性指标），构建预测模型和干预平台，有望弥补传统筛查方法存在的主观性强、识别效率低等不足，实现早期、客观、动态的自动化抑郁识别和干预，有效打破资源壁垒，显著提升诊疗效率和服务可及性，将青少年抑郁的识别和干预关口前移。因此，本研究通过梳理国内外相关研究，就青少年抑郁识别和干预的人工智能方法研究进展进行综述，为学校或社区场景下开展大规模青少年抑郁早筛和分级干预提供理论支撑和科学依据。
+1　基于人工智能算法的抑郁识别技术
+随着人工智能和大数据技术的革新发展，基于人工智能算法构建自动识别青少年抑郁的模型及其应用呈现前所未有的潜力，为提供客观的筛查方法和高效精准的诊疗手段带来了全新的契机。机器学习（Machine Learning，ML）作为人工智能的重要应用领域之一，具有很强的数据处理能力，可用于建立抑郁症预测模型，辅助抑郁症的早期诊断和干预。按照模型结构的深度可以将机器学习分为传统机器学习和深度学习［5］。传统的机器学习如支持向量机（Support Vector Machine, SVM）［6］、K-最近邻（K-Nearest Neighbors, KNN）［7］、高斯混合模型（Gaussian Mixture Model，GMM）等可以通过对大量数据的训练，构建预测模型，从而实现对未知数据的分类与预测，具有计算负担小、诊断结果可解释性好等优点，但其对重要特征的提取和选择则需要人工操作。相较之下，深度学习（Deep Learning, DL）
+可以模型生物神经元工作，支持自动化特征提取和选择，常见的卷积神经网络（Convolutional Neural Networks, CNN）［8］、长短期记忆神经网络（Long Short Term Memory, LSTM）［9］、人工神经网络（Artificial Neural Networks, ANN）［10］、深度神经网络（Deep Neural Networks, DNN）［11］等在语音特征识别、面部表情和情感文本分析等领域得到应用。
+1.1　心理量表　心理量表作为评估青少年抑郁症状的重要测评工具，如流调中心用抑郁量表（Center for Epidemiological Studies Depression Scale，CES-D）［12］、患者健康问卷（Patient Health Questionnaire-9，PHQ-9）［13］、儿童抑郁问卷（Children’s Depression Inventory，CDI）［14］、贝克抑郁问卷（Beck Depression Inventory-Ⅱ，BDI-Ⅱ）［15］等用于评估青少年抑郁的量表在国内外研究中得到广泛应用，并显示出良好的信效度。然而，传统方法主要依赖单一量表或简单的统计模型，难以全面捕捉影响抑郁症状的复杂因素和多维特征。近年来，研究者开始探索多量表融合预测模型的方法，如侯佳璐等［16］通过融合抑郁自评量表、家庭功能评定量表和儿童期虐待问卷等，筛选出多维危险因素作为预测因子纳入logistic回归风险预测模型，AUC为0.972，正确率达到86.55%。罗静伊等［17］基于社会支持评定量表、家庭功能量表等构建的青少年抑郁症患者自杀风险预测模型，AUC为0.922，模型拟合度良好。虽然logistic回归在处理简单线性关系和低维数据时表现出色，但是也限制了其在处理非线性关系和复杂数据的能力，导致模型拟合有限。相较之下，机器学习能够通过自动选择特征来识别大型数据集中的潜在影响因素，有效解决多重共线性问题，并提供更客观可靠以及可重复的预测模型［18］。
+Liu X等［19］通过结合童年期和青少年特征构建机器学习模型，形成的测试集在识别青少年抑郁症状方面表现出优于人口统计学和组合模型的性能，AUC为0.835～0.879。成也等［20］针对量表数据特征冗余、特征子集难以确定等问题，构建深度神经网络抑郁分类模型，对特征进行组合分类，更精准揭示心理测评量表数据和抑郁症状之间的复杂关系，模型准确度高。因此，在使用心理量表预测模型处理复杂数据和高维特征时，机器学习或深度学习算法可能是更优的选择。
+1.2　行为信号　语音［21］、面部表情［22］、步态［23］、文本语义［24］等行为信号具有廉价易采集、无创性、更易捕捉青少年在自然状态下的真实表现和情感反应等优点，且相较于脑电、脑影像及组学数据等生理信号，基于行为信号的识别系统更易开发和推广，适用于大规模人群的筛查。近年来，基于行为信号的青少年抑郁研究已被众多国内外学者关注。
+1.2.1　语音信号　抑郁患者的语音声学特征通常具有音调低沉、语速缓慢、语调单一和停顿时间较长等特点［25-26］。Low等［27］较早基于小样本青少年抑郁患者数据集，探索基频（F0）、能量（energy）、频谱（spectrum）、梅尔频率倒谱系数（Mel-Frequency Cepstral Coefficients，MFCCs）等声学特征在青少年抑郁风险识别中的价值，并通过构建高斯混合识别模型，发现性别相关模型性能显著优于性别无关模型。Ooi等［28］进一步在青少年抑郁患者中提取韵律（prosodic）、声门（glottal）、Teager能量算子（TEO）和光谱（spectrum）等声学特征，并在不同特征子空间上训练GMM分类器集，将分类准确性提高至73%，但由于样本量过小使模型的泛化能力受限。随着技术的发展，受限于语音特征的高维性以及特征提取和选择的复杂性，深度学习方法逐渐被引入并展现出优势。Muzammel等［29］基于音素单元的卷积神经网络架构提取高维声学特征，解决了传统语音信号参数量大、难训练的问题。此外，研究人员也开始关注语音信号的时空和空间信息，以提取更具代表性语音特征。Han等［30］提出了空间-时间特征网络（STFN）提取音频特征，并采取分层对比预测编码（HCPC）损失机制来捕获语音的长期时间依赖性，提高了抑郁症识别的准确性。现有研究仍多聚焦成人，面向青少年的系统性研究相对较少，且易受变声期影响，其语音声学特征具有更强的动态性和不稳定性，需要考虑增强模型在发育阶段的适应性。
+1.2.2　面部表情　抑郁患者内心常持续处于沮丧、无望、绝望等低落情绪中，通常会通过特征性的消极面部表情(如皱眉、嘴角下垂、眼睛无神、笑容变少、头部低垂等)来外现［31-32］。早期的研究主要聚焦于提取静态面部图像中的低级特征，由于面部表情兼具时空特征，研究者逐渐开始关注人脸局部区域、面部微表情等时空特征和面部动作单元［33］。Zhou等［34］采用卷积神经网络识别面部不同区域的高维特征，发现眼睛、嘴巴和眉毛是抑郁症表象中的面部关键区域。Xu等［35］基于11 427名中国青少年的面部视频数据集，发现眼部运动特征是识别抑郁状态的敏感指标，且传统机器学习模型在大数据集上优于深度学习模型。张蓉等［36］选取40名不同抑郁程度的青少年完成情绪面孔的眼动追踪任务，也发现与低抑郁组相比，高抑郁组的青少年对悲伤表情的注视时间更长。Melo等［37］采用3D卷积神经网络（C3D）对全脸区域和眼部区域同时提取时空特征，提高了从面部表情检测抑郁的准确性。虽然既往研究考虑了面部表情的时空特征和动态变化，但是仅针对某个时间点的研究难以精确评估抑郁状态的变化，且中国文化中“情绪抑制”通常被视为成熟内敛，导致抑郁青少年面部线索更隐蔽。因此，在以面部表情为特征训练模型时需要进一步考虑时空特征和文化异质性。
+1.2.3　步态　人类行走时所表现的姿态为步态，步态信号具备远距离采集、无交互、使用场景广泛、个体不易伪装等优点［38］。既往研究结果表明，抑郁个体更易出现行走速度缓慢、摆臂幅度减少、头部下垂、背部脊柱后凸等惰性姿势［39-41］。目前，基于步态分析的抑郁人群识别正处于前沿性探索阶段，研究进展主要体现在步态检测方式和预测模型上的改进。早期如Michalak的实验研究中，需架设9台摄像机并在被测者身上安装41个标记物，检测方式烦琐且对被测者干扰性大。近年来，Kinect动作捕捉摄像机因其非接触、无干扰、成本低廉且易于布置的优点，在步态抑郁研究领域中被大量使用。然后现有研究大多聚焦成人，Wang等［23］使用Kinect深度传感器，提出检测抑郁症的步态评估框架，实现实时自动的非接触式抑郁症检测，取得了93.75%的分类准确率。许世豪［42］设计了基于多台Kinect摄像机的“无扰式”步态信息采集系统，对抑郁人群分类及运动参数对比分析，发现与前人一致的关键特征，如较小步行速度、较小平均肘关节角度等，且构建的LSTM模型AUC值为0.93。虽然研究者从步态的不同运动区域对2类人群的差异进行了探索性研究并取得了阶段性成果，但是针对青少年抑郁与步态的研究数量和样本量通常较少，且抑郁青少年的步态更具发育异质性，因此结论不如成人领域那么一致。
+1.2.4　文本语义　抑郁个体语言文本的量化信息可以反映抑郁状态，抑郁患者会高频使用第一人称代词、负面及极端词汇等［43］。Hards等［44］通过语言分析工具对比了549名青少年的自我描述文本，发现抑郁组会产生更多负面自我评价和更少的积极情绪单词。目前，文本情感分类的方法主要有基于情感词典、传统机器学习和深度学习。虽然情感词典能很好地反映情感倾向，解释性也较强，但是面临越来越复杂的网络词汇和文本语料，词典难以进行高质量文本情感分类。陈妍等［45］基于社交媒体收集用户帖子的文本和情感信息，对原始文本进行情感状态短语提取，结合抑郁症高频词库，融合注意力机制捕捉文本情感语义，提升模型对抑郁倾向的敏感度。随着机器学习和深度学习应用于自然语言处理领域，解决了复杂文本的语义特征提取和选择问题。Uddin等［46］使用挪威公共在线信息渠道搜集青少年的文本数据集，使用基于长短期记忆（LSTM）的循环神经网络（RNN）来识别描述自我感知的抑郁症状文本，发现深度学习的方法优于传统词频法。目前情感词典和语言查询库大多是外文数据库，由于汉语语言的复杂性，刘豪等［47］构建了一种基于情感词典和字词特征融合的中文抑郁症文本分类的BERT-W模型，精确率达到了97.59%,有助于处理基于汉语言复杂语料的青少年抑郁分类研究。
+1.3　多模态融合模型　多模态融合特征预测模型可以融合不同模态的互补性和差异性，提高抑郁症识别及预测性能，适应更广泛的应用场景。目前，多模态数据融合的方式主要分为特征融合、决策融合和混合融合3种，混合融合是将特征融合和决策融合相结合的方式，可以同时利用特征层的互补信息和决策层的独立信息。Zhang等［48］根据128名青少年的访谈录音数据，构建了基于语音和文本特征融合的多模态抑郁分类模型，结果表明多模态融合显著优于仅依赖文本或音频的单模态模型，AUC提升了6～8个百分点，并验证了音频和文本信息在青少年抑郁识别中的互补性。Muszynski等［49］为评估精神障碍高风险青少年的抑郁严重程度，构建基于线性判别分析、K-最近邻、决策树等机器学习方法的语音和面部表情构建分类器，采取特征融合和决策融合结合的方式，结果发现2种融合方式均提高了抑郁分类的准确性，而决策融合要优于特征融合。刘峻杉［50］将音频和文本的局部特征通过长短时记忆网络捕捉时序间的动态变化，并构建青少年抑郁症诊断模型，发现多模态的诊断模型性能要优于多数单一模态或传统模型。尽管在3种模态融合方式之间的准确性仍存在一些争议，但多模态融合模型相较于单模态抑郁预测在性能上呈现的明显优势是普遍一致的。因此，多模态融合已成为研究趋势。目前，研究大多利用视频、音频及文本材料提取语音、面部表情和语义等富含情感信息的行为信号，并构建基于人工智能算法的多模态抑郁预测模型，而基于脑电、脑影像等生理信号的多模态模型往往因患者样本量小和不易大规模推广呈现明显局限性。
+2　人工智能驱动的青少年抑郁识别和干预应用
+在精神卫生资源长期短缺、传统筛查依赖人工访谈与纸质量表的背景下，易于操作的应用程序和平台可以方便个体、学校或基层卫生部门通过简单的数据输入提前知晓疾病风险，做好疾病预防工作， 降低医疗成本，辅助医生进行抑郁症诊断和定向选择个性化治疗方案。人工智能驱动的青少年抑郁筛查和干预提供了研究新思路，相关研究已进一步将训练完成的预测模型轻量化部署至系统或平台中，形成“采集—分析—识别”一体化的自动化抑郁辅助识别。例如，杨代利［4］基于多模态技术，集成了基于语音、运动行为、生理等感知传感器的可穿戴手环，并开发了可穿戴抑郁症评估管理系统，对真实场景青少年和成人数据集进行了实验验证，结果显示该系统显著优于传统PHQ-9量表法，为人工智能算法驱动的精准化、动态化抑郁筛查与干预提供了可行范式。吴伟等［51］基于深度学习，开发了基于H5网页、微信小程序和Android App三端同步的多平台语音交互的抑郁症监测系统，78名中学生使用该系统后，该系统预测准确率达到82.6%，并在2周重测中保持稳定。虽然已有研究面向青少年抑郁开发了自动化预测应用，但现在大多研究仍停留于模型建立的理论基础阶段，在应用层面仍存在样本量小、面向家长和学校可访问的应用程序较少、实践率低等不足［52］，且大多研究缺乏在大规模场景（如学校、社区等场景）中的广泛应用和验证。
+同时，人工智能技术，人机交互、虚拟现实、游戏体验互动、在线评估等前沿的人工智能技术手段打破了传统干预模式的时空限制，使远程监测和自动化干预成为可能，提高了青少年心理健康服务的可及性和公平性。其中，计算机认知行为疗法（Computerized Cognitive Behavioral Therapy，CCBT）是通过数字化交互界面电脑或App交互界面自动化交付认知行为治疗基本原则和方法的干预方式，具备人机交互、可操作性强以及高度结构化的多媒体互动方式等优势，能够实现远程干预并监测青少年自我干预进展和情绪症状变化［53］。研究表明，认知行为疗法是患有轻中度抑郁症的青少年的首选治疗方案［54］，如国外较为成熟的青少年抑郁症CCBT程序（如新西兰的SPARX项目）将认知行为疗法与游戏体验相结合，为农村和偏远社区心理健康资源不足的青少年提供心理健康服务，其长期随访结果在澳大利亚、新西兰等地已证实对轻中度抑郁青少年有效［55］。同时，国外许多青少年心理服务平台，如美国的Crisis Text Line、加拿大的儿童援助热线（Kids Help Phone）、英国的Kooth以及澳大利亚Reachout等依托人工智能、自动化和大数据分析技术为青少年提供专业化、匿名化、无批判性的心理健康服务，其在风险识别精准度、隐私安全保障、互动形式多样等角度为我国数字化赋能青少年服务提供了多方面的国际经验和启示［56］。随着人工智能的应用发展，基于自然语言处理技术的人工智能聊天机器人（Chatbot）成为研究热点，在提供CCBT等心理干预措施方面具有明显的优势，青少年通过匿名登录的形式与非人类的“心理咨询师”交谈，不仅能降低干预门槛和成本，而且能增强隐私保护和减少污名化和病耻感［57］。
+3　讨论
+综上所述，人工智能技术融合青少年多模态数据特征应用于心理健康领域具有巨大潜力。然而，现有证据多来自小样本、成人或临床研究，缺乏基于大样本青少年的抑郁早期识别和干预研究，尤其是面向学校、家庭和社区的大规模、长周期的人工智能研究仍显不足。因此，未来研究应考虑加强青少年抑郁数据集的构建，推动领域内研究向多模态、智能化、深入化的趋势发展。在干预层面，研究也需重点关注面向家长和学校的工具开发、扩大样本量和验证范围，结合多维度数据将研究成果转化为易于理解和使用的工具如监测预警系统、风险评估报告、心理服务平台等，加强动态预测和干预在真实场景中的有效落地。同时，在技术应用过程中应高度关注数据安全和隐私泄露隐患、伦理问题及相关法律法规不完善等现实挑战，且算法偏差导致的误判则可能影响预测决断的公平性和准确性，甚至忽视青少年自主意愿。因此，亟须加强技术研发和算法优化，明确伦理边界和责任界定，以实现精准、可及、公平、安全的青少年抑郁早期筛查和干预。 
+利益冲突声明　作者均声明无任何利益冲突
+作者贡献声明　朱文迪负责论文撰写；汤佳雯负责文献整理；王欣、张锡彦、杨婕负责审阅
+4　参考文献
+［1］	汤雅诗, 姚彦岐. 国内外关于青少年抑郁症影响因素及其干预方法的研究综述 ［J］. 国际心理学进展, 2024, 6(1): 13-22.
+［2］	Johnson D, Dupuis G, Pichei J, et al. Adult mental health outcomes of adolescent depression: A systematic review ［J］. Depression and Anxiety, 2018, 35(8): 700-716.
+［3］	苏如峰, 钟晓珂, 高晓妍. 人工智能在儿童青少年焦虑和抑郁中应用的Scoping综述 ［J］.中国康复理论与实践, 2024, 30(5): 513-519.
+［4］	杨代利. 多感知可穿戴图表征的抑郁症评估关键技术研究 ［D］. 成都: 电子科技大学, 2024.
+［5］	Choi RY, Coyner AS, Kalpathy CJ, et al. Introduction to machine learning, neural networks, and deep learning ［J］. Transl Vis Sci Technol, 2020, 9(2): 14.
+［6］	Cristianini N, Shawe-Taylor J. An introduction to support vector machines and other kernel-based learning methods ［M］. United Kingdom: Cambridge University Press, 2000: 165-172.
+［7］	Hu LY, Huang MW, Ke SW, et al. The distance function effect on k-nearest neighbor classification for medical datasets ［J］. Springer Plus, 2016, 5(1): 1304.
+［8］	Sharma N, Jain V, Mishra A. An analysis of convolutional neural networks for Image classification ［J］. Procedia Comput Sci, 2018(132): 377-384
+［9］	Velu S, Muthuswamy P. Multi level learning based hierarchical convolutional neural network-long short-term memory model for depression intensity prediction ［J］. Int J Intell Syst, 2024, 17(4): 1122.
+［10］	Jin QH, Liu Q, Lee JW, et al. Evolution of artificial neural network architecture: Prediction of depression after mania ［J］. Methods Infotm Med, 1998, 37(3): 220-225.
+［11］	Acharya UR, Shu OH, Hagiwara Y, et al. Automated EEG-based screening of depression using deep convolutional neural network ［J］. Comput Methods Programs Biomed, 2018(161): 103-113.
+［12］	Liu SX, Fang Y. Su ZY, et al. Factor structure and measurement invariance of the 8-item CES-D: A national longitudinal sample of Chinese adolescents ［J］. BMC Psychiatry, 2023, 23(1): 1-12.
+［13］	Leung YP, Mak YW, Leung SF, et al. Measurement invariances of the PHQ-9 across gender and age groups in Chinese adolescents ［J］. Asia Pac Psychiatry, 2020, 12(3): e12381.
+［14］	田伊瑶, 洪素, 黄凯欣, 等. 儿童抑郁量表中文版在重庆市6～13岁小学生中的应用效果 ［J］. 陆军军医大学学报, 2023, 45(3): 272-276.
+［15］	Ferreira-maia AP, Gorgenstin C, Wang YP. Comprehensive investigation of factor structure and gender equivalence of the Beck Depression Inventory-Ⅱ among nonclinical adolescents ［J］. Eur Child Adolesc Psychiatry, 2025, 34(1): 195-204.
+［16］	侯佳璐, 康凤英, 赵娟, 等. 青少年抑郁症风险预测模型的构建及验证 ［J］.护理研究, 2022, 36(9): 1529-1536.
+［17］	罗静伊, 洪刚, 任小群. 基于社会心理风险因素构建预测青少年抑郁症病人自杀的风险预测模型 ［J］.全科护理, 2024, 22(23): 4366-4370.
+［18］	Lee Y, Ragguett RM, Mansur RB, et al. Applications of machine learning algorithms to predict therapeutic outcomes in depression: A meta-analysis and systematic review ［J］. J Affect Disord, 2018(241): 519-532.
+［19］	Liu X, Cang R, Zhang Z, et al. Identification of depressive symptoms in adolescents using machine learning combining childhood and adolescence features ［J］. BMC Public Health, 2025, 25(1): 264.
+［20］	成也, 杨镇恺, 姚力. 基于量表大数据的深度神经网络抑郁分类模型 ［J］. 北京师范大学学报: 自然科学版, 2021, 57(6): 868-874.
+［21］	Nicholas C, Stefan S, Jarek K, et al. A review of depression and suicide risk assessment using speech analysis - ScienceDirect ［J］. Speech Communication, 2015, 71(C): 10-49.
+［22］	Pampouchidou A, Simos PG, Marias K. Automatic assessment of depression based on visual cues: A systematic review ［J］. IEEE Trans Affect Comput, 2019, 10(4): 445-470.
+［23］	Wang T, Li C, Wu C, et al. A gait assessment framework for depression detection using kinect sensors ［J］. IEEE Sens J, 2020(99): 1.
+［24］	徐东东, 蔡肖红, 刘静, 等. 社交媒体文本数据的抑郁症检测研究综述 ［J］. 计算机工程与应用, 2023, 59(4): 54-63.
+［25］	Alpert M, Pouget ER, Silva RR. Reflections of depression in acoustic measures of the patient’s speech ［J］. J Affect Disorder, 2001, 66(1): 59-69.
+［26］	Nincholas C, Vidhyasaharan S, Julie E, et al. Analysis of acoustic space variability in speech affected by depression ［J］. Speech Communication, 2015(75): 27-49.
+［27］	Low LSA, Maddage MC, Lech M, et al. Detection of clinical depression in adolescents’ speech during family interactions ［J］. IEEE Trans Biomed Eng, 2011, 58(3): 574-586.
+［28］	Ooi KE, Lech M, Allen NB. Multichannel weighted speech classification system for prediction of major depression in adolescents ［J］. IEEE Trans Biomed Eng, 2013, 60(2): 497-506.
+［29］	Muzammel M, Salam H, Hoffmann Y, et al. AudVowelConsNet: A phoneme-level based deep CNN architecture for clinical depression diagnosis ［J］. Mach Learn Appl, 2020(2): 100005.
+［30］	Han Z, Shang Y, Shao Z, et al. Spatial-temporal feature network for speech-based depression recognition ［J］. IEEE Trans Cogn and Dev Sys, 2024, 16(1): 308-318.
+［31］	季建林, 张虹复. 抑郁症躯体症状及其相关因素分析 ［J］.中国心理卫生杂志, 2002, 16(9): 605-608.
+［32］	Trivedi MH. Major depressive disorder: Remission of associated symptoms ［J］. T J Clin Psychiatry, 2006, 67 (Suppl 6): 27-32.
+［33］	蓝杰章. 基于面部表情的抑郁症识别和诊断研究 ［J］.社会科学前沿, 2024, 13(4): 257-264.
+［34］	Zhou X, Jin K, Shang Y, et al. Visually interpretable representation learning for depression recognition from facial images ［J］. IEEE Trans Affect Comput, 2020, 11(3): 542-552.
+［35］	Xu X, Zhang X, Zhang Y. Faces of the mind: Unveiling mental health states through facial expressions in 11 427 adolescents ［EB/OL］. （2025-06-15）［2025-06-16］. https://arxiv.org/abs/2405.20072.
+［36］	张蓉, 苟增强. 青少年负性情绪面孔注意偏向眼动研究 ［J］. 沧州师范学院学报, 2022, 38(1): 99-102
+［37］	Melo WCD, Granger E, Hadid A. Combining global and local convolutional 3D networks for detecting depression from facial expressions ［C］.14th IEEE International Conference on Automatic Face and Gesture Recognition. IEEE, 2019.
+［38］	于跃.基于步态时空关系的抑郁识别研究 ［D］ . 兰州: 兰州大学, 2022.
+［39］	Lemke MR, Wendorff T, Mieth B, et al. Spatiotemporal gait patterns during over ground locomotion in major depression compared with healthy controls ［J］. J Psychiatr Res, 2000, 34(4-5): 277-283.
+［40］	Michalak J, Troje NF, Fischer J, et al. Embodiment of sadness and depression-gait patterns associated with dysphoric mood ［J］. Psychosom Med, 2009, 71(5): 580-587.
+［41］	Canales JZ, Cordás TA, Fiquer JT, et al. Posture and body image in individuals with major depressive disorder: A controlled study ［J］. Braz J Psychiatry, 2010, 32(4): 375-380.
+［42］	许世豪. 基于智能步态分析的抑郁人群识别 ［D］. 兰州: 兰州大学, 2019.
+［43］	王柳生, 张海燕, 胡蕊. 不同类型抑郁个体话语文本的量化分析 ［J］.外语教学, 2025, 46(2): 17-23.
+［44］	Hards E, Orchard F, Reynolds S. “I am tired, sad and kind”: Self-evaluation and symptoms of depression in adolescents ［J］. Child Adolesc Psychiatry Ment Health, 2023, 17(1): 126.
+［45］	陈妍, 罗雪琴, 梁伟. 基于情感信息融合注意力机制的抑郁症识别 ［J］. 智能科学与技术学报, 2022, 4(4): 600-609.
+［46］	Uddin MZ, Dysthe KK, Folstad A, et al. Deep learning for prediction of depressive symptoms in a large textual dataset ［J］. Neural Comput Appl, 2022, 34(1): 721-744.
+［47］	刘豪, 卓广平, 乔俊福, 等. 基于领域情感词典与字词特征融合的中文抑郁症文本分类方法 ［J］. 中北大学学报: 自然科学版, 2022, 43(6): 522-529.
+［48］	Zhang L, Fan Y, Jiang J, et al. Adolescent depression detection model based on multimodal data of interview audio and text ［J］. Int J Neural Syst, 2022, 32(11): 2250045.
+［49］	Muszynski M, Zelazny J, Girard JM, et al. Depression severity assessment for adolescents at high risk of mental disorders ［J］. Proc ACM Int Conf Multimodal Interact, 2020: 70-78.
+［50］	刘峻杉. 基于多模态数据的青少年抑郁症诊断模型关键技术研究 ［D］.成都: 四川大学, 2021.
+［51］	吴伟, 王琦翔, 马龙华. 基于深度学习进行多平台语音交互的抑郁症监测系统 ［J］. 浙江工商职业技术学院学报, 2023, 22(3): 45-50.
+［52］	Dong J, Wei W, Ke WU, et al. The application of machine learning in depression ［J］. Advances in Psychological Science, 2020, 28(2): 266-274.
+［53］	成荫, 张燕红, 朱姝芹, 等. 计算机认知行为疗法降低青少年抑郁发生的Meta分析 ［J］. 护理学报, 2021, 28(17): 46-52.
+［54］	Gonzalez BD, Jacobsen PB. Depression: Management of depression in primary and secondary care ［J］. Psycho-Oncology, 2010, 19(10): 1092-1099.
+［55］	Khan K, Hall CL, Babbage C, et al. Precision computerised cognitive behavioural therapy (cCBT) for adolescents with depression: A pilot and feasibility randomised controlled trial protocol for SPARX-UK ［J］. Pilot Feasibility Stud, 2024, 10(1): 53.
+［56］	杨娟, 朱菲菲. 数字赋能青少年心理服务的国际经验及启示 ［J］. 中国学校卫生, 2025, 46(5): 614-618.
+［57］	杨博文, 汪龙玉, 刘西芳. 聊天机器人在青少年抑郁障碍治疗中的应用研究进展 ［J］.循证护理, 2025, 11(9): 1739-1743.
+［编辑］　王忆军

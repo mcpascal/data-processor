@@ -1,75 +1,22 @@
 """Split the combined FBD journal file into individual article files.
 
-Each article is separated by a line that contains only hyphens. This script
-parses the source file, splits it on those separator lines, trims blank lines
-around each article, and writes the results to an output directory.
+使用可配置的拆分规则。默认使用 split_config.json 配置文件。
 """
 
 from __future__ import annotations
 
 import argparse
 from pathlib import Path
-from typing import List
+from typing import List, Optional
 
-
-def is_separator(line: str) -> bool:
-    """Return True if the line is a separator (only hyphens, ignoring spaces)."""
-    stripped = line.strip()
-    return bool(stripped) and all(char == "-" for char in stripped)
-
-
-def trim_blank_edges(lines: List[str]) -> List[str]:
-    """Remove leading and trailing blank lines from a list of lines."""
-    start = 0
-    end = len(lines)
-
-    while start < end and not lines[start].strip():
-        start += 1
-    while end > start and not lines[end - 1].strip():
-        end -= 1
-
-    return lines[start:end]
-
-
-def split_articles(text: str) -> List[str]:
-    """Split the full text into articles using separator lines."""
-    articles: List[str] = []
-    current: List[str] = []
-
-    for line in text.splitlines():
-        if is_separator(line):
-            if current:
-                trimmed = trim_blank_edges(current)
-                if trimmed:
-                    articles.append("\n".join(trimmed))
-                current = []
-            # Skip adding separator to articles.
-            continue
-
-        current.append(line)
-
-    if current:
-        trimmed = trim_blank_edges(current)
-        if trimmed:
-            articles.append("\n".join(trimmed))
-
-    return articles
-
-
-def save_articles(articles: List[str], output_dir: Path) -> None:
-    """Write each article into a numbered text file in the output directory."""
-    output_dir.mkdir(parents=True, exist_ok=True)
-
-    for idx, article in enumerate(articles, start=1):
-        filename = output_dir / f"article_{idx:03d}.txt"
-        filename.write_text(article + "\n", encoding="utf-8")
+from article_splitter import ArticleSplitter, split_articles, save_articles
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
         description=(
             "Split a combined FBD journal file into individual article files "
-            "using hyphen-only lines as separators."
+            "using configurable separator rules (default: split_config.json)."
         )
     )
     parser.add_argument(
@@ -82,6 +29,11 @@ def main() -> None:
         default="out/articles",
         help="Directory to save split articles (default: out/articles).",
     )
+    parser.add_argument(
+        "--config",
+        default=None,
+        help="Path to split configuration file (default: src/split_config.json).",
+    )
 
     args = parser.parse_args()
 
@@ -89,10 +41,11 @@ def main() -> None:
     if not source_path.is_file():
         raise FileNotFoundError(f"Input file not found: {source_path}")
 
+    config_path = Path(args.config) if args.config else None
     text = source_path.read_text(encoding="utf-8")
-    articles = split_articles(text)
+    articles = split_articles(text, config_path)
 
-    save_articles(articles, Path(args.output))
+    save_articles(articles, Path(args.output), config_path)
 
     print(f"Saved {len(articles)} articles to {args.output}")
 

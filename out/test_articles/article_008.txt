@@ -1,0 +1,78 @@
+P839
+· 精神心理与神经发育障碍 ·
+文章编号：1001 - 7062（2025）11 - 0839 - 07    DOI：10.20161/j.cnki.32-1199/R.20250191
+雨中人绘画测验在中专毕业生情绪状态
+与应对方式评估中的应用
+温天杨，万玉美，陈珍利，孙雯
+山东省精神卫生中心（山东大学附属精神卫生中心），山东  济南  250014
+[摘要]　目的　探索雨中人绘画测验在中专毕业生情绪状态与应对方式评估中的应用情况，为青少年心理筛查和治疗提供参考。方法　对济南市某职业中等专业学校三年级的450名毕业生进行儿童抑郁量表（CDI）、儿童焦虑性情绪障碍筛查表（SCARED）、简易应对方式问卷（SCSQ）调查和雨中人绘画测验，通过CDI分为抑郁阳性组和阴性组，通过SCARED分为焦虑阳性组和阴性组，比较2组间整体性、雨、人和防护物4个维度50项雨中人绘画特征的差异，并进行logistic回归分析。通过SCSQ分为积极应对倾向组和消极应对倾向组，分析应对倾向与雨中人绘画特征的相关性并建立logistic回归模型。结果　抑郁阳性组有28项绘画特征出现频率显著高于阴性组，8项显著低于阴性组；logistic回归分析结果显示：13项绘画特征正向预测抑郁倾向，2项负向预测抑郁倾向。焦虑阳性组有27项绘画特征出现频率显著高于阴性组，6项显著低于阴性组；logistic回归分析结果显示：9项绘画特征均正向预测焦虑倾向。31项绘画特征与应对倾向相关，6项与积极应对倾向呈显著正相关，25项与消极应对倾向呈显著正相关；logistic回归分析结果显示：不考虑情绪状态对应对倾向的影响时，仅防护物维度3项绘画特征进入方程，2项正向预测消极应对倾向，1项正向预测积极应对倾向，McFadden’s伪R2=0.232；考虑情绪状态对应对倾向的影响时，McFadden’s伪R2增大，模型解释水平更高，更多维度绘画特征进入方程。结论　部分雨中人绘画特征能有效预测中专毕业生的情绪状态和应对倾向，应用雨中人绘画测验预测应对方式时需考虑情绪状态的影响，使评估更全面。
+[关键词]　中专毕业生；情绪状态；应对方式；雨中人绘画测验
+[中图分类号]　R 179          [文献标志码]　A
+Application of Draw-a-Person-in-the-Rain test in assessing emotional state and coping styles among technical secondary school graduates　WEN Tianyang, WAN Yumei, CHEN Zhenli, SUN Wen. Shandong Mental Health Center, Shandong University, Ji’nan 250014, Shandong, China
+［Abstract］　 Objective　To explore the application of the Draw-a-Person-in-the-Rain test in assessing the emotional state and coping styles among technical secondary school graduates, and provide a reference for psychological screening and treatment in adolescents. Methods A total of 450 third-grade graduates from a technical secondary school in Ji’nan were surveyed with the Children’s Depression Inventory (CDI), the Screen for Child Anxiety Related Emotional Disorders (SCARED), and the Simplified Coping Style Questionnaire (SCSQ), along with the Draw-a-Person-in-the-Rain test. According to CDI, graduates were divided into depression positive and negative groups. According to SCARED, graduates were divided into anxiety positive and negative groups. The difference of 50 Draw-a-Person-in-the-Rain test characteristics in four dimensions of integrity, rain, person and protective objects were compared between the two groups, and Logistic regression analysis was carried out. SCSQ was divided into positive coping tendency and negative coping tendency, and the correlations between coping tendency and characteristics of Draw-a-Person-in-the-Rain test were analyzed to establish a Logistic regression model. Results　The depression positive group exhibited significantly higher frequencies in 28 drawing characteristics compared to the depression negative group, and 8 characteristics showed significantly lower frequencies. Logistic regression analysis indicated that 13 drawing characteristics positively predicted depressive tendency, while 2 negatively predicted. The anxiety positive group had 27 drawing characteristics that occurred significantly more frequently than in the anxiety negative group, 6 characteristics showed significantly lower frequencies. Logistic regression analysis indicated that all 9 drawing characteristics positively predicted anxiety tendency. A total of 31 drawing characteristics were related to coping tendency, with 6 significantly positively correlated with positive coping tendency and 25 significantly positively correlated with negative coping tendency. Logistic regression analysis indicated that, when the effect of emotional state on coping tendency was not considered, only 3 drawing characteristics from the protective object dimension entered the equation, with 2 positively predicting negative coping tendency and 1 positively predicting positive coping tendency, with the McFadden’s pseudo (R2=0.232). When considering the effect of emotional state on coping tendency, the McFadden’s pseudo R2 increased, indicating a higher level of model explanation, and more dimensional drawing characteristics entered the equation. Conclusions　Some of characteristics of the Draw-a-Person-in-the-Rain test can effectively predict the emotional state and coping tendency of technical secondary graduates. When applying the Draw-a-Person-in-the-Rain test to predict the coping styles, it is necessary to consider the impact of emotional state to achieve a more comprehensive assessment.
+［Keywords］　Technical secondary school graduates; Emotional state; Coping style; Draw-a-Person-in-the-Rain test
+［基金项目］　济宁医学院教师科研扶持基金项目（JYFC2019FJS002）；山东省医药卫生科技项目（保健项目）（2023BJ000024）
+［作者简介］　温天杨（1986—），女，山东招远人，主治医师，硕士研究生学历，主要从事精神卫生与心理治疗工作。
+［通信作者］　孙雯，E-mail：13553179653@163.com
+［收稿日期］　2025-04-30
+中专毕业生正处于从校园向社会过渡的重要阶段，情绪状态容易受身心发育、学业、社交、就业等方面压力的影响，近年来青少年情绪障碍的发病率呈上升趋势［1］，1项针对全球25.16亿5～24岁儿童和青少年的调查研究［1］显示：共计2.93亿儿童青少年至少患有一种精神障碍，其中15～19岁年龄段患病率最高（13.96%），焦虑和抑郁障碍的患病率分别为3.35%和2.69%。中国儿童青少年精神障碍患病率的流调报告显示［2］：6～16岁在校学生中，儿童青少年精神障碍总患病率为17.5%，抑郁障碍占3.2%，焦虑障碍占4.7%。应对方式是个体在处理压力事件时所采用的相对稳定的认知和行为模式［3］，对情绪状态有重要影响。既往研究显示［3-5］：良好的情绪状态有助于个体采取积极的应对措施，消极应对方式又与抑郁焦虑等负性情绪显著相关。因此，同时评估情绪状态与应对方式，对全面了解中专毕业生的心理特点、制订针对性干预措施具有重要意义。
+雨中人绘画测验最早由Verinis等［6］提出，主要用来测试个体在外界压力情境下的情绪状态以及压力应对方式，有良好的可信度［7］，其适用于不同文化背景和年龄层的个体，不依赖于语言能力，能有效消解受测者的防御心理，提供个体认知、情感和行为等维度的信息，使评估更为全面，是问卷测验的有效补充［8-9］。雨中人绘画测验给出了明确的外界压力（下雨）情境，更能客观真实地反映个体现实生活中的情绪状态和应对方式［6］。近年来，雨中人绘画测验研究多集中于对压力的感知和应对的评估［10-13］，本研究兼顾对情绪状态和压力应对2个方面的评估，提取中专毕业生雨中人测验的绘画特征，探讨中专毕业生在抑郁和焦虑2种情绪状态和不同应对方式下雨中人测验绘画特征的差异，旨在为该测验在青少年群体心理评估中的推广应用提供理论依据和实践参考。
+1　对象与方法
+1.1　研究对象　2023年10—11月从济南市某职业中等专业学校三年级10个毕业班中共抽取450名学生作为研究对象，剔除信息不完整的数据样本后，保留有效样本409份，样本保留率为90.89%。其中女生216人（52.81%），男生193人（47.19%），年龄范围为15～18岁，平均年龄为16（16，17）岁。本研究获得学生、家长、老师和学校领导的知情同意，并通过山东省精神卫生中心伦理委员会审核批准（2019伦审第R09号）。
+1.2　研究方法
+1.2.1　儿童抑郁量表（Children’s Depression Inventory，
+CDI）　Kovacs编制的CDI量表适用于儿童青少年自我报告抑郁症状，主要评估近2周的抑郁情绪或行为［14］。CDI共27个条目，包括5个维度：负面情绪、人际问题、效率低下、快感缺失和低自尊。采用0～2分计分（分别代表偶尔、经常、总是），总分54分，得分越高代表抑郁程度越严重，≥19分判定为抑郁阳性。该量表在本研究中的Cronbach’s α系数为0.869。
+1.2.2　儿童焦虑性情绪障碍筛查表（The Screen for Child Anxiety Related Emotional Disorders，SCARED）　 由王凯等［15］汉化的中文版SCARED适用于6～18岁儿童青少年焦虑障碍的自评，有良好的信效度。该量表共41个条目，包括5个维度：躯体化/惊恐、广泛性焦虑、分离性焦虑、社交恐怖和学校恐怖。采用0～2分计分（分别代表没有、有时、经常），总分82分，得分越高代表焦虑程度严重，≥23分判定为焦虑阳性。该量表在本研究中的Cronbach’s α系数为0.842。
+1.2.3　简易应对方式问卷（Simplified Coping Style Questionnaire，SCSQ）　该量表［16］共20项，用于评估个体近期在面对压力挫折时所采取的应对方式，分为积极（前12项）和消极（后8项）应对方式2个维度。采用0～3分计分方式（分别代表不采取、偶尔、有时和经常），计算2个维度条目平均分进行比较，整体Cronbach’s α系数为0.741。为避免因平均分相同导致无法判定的情况，参考戴晓阳［17］提出的公式：应对倾向=积极应对标准分-消极应对标准分。标准分通过Z转换计算：Z=（实际得分-样本均分）/
+样本标准差。应对倾向> 0表示受试者倾向于采用积极应对方式，< 0受试者表示倾向于采用消极应对方式。
+1.2.4　雨中人绘画测验（Draw-a-Person-in-the-Rain，DAPR）　采用集体施测与个人提问的方式，为所有受试者提供1张A4白纸、1块橡皮、1支铅笔和1盒12色彩铅，在经过培训的施测者的指导下进行绘画，指导语为：“请将画纸竖着放，想象雨天的情景，画1幅雨中人，除了雨和人，你还可以任意添加和创作，注意人不能画成漫画人或火柴人。先用铅笔作画，再用彩铅涂色，当然也可以不涂色，时间为15 min。”学生绘画完成后，施测者询问雨的大小（包含小雨、中雨和大雨3个选项），对不能立即识别的绘画特征进行确认，以便编码赋分。
+依据雨中人绘画测验解释体系，结合文献资料及临床经验［18-21］，将50项绘画特征分为整体性、雨、人和防护物4个维度进行评价。整体性维度：反映画面整体特征，包括“整体画面下切、整体未涂色、笔触轻、画面凌乱、有地平线、有花草、有动物、有河流”，共8项。雨维度：反映外界压力，包括“雨的大小、雨的形状、整张纸画满雨、雨集中在人身上、雨呈倾斜状、有闪电、有乌云、乌云布满画面上方、有水坑”，共9项。人维度：包括“人未涂色、人大小适中、人偏小、人坐着或躺着、火柴人、背面像、侧身像、有2个人、有多个人、伞遮住人脸、人正面无五官、人头面部涂黑、人四肢涂黑、人躯干涂黑、人眼睛涂黑、人嘴巴呈一字形、人呈微笑状、人嘴角向下、人肩膀呈方形、人无肩膀或肩膀小、人四肢短小、人四肢为单线条、人无腿、人无脚”，共24项。防护物维度：包括“有防护物、防护物数量、防护物有颜色、防护物涂黑、人主动避雨、人是否淋湿、无效避雨”等7项，以及2项防护物绘画特征（“防护物内容和人的避雨方式”），根据画面中出现的防护物具体内容和人避雨的方式进行描述统计。
+编码赋值方式如下：雨大小（1=小雨，2=中雨，3=大雨）；雨的形状（1=以短线条为主，2=以长线条为主，3=以大水滴为主）；人是否淋湿（1=未淋湿，2=部分淋湿，3=完全淋湿）；防护物数量（1=画面中出现1种防护物，2=2种，3=3种，4=4种）。其余绘画特征采用0、1计分，有该项绘画特征则计为“１”，无计为“0”。编码赋值由经过培训且有心理治疗经验的精神医学专业医师根据既定标准完成。
+1.3　统计分析　采用SPSS 25.0软件建立数据库，利用Python 3.12软件进行统计分析。年龄和应对方式平均分采用中位数（第25分位数，第75分位数）［M（P25，P75）］表示，组间比较采用Mann-Whitney U检验。计数资料均采用例数（百分比）表示，其中“雨的大小、雨的形状、人是否淋湿”绘画特征为等级变量。计数资料组间比较：各组理论频数均≥5时，组间比较采用χ2检验；0< 各组理论频数< 5时，组间比较采用似然比检验；各组理论频数中有0时，组间比较采用χ2检验Yates校正。相关性分析采用Spearman相关系数表示。用logistic回归分析分别建立抑郁倾向、焦虑倾向和应对倾向的雨中人绘画评估模型，将性别和年龄纳入模型控制混杂因素的影响，模型拟合优度采用McFadden’s伪R2进行评价和比较。双侧检验，检验水准α=0.05。
+2　结果
+2.1　中专毕业生情绪状态与应对方式调查结果　所测中专毕业生中抑郁症状阳性检出率为33.74%（138/409），焦虑症状阳性检出率为51.34%（210/409），抑郁和焦虑症状均阳性者124人、占比30.32%。总体基本特征、各组年龄及性别比较、应对方式调查结果见表1。
+2.2　防护物内容和人避雨方式结果分析　本研究雨中人绘画测验中画出的防护物共有7种，分别是：伞（289例）、雨衣（49例）、房子或屋檐（45例）、树（25例）、车（14例）、站台（7例）和帽子（2例），人避雨的方式以打伞（281例）为主，其次是穿雨衣（48例）和站在站台下（8例）。65.04%的人会选择1种避雨方式，14.67%的人会采用2种及以上避雨方式，多为无抑郁焦虑倾向且应对倾向为积极应对者，占比40%。
+2.3　抑郁、焦虑阳性组和阴性组雨中人绘画特征出现频率比较　抑郁阳性组共有36项雨中人绘画特征出现频率与阴性组有显著差异，28项显著高于阴性组，8项显著低于阴性组。焦虑阳性组共有33项雨中人绘画特征出现频率与阴性组有显著差异，其中27项显著高于阴性组、6项显著低于阴性组。见表2。
+2.4　抑郁倾向相关的雨中人绘画特征二元logistic回归分析　将36项出现频率组间比较有统计学差异的雨中人绘画特征作为自变量，以抑郁是否为阳性作为因变量，控制年龄和性别变量后，进行二元logistic回归分析。结果显示：13项绘画特征可正向预测抑郁倾向，包括1项整体性维度，2项雨维度，8项人维度，2项防护物维度；2项绘画特征负向预测抑郁倾向，包括整体性维度的“有地平线”和人维度的“人呈微笑状”。见表3。
+2.5　焦虑倾向相关的雨中人绘画特征二元logistic回归分析　将33项出现频率组间比较有统计学差异的雨中人绘画特征作为自变量，以焦虑是否为阳性作为因变量，控制年龄和性别变量后，进行二元logistic回归分析。结果显示：9项绘画特征均正向预测焦虑倾向，包括2项整体性维度，3项雨维度，2项人维度，2项防护物维度。见表4。
+2.6 　应对倾向与雨中人绘画特征相关性分析　共31项雨中人绘画特征与应对倾向相关，其中6项与积极应对倾向呈正相关，25项与消极应对倾向呈正相关。见表5。
+2.7　应对倾向相关的雨中人绘画特征二元logistic回归分析　将31项与应对倾向相关的雨中人绘画特征作为自变量，以是否为消极应对倾向作为因变量，控制年龄和性别变量后，进行二元logistic回归分析。结果显示：仅防护物维度3项绘画特征进入方程，“防护物涂黑”和“人是否淋湿”可正向预测消极应对倾向，“防护物有颜色”对积极应对倾向有预测作用，McFadden’s伪R2=0.232。见表6。考虑情绪状态对应对倾向的影响，以是否为抑郁阳性且应对方式为消极应对倾向作为因变量拟合模型，McFadden’s伪R2=0.687，见表7。以是否为焦虑阳性且应对方式为消极应对倾向作为因变量拟合模型，McFadden’s伪R2=0.444，见表8。在考虑情绪状态的前提下，McFadden’s伪R2更大，模型解释水平更高。
+3　讨论
+本研究将雨中人绘画特征划分为4个维度，清晰地揭示各维度在情绪状态与应对方式评估中的作用。抑郁倾向、焦虑倾向和不考虑情绪状态的应对倾向logistic回归模型中进入方程最多的分别是人维度、雨维度和防护物维度的绘画特征，这有利于研究者在使用雨中人绘画测验进行筛查和评估时初步快速地甄别和定位。本研究结果显示，所有拟合模型中抑郁倾向的预测模型拟合度最高。不考虑情绪状态应对倾向的预测模型拟合度虽然最低，但也达到了同类型研究水平［22-24］。
+本研究结果验证了雨中人绘画测验对青少年抑郁倾向的评估作用，与既往研究结果一致［7］。4个维度均有绘画特征进入模型，维度最多，其中“人呈微笑状”为反向预测，其他维度绘画特征中，“有地平线”为反向预测。有抑郁倾向者常出现情绪低落，心理能量不足，甚至内心空虚苍白，反映在画面中即表现为“人偏小、人未涂色和整体未涂色”，由于对自我不认同、不接纳，甚至自我否定，因此会将人身体局部或大部分涂黑，“侧身像”可能与其防御心理或消极回避有关［21，24-25］。“肩膀呈方形”能反映有抑郁倾向者目前正承受着巨大的压力，同时压力的大小还可以通过“雨集中在人身上和有乌云”来表达，而与压力相对应的是“人四肢为单线条”所呈现的内心的无力感和缺乏行动力［18，21］。当出现抑郁倾向时，作为个人自我投射的人物像往往无法呈微笑状［24］，因此，如果画面中的人是微笑的，多反映出良好的情绪状态。而“地平线”往往与个体内心安全感、现实感和控制力有关［26］，因此情绪状态良好的人画面中多画出地平线，“有地平线”能反向预测抑郁倾向。有抑郁倾向者多采用消极应对方式，从防护物维度来看可能是缺乏可用的资源，也可能是有资源但视而不见，不能有效利用。在雨中人测验中通常表现为不画防护物，或即使画面中有伞、房屋等防护物，也不主动避雨，甚至有的人画出伞而不打伞，仅用手遮挡雨，即无效避雨，因此画面中的人多“部分淋湿或全部淋湿”［10，27］。“防护物涂黑”能让人感受到作画者压抑的情绪和内心的紧张不安，与抑郁和焦虑都可能有关，另外，“防护物涂黑”还可能反映有抑郁倾向者对防护物的不认同，甚至是否定，与将人身体局部涂黑一样，也是不自信和自我否定的象征［21］。
+焦虑倾向与抑郁倾向预测模型中纳入的雨中人绘画特征在防护物维度上完全相同，但在其他维度存在不同之处。雨维度进入方程的绘画特征最多，分别为“雨集中在人身上、雨呈倾斜状和有水坑”，既往研究［11，13］显示：这3项均与压力感知密切相关，说明有焦虑倾向者更容易感受到压力的存在，而“雨呈倾斜状”还说明情境中有风，可能与中专毕业生感受到的压力多是现实世界中真实存在的、即将毕业所面临的学业和就业压力有关。整体维度的“笔触轻和画面凌乱”在许多房树人测验研究中均证实与焦虑情绪有关［21，25］，在雨中人测验中同样适用。进入焦虑倾向预测模型的人维度绘画特征仅2项，“人眼睛涂黑”是焦虑情绪在房树人测验中的典型表现［21，25］，反映了个体内心的紧张不安和烦躁，在雨中人中同样适用，而中专毕业生面对未来各种压力和挑战时，“单线条的四肢”反映了内心的无力和不安定感，以及对自身行动力和执行力的不自信［21］。
+当不考虑情绪状态时，预测应对倾向的绘画特征都属于防护物维度，这与部分既往研究结果一致［12，27］。“防护物”作为应对方式中“资源”的体现，当画面中“防护物有颜色”，说明个体能够找到资源，并认为资源是有效的，能够帮助自己，反之“防护物涂黑”说明个体虽然能发现资源，但对其是否能够帮助自己，即资源是否有效并无信心，故前者能正向预测积极应对倾向，后者能正向预测消极应对倾向。“人是否淋湿”能直接反映防护物的有效度，即应对方式产生的效果，当画中呈现的是“人完全淋湿”时，往往反映个体存在消极应对倾向。但也有研究表明：除防护物维度外其他维度的绘画特征也能预测应对倾向［10，13，22］，结合本研究，这种差异可能与考虑情绪状态有关。本研究中当考虑抑郁和焦虑情绪状态对应对方式的影响时，预测应对倾向的模型会发生变化，模型拟合优度会提高，纳入更多其他维度的绘画特征。而情绪状态本身与压力感知密切相关，因此在使用雨中人绘画测验预测应对方式时考虑个体的情绪状态是有必要的。
+本研究仍存在一定局限性。首先，研究对象为中专毕业生，不能代表所有青少年群体，且样本量相对有限。其次，纳入的绘画特征主要是根据实践经验和既往研究总结而来，统计分析时考虑的混杂因素较少。未来研究应在更大范围的青少年群体中开展，扩大样本规模，纳入更多相关绘画特征及潜在的影响因素，以提升雨中人绘画测验在预测和评估青少年情绪状态及应对方式方面的科学性与适用性。
+本研究通过在中专毕业生群体中开展雨中人绘画测验，验证了其评估情绪状态和应对方式的有效性。与房树人测验相比，雨中人测验提供了更接近现实生活的压力情境，更能反映作画者的情绪状态、面对压力时的资源和调节方式及应对策略。研究结果也证实应对方式与情绪状态密切相关，脱离情绪状态的应对方式评估并不全面，雨中人绘画测验能够有效结合两者，使评估更为全面，具有在心理问题筛查与干预中的推广应用价值。
+利益冲突声明　作者均声明无任何利益冲突
+作者贡献声明　温天杨负责论文撰写；万玉美、陈珍利负责数据收集整理和分析；孙雯负责论文审阅修订
+4　参考文献
+［1］	Kieling C, Buchweitz C, Caye A, et al. Worldwide prevalence and disability from mental disorders across childhood and adolescence: Evidence from the global burden of disease study ［J］. JAMA psychiatry, 2024, 81(4): 347-356.
+［2］	Li FH, Cui YH, Li Y, et al. Prevalence of mental disorders in school children and adolescents in China: Diagnostic data from detailed clinical assessments of 17 524 individuals ［J］. J Child Psychol Psychiatry, 2022, 63(1): 34-46. 
+［3］	Liu HJ, Yang HB. The stressor of teenagers effect mental health: The multiple mediating between coping style and self-efficacy ［J］. Advances in Psychology, 2019, 9(5): 822-830.
+［4］	Green B, Jones K, Lyerla R, et al. Stigma and behavioral health literacy among individuals with proximity to mental health or substance use conditions ［J］. J Ment Health, 2021, 30(4): 481-487. 
+［5］	廖春霞, 张志霞, 谭雨婷, 等.护理专业大学生社会支持在应对方式与负性情绪症状间的中介作用 ［J］. 职业与健康, 2024, 40(7): 1004-1257.
+［6］ Verinis JS，Lichtenberg EF，Henrich L. The Draw-a-Person-in-the-Rain Technique: Its relationship to diagnostic category and other personality indicators ［J］. J Clin Psychol, 1974, 30(3): 407-414.
+［7］	Carney SM．Draw a person in the rain：A comparison of levels of stress and depression among adolescents ［D］. New York: Pace University, 1992．
+［8］	Soll B, Brandelli CA, Vaitses FA , et al. Use of the house-tree-person projective drawings and parental styles inventory in the global psychological evaluation of transgender youth who seek healthcare at the gender identity program ［J］. Frontiers in Psychology, 2019(10): 2488.
+［9］	Gu S, Liu Y, Liang F, et al. Screening depressive disorders with tree-drawing test ［J］. Frontiers in Psychology, 2020(11): 1446.
+［10］	Yue Y, Kyung SK. The effect of group art therapy on the stress coping ability of Chinese international students in South Korea: Using the Person-in-the-Rain Test ［J］.Frontiers in Psychology, 2024(15): 1387847. 
+［11］	Juliet J, Jung H, Yoojin J. The Person-in-the-Rain Drawing as a predictor of conscript soldiers’ unit cohesion ［J］. Psychology, 2020, 11(4): 594-605. 
+［12］	石麒媛, 郭大庆, 李春生, 等. 基于“雨中人”绘画测验分析强制戒毒人员的压力及应对效果 ［J］. 中国药物依赖性杂志, 2021, 30(3): 215-220.
+［13］	李俊楠. 雨中人绘画测验评估压力知觉和应对研究 ［J］. 解放军预防医学杂志, 2020, 38(2): 28-31.
+［14］	Kovacs M. Children’s depression inventory ［J］. Psychopharmacology
+ bulletin, 1985,21(4): 995-998.
+［15］	王凯, 苏林雁, 朱焱, 等. 儿童焦虑性情绪障碍筛查表的中国城市常模 ［J］. 中国临床心理学杂志, 2002, 10(4): 270-272.
+［16］	解亚宁. 简易应对方式量表信度和效度的初步研究 ［J］. 中国临床心理学杂志,1998, 6(2): 114-115.
+［17］	戴晓阳. 常用心理评估量表手册 ［Ｍ］. 北京: 人民军医出版社, 2010: 170-190.
+［18］	Willis LR, Joy SP, Kaiser DH．Draw-a-Person-in-the-Rain as an assessment of stress and coping resources ［J］. Arts Psychother, 2010, 37(3): 233-239.
+［19］	Graces A, Jones L, Kapla FF. Draw-a-Person-in-the-Rain: Does geographic location matter ［J］. Art Therapy, 2013, 30(3): 107-113.
+［20］	陈侃. 绘画心理测验与心理分析 ［M］. 广州: 广东高等教育出版社, 2008: 35-105．
+［21］	严虎, 陈晋东. 绘画分析与心理治疗手册 ［M］. 长沙: 中南大学出版社, 2019: 51-245. 
+［22］	陈涛, 项锦晶, 裴欢昌, 等．反社会型人格偏离青少年在雨中人绘画中的压力应对特征 ［J］. 中国心理卫生杂志, 2016, 30(3): 185-190.
+［23］	朱梦鹃, 陈涛, 裴欢昌, 等. 自恋型人格障碍强项青少年绘画特征评估 ［J］. 中国健康心理学杂志, 2020, 28(5): 676-680.
+［24］	项锦晶, 廖孟莎, 朱梦鹃. 低年级小学生抑郁倾向的房树人绘画评估 ［J］. 中国健康心理学杂志，2020, 28(7): 1057-1060.
+［25］	三上直子. S-HTP法一统合型HTP测验的临床及发展研究（第十版） ［M］. 东京: 诚信书房, 2010: 40-43, 76-85．
+［26］	吉沅洪. 树木—人格投射测验 ［M］. 3版. 重庆:  重庆出版社, 2017: 45-50.
+［27］	Li ZY, Liu GR, Liu YG, et al. Using a computer scoring system to correlate stress response and indicators in the Draw-a-Person-in-the-Rain Test ［J］. Soc Behav Personal, 2021, 49(1): 1-13.
+［编辑］　马声
